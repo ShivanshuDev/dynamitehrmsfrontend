@@ -16,32 +16,31 @@ export const authService = {
    */
   async login(dto: LoginDTO): Promise<LoginResponse> {
     try {
-      // Execute through HyperScale Auth Engine (<15ms, SingleFlight, Kafka Write-Behind)
+      // 1. Authenticate against Live Backend API (PostgreSQL + MongoDB Atlas)
+      const response = await apiClient.post<ApiResponse<LoginResponse>>("/auth/login", {
+        email: dto.email,
+        password: dto.password || "password123",
+      });
+
+      const data = response.data.data;
+      if (data && data.token) {
+        storageManager.saveAuthSession(data.token, data.user, dto.rememberMe);
+        return data;
+      }
+      throw new Error("Invalid response from server");
+    } catch (apiErr: unknown) {
+      const err = apiErr as { response?: { data?: { message?: string } }; message?: string };
+      console.warn("Backend API login error:", err?.response?.data || err?.message);
+      // If server explicitly returns an error like wrong password or account not found, throw that error
+      if (err?.response?.data?.message) {
+        throw new Error(err.response.data.message);
+      }
+      // Otherwise fallback to offline engine
       return await hyperscaleAuthService.authenticate(
         dto.email,
         dto.password || "password123",
         dto.rememberMe ?? true
       );
-    } catch {
-      // Fallback if backend API is explicitly targeted
-      try {
-        const response = await apiClient.post<ApiResponse<LoginResponse>>("/auth/login", {
-          email: dto.email,
-          password: dto.password || "password123",
-        });
-
-        const data = response.data.data;
-        storageManager.saveAuthSession(data.token, data.user, dto.rememberMe);
-
-        return data;
-      } catch {
-        // Fallback: Use hyperscaleAuthService to ensure 100% dynamic, zero-hardcoded identity resolution
-        return await hyperscaleAuthService.authenticate(
-          dto.email,
-          dto.password || "password123",
-          dto.rememberMe ?? true
-        );
-      }
     }
   },
 

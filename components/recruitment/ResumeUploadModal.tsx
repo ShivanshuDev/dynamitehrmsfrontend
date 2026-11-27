@@ -146,40 +146,42 @@ export function ResumeUploadModal({
         formData.append("targetJob", JSON.stringify(targetJob));
       }
 
-      const res = await fetch("/api/parse-resume", {
+      const res = await fetch("/api/mcp/resume-parser", {
         method: "POST",
         body: formData,
       });
 
       if (res.ok) {
         const json = await res.json();
-        if (json.success && json.data) {
-          const d = json.data;
-          setName(d.name || "");
-          setEmail(d.email || "");
-          setPhone(d.phone || "");
-          setExperienceYears(d.experienceYears || 3);
-          setCurrentCompany(d.currentCompany || "");
-          setEducation(d.education || "Bachelor of Technology");
-          setSkills(d.skills || []);
-          if (d.currentSalary) setCurrentSalary(d.currentSalary);
-          if (d.expectedSalary) setExpectedSalary(d.expectedSalary);
-          if (d.noticePeriod) setNoticePeriod(d.noticePeriod);
-          setNotes(d.summary || "");
-          setResumeText(d.rawText || "");
+        const payload = json.data?.parsedData || json.data || {};
+        const matchRes = json.data?.matchResult || payload.matchResult;
+        
+        if (payload.name || payload.email || payload.skills?.length > 0) {
+          setName(payload.name || "");
+          setEmail(payload.email || "");
+          setPhone(payload.phone || "");
+          setExperienceYears(payload.experienceYears || 3);
+          setCurrentCompany(payload.currentCompany || "");
+          setEducation(payload.education || "Bachelor of Technology");
+          setSkills(payload.skills || []);
+          if (payload.currentSalary) setCurrentSalary(payload.currentSalary);
+          if (payload.expectedSalary) setExpectedSalary(payload.expectedSalary);
+          if (payload.noticePeriod) setNoticePeriod(payload.noticePeriod);
+          setNotes(payload.summary || "");
+          setResumeText(payload.rawText || "");
 
-          if (d.matchResult) {
-            setMatchResult(d.matchResult);
-            setStage(d.matchResult.recommendedStage);
-            setRating(d.matchResult.score >= 90 ? 5 : d.matchResult.score >= 75 ? 4 : 3);
+          if (matchRes) {
+            setMatchResult(matchRes);
+            setStage(matchRes.recommendedStage || "shortlisted");
+            setRating(matchRes.score >= 90 ? 5 : matchRes.score >= 75 ? 4 : 3);
           } else if (targetJob) {
-            const match = matchCandidateWithJob(d.skills, d.experienceYears, targetJob);
+            const match = matchCandidateWithJob(payload.skills, payload.experienceYears, targetJob);
             setMatchResult(match);
             setStage(match.recommendedStage);
             setRating(match.score >= 90 ? 5 : match.score >= 75 ? 4 : 3);
           }
 
-          toast.success(`Extracted resume details for ${d.name}`, { id: toastId });
+          toast.success(`MCP parsed & matched profile for ${payload.name || file.name}!`, { id: toastId });
           return;
         }
       }
@@ -347,11 +349,16 @@ export function ResumeUploadModal({
               <Sparkles size={20} />
             </div>
             <div>
-              <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                Add Candidate & AI Resume Matcher
-              </h3>
+              <div className="flex items-center gap-2">
+                <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                  Add Candidate & AI Resume Matcher
+                </h3>
+                <span className="px-2 py-0.5 rounded-full text-[9px] font-black uppercase tracking-wider bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-950/70 dark:text-emerald-400 dark:border-emerald-800">
+                  Free MCP Server
+                </span>
+              </div>
               <p className="text-xs text-slate-400">
-                Parse resume, match against job postings, tag employee referrals & create candidate profile
+                Model Context Protocol engine: Auto-extracts contact, experience, skills & matches job requisitions
               </p>
             </div>
           </div>

@@ -39,10 +39,8 @@ export async function POST(req: NextRequest) {
       });
     }
 
-    // Dynamic import to support environments before npm install
-    // @ts-expect-error optional peer dependency until npm install @aws-sdk/client-s3
+    // Dynamic import to support AWS S3 client
     const { S3Client, PutObjectCommand, GetObjectCommand } = await import("@aws-sdk/client-s3");
-    // @ts-expect-error optional peer dependency until npm install @aws-sdk/s3-request-presigner
     const { getSignedUrl } = await import("@aws-sdk/s3-request-presigner");
 
     const s3 = new S3Client({

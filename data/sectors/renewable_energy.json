@@ -1,0 +1,430 @@
+{
+  "sectorId": "renewable_energy",
+  "sectorName": "46. Renewable Energy",
+  "icon": "Zap",
+  "badgeColor": "lime",
+  "categories": [
+    {
+      "id": "solar_epc",
+      "name": "Solar EPC",
+      "description": "Specialized Solar EPC operations and workflows within 46. Renewable Energy.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "Solar EPC Lead",
+        "Solar EPC Specialist",
+        "Solar EPC Coordinator",
+        "Solar EPC Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "solar_panel_manufacturers",
+      "name": "Solar Panel Manufacturers",
+      "description": "Specialized Solar Panel Manufacturers operations and workflows within 46. Renewable Energy.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "Solar Panel Manufacturers Lead",
+        "Solar Panel Manufacturers Specialist",
+        "Solar Panel Manufacturers Coordinator",
+        "Solar Panel Manufacturers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "wind_energy",
+      "name": "Wind Energy",
+      "description": "Specialized Wind Energy operations and workflows within 46. Renewable Energy.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "Wind Energy Lead",
+        "Wind Energy Specialist",
+        "Wind Energy Coordinator",
+        "Wind Energy Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "ev_infrastructure",
+      "name": "EV Infrastructure",
+      "description": "Specialized EV Infrastructure operations and workflows within 46. Renewable Energy.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "EV Infrastructure Lead",
+        "EV Infrastructure Specialist",
+        "EV Infrastructure Coordinator",
+        "EV Infrastructure Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "battery_storage",
+      "name": "Battery Storage",
+      "description": "Specialized Battery Storage operations and workflows within 46. Renewable Energy.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "Battery Storage Lead",
+        "Battery Storage Specialist",
+        "Battery Storage Coordinator",
+        "Battery Storage Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Dashboard",
+      "customBadge": null,
+      "description": "Renewable Energy Dashboard tailored specifically for 46. Renewable Energy operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Employee",
+      "customBadge": null,
+      "description": "Renewable Energy Employee tailored specifically for 46. Renewable Energy operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Department",
+      "customBadge": null,
+      "description": "Renewable Energy Department tailored specifically for 46. Renewable Energy operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Id card",
+      "customBadge": null,
+      "description": "Renewable Energy Id card tailored specifically for 46. Renewable Energy operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Assets",
+      "customBadge": null,
+      "description": "Renewable Energy Assets tailored specifically for 46. Renewable Energy operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Tasks",
+      "customBadge": null,
+      "description": "Renewable Energy Tasks tailored specifically for 46. Renewable Energy operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Attendance",
+      "customBadge": null,
+      "description": "Renewable Energy Attendance tailored specifically for 46. Renewable Energy operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Leave",
+      "customBadge": null,
+      "description": "Renewable Energy Leave tailored specifically for 46. Renewable Energy operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Payroll",
+      "customBadge": null,
+      "description": "Renewable Energy Payroll tailored specifically for 46. Renewable Energy operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Expenses",
+      "customBadge": null,
+      "description": "Renewable Energy Expenses tailored specifically for 46. Renewable Energy operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Recruitment",
+      "customBadge": null,
+      "description": "Renewable Energy Recruitment tailored specifically for 46. Renewable Energy operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Performance",
+      "customBadge": null,
+      "description": "Renewable Energy Performance tailored specifically for 46. Renewable Energy operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Offboarding",
+      "customBadge": null,
+      "description": "Renewable Energy Offboarding tailored specifically for 46. Renewable Energy operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Helpdesk",
+      "customBadge": null,
+      "description": "Renewable Energy Helpdesk tailored specifically for 46. Renewable Energy operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Chat",
+      "customBadge": null,
+      "description": "Renewable Energy Chat tailored specifically for 46. Renewable Energy operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Broadcast",
+      "customBadge": null,
+      "description": "Renewable Energy Broadcast tailored specifically for 46. Renewable Energy operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Reports",
+      "customBadge": null,
+      "description": "Renewable Energy Reports tailored specifically for 46. Renewable Energy operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Settings",
+      "customBadge": null,
+      "description": "Renewable Energy Settings tailored specifically for 46. Renewable Energy operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Renewable Energy Offer letter",
+      "customBadge": null,
+      "description": "Renewable Energy Offer letter tailored specifically for 46. Renewable Energy operational model."
+    }
+  },
+  "departments": [
+    "Solar / Wind Farm Operations",
+    "Grid Substation & High Voltage",
+    "Inverter & Battery Energy Storage (BESS)",
+    "SCADA & Central Monitoring",
+    "Electrical Safety & Grid Compliance",
+    "Power Purchase Agreement (PPA) Billing"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Operating Officer - Clean Energy",
+    "managerLabel": "Solar Plant General Manager",
+    "leadLabel": "Grid Substation Controller",
+    "specialistLabel": "High Voltage Electrical Engineer",
+    "associateLabel": "Solar Array Technician",
+    "traineeLabel": "Renewable Energy Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Operating Officer - Clean Energy",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Solar Plant General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Grid Substation Controller",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "High Voltage Electrical Engineer",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Solar Array Technician",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Renewable Energy Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Power Engineers & Solar Technicians",
+    "unitTitle": "Power Substations & Solar Arrays",
+    "taskTitle": "Grid Synchronization & Inverter Audits",
+    "assetTitle": "Solar Panels, Inverters & Transformers",
+    "clientTitle": "Grid Utilities & Industrial Off-Takers"
+  },
+  "kpis": [
+    {
+      "label": "Plant Performance Ratio (PR)",
+      "unit": "%",
+      "target": "82.5%"
+    },
+    {
+      "label": "Grid Availability Index",
+      "unit": "%",
+      "target": "99.95%"
+    },
+    {
+      "label": "Clean Energy Generated",
+      "unit": "GWh",
+      "target": "120 GWh"
+    }
+  ]
+}

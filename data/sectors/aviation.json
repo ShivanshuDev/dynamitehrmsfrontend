@@ -1,0 +1,430 @@
+{
+  "sectorId": "aviation",
+  "sectorName": "35. Aviation",
+  "icon": "PlaneTakeoff",
+  "badgeColor": "sky",
+  "categories": [
+    {
+      "id": "airports",
+      "name": "Airports",
+      "description": "Specialized Airports operations and workflows within 35. Aviation.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Flight Operations & Crew Scheduling",
+        "Aircraft Maintenance & Engineering (MRO)",
+        "Airport Ground Handling & Ramps",
+        "Aviation Safety & DGCA Compliance"
+      ],
+      "specializedDesignations": [
+        "Airports Lead",
+        "Airports Specialist",
+        "Airports Coordinator",
+        "Airports Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "airlines",
+      "name": "Airlines",
+      "description": "Specialized Airlines operations and workflows within 35. Aviation.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Flight Operations & Crew Scheduling",
+        "Aircraft Maintenance & Engineering (MRO)",
+        "Airport Ground Handling & Ramps",
+        "Aviation Safety & DGCA Compliance"
+      ],
+      "specializedDesignations": [
+        "Airlines Lead",
+        "Airlines Specialist",
+        "Airlines Coordinator",
+        "Airlines Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cargo_airlines",
+      "name": "Cargo Airlines",
+      "description": "Specialized Cargo Airlines operations and workflows within 35. Aviation.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Flight Operations & Crew Scheduling",
+        "Aircraft Maintenance & Engineering (MRO)",
+        "Airport Ground Handling & Ramps",
+        "Aviation Safety & DGCA Compliance"
+      ],
+      "specializedDesignations": [
+        "Cargo Airlines Lead",
+        "Cargo Airlines Specialist",
+        "Cargo Airlines Coordinator",
+        "Cargo Airlines Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "aircraft_maintenance",
+      "name": "Aircraft Maintenance",
+      "description": "Specialized Aircraft Maintenance operations and workflows within 35. Aviation.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Flight Operations & Crew Scheduling",
+        "Aircraft Maintenance & Engineering (MRO)",
+        "Airport Ground Handling & Ramps",
+        "Aviation Safety & DGCA Compliance"
+      ],
+      "specializedDesignations": [
+        "Aircraft Maintenance Lead",
+        "Aircraft Maintenance Specialist",
+        "Aircraft Maintenance Coordinator",
+        "Aircraft Maintenance Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "flying_schools",
+      "name": "Flying Schools",
+      "description": "Specialized Flying Schools operations and workflows within 35. Aviation.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Flight Operations & Crew Scheduling",
+        "Aircraft Maintenance & Engineering (MRO)",
+        "Airport Ground Handling & Ramps",
+        "Aviation Safety & DGCA Compliance"
+      ],
+      "specializedDesignations": [
+        "Flying Schools Lead",
+        "Flying Schools Specialist",
+        "Flying Schools Coordinator",
+        "Flying Schools Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Aviation Dashboard",
+      "customBadge": null,
+      "description": "Aviation Dashboard tailored specifically for 35. Aviation operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Aviation Employee",
+      "customBadge": null,
+      "description": "Aviation Employee tailored specifically for 35. Aviation operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Aviation Department",
+      "customBadge": null,
+      "description": "Aviation Department tailored specifically for 35. Aviation operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Aviation Id card",
+      "customBadge": null,
+      "description": "Aviation Id card tailored specifically for 35. Aviation operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Aviation Assets",
+      "customBadge": null,
+      "description": "Aviation Assets tailored specifically for 35. Aviation operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Aviation Tasks",
+      "customBadge": null,
+      "description": "Aviation Tasks tailored specifically for 35. Aviation operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Aviation Attendance",
+      "customBadge": null,
+      "description": "Aviation Attendance tailored specifically for 35. Aviation operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Aviation Leave",
+      "customBadge": null,
+      "description": "Aviation Leave tailored specifically for 35. Aviation operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Aviation Payroll",
+      "customBadge": null,
+      "description": "Aviation Payroll tailored specifically for 35. Aviation operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Aviation Expenses",
+      "customBadge": null,
+      "description": "Aviation Expenses tailored specifically for 35. Aviation operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Aviation Recruitment",
+      "customBadge": null,
+      "description": "Aviation Recruitment tailored specifically for 35. Aviation operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Aviation Performance",
+      "customBadge": null,
+      "description": "Aviation Performance tailored specifically for 35. Aviation operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Aviation Offboarding",
+      "customBadge": null,
+      "description": "Aviation Offboarding tailored specifically for 35. Aviation operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Aviation Helpdesk",
+      "customBadge": null,
+      "description": "Aviation Helpdesk tailored specifically for 35. Aviation operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Aviation Chat",
+      "customBadge": null,
+      "description": "Aviation Chat tailored specifically for 35. Aviation operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Aviation Broadcast",
+      "customBadge": null,
+      "description": "Aviation Broadcast tailored specifically for 35. Aviation operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Aviation Reports",
+      "customBadge": null,
+      "description": "Aviation Reports tailored specifically for 35. Aviation operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Aviation Settings",
+      "customBadge": null,
+      "description": "Aviation Settings tailored specifically for 35. Aviation operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Aviation Offer letter",
+      "customBadge": null,
+      "description": "Aviation Offer letter tailored specifically for 35. Aviation operational model."
+    }
+  },
+  "departments": [
+    "Flight Operations & Crew Scheduling",
+    "Aircraft Maintenance & Engineering (MRO)",
+    "Airport Ground Handling & Ramps",
+    "Aviation Safety & DGCA Compliance",
+    "In-Flight Services & Cabin Crew",
+    "Cargo Flight Operations"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Director of Flight Operations",
+    "managerLabel": "Chief of Aircraft Maintenance",
+    "leadLabel": "Captain / Flight Instructor",
+    "specialistLabel": "Licensed Aircraft Maintenance Eng (AME)",
+    "associateLabel": "Flight Attendant / Ground Staff",
+    "traineeLabel": "Pilot Cadet / MRO Apprentice"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Director of Flight Operations",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Chief of Aircraft Maintenance",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Captain / Flight Instructor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Licensed Aircraft Maintenance Eng (AME)",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Flight Attendant / Ground Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Pilot Cadet / MRO Apprentice",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Pilots, Avionics Engineers & Cabin Crew",
+    "unitTitle": "Flight Hangars & Airport Terminals",
+    "taskTitle": "Pre-Flight Checklists & MRO Work Orders",
+    "assetTitle": "Aircraft, Jet Engines & Avionics Tooling",
+    "clientTitle": "Passengers, Cargo Shippers & Charters"
+  },
+  "kpis": [
+    {
+      "label": "On-Time Flight Departure (OTP)",
+      "unit": "%",
+      "target": "94.5%"
+    },
+    {
+      "label": "DGCA Aviation Safety Audit",
+      "unit": "%",
+      "target": "100%"
+    },
+    {
+      "label": "Aircraft Maintenance Dispatch Reliability",
+      "unit": "%",
+      "target": "99.2%"
+    }
+  ]
+}

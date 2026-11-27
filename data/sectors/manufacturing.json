@@ -1,0 +1,707 @@
+{
+  "sectorId": "manufacturing",
+  "sectorName": "4. Manufacturing",
+  "icon": "Factory",
+  "badgeColor": "orange",
+  "categories": [
+    {
+      "id": "automobile_manufacturing",
+      "name": "Automobile Manufacturing",
+      "description": "Specialized Automobile Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Automobile Manufacturing Lead",
+        "Automobile Manufacturing Specialist",
+        "Automobile Manufacturing Coordinator",
+        "Automobile Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "textile_manufacturing",
+      "name": "Textile Manufacturing",
+      "description": "Specialized Textile Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Textile Manufacturing Lead",
+        "Textile Manufacturing Specialist",
+        "Textile Manufacturing Coordinator",
+        "Textile Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "plastic_manufacturing",
+      "name": "Plastic Manufacturing",
+      "description": "Specialized Plastic Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Plastic Manufacturing Lead",
+        "Plastic Manufacturing Specialist",
+        "Plastic Manufacturing Coordinator",
+        "Plastic Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "food_manufacturing",
+      "name": "Food Manufacturing",
+      "description": "Specialized Food Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Food Manufacturing Lead",
+        "Food Manufacturing Specialist",
+        "Food Manufacturing Coordinator",
+        "Food Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "chemical_manufacturing",
+      "name": "Chemical Manufacturing",
+      "description": "Specialized Chemical Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Chemical Manufacturing Lead",
+        "Chemical Manufacturing Specialist",
+        "Chemical Manufacturing Coordinator",
+        "Chemical Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "pharmaceutical_manufacturing",
+      "name": "Pharmaceutical Manufacturing",
+      "description": "Specialized Pharmaceutical Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Pharmaceutical Manufacturing Lead",
+        "Pharmaceutical Manufacturing Specialist",
+        "Pharmaceutical Manufacturing Coordinator",
+        "Pharmaceutical Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "furniture_manufacturing",
+      "name": "Furniture Manufacturing",
+      "description": "Specialized Furniture Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Furniture Manufacturing Lead",
+        "Furniture Manufacturing Specialist",
+        "Furniture Manufacturing Coordinator",
+        "Furniture Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "steel_manufacturing",
+      "name": "Steel Manufacturing",
+      "description": "Specialized Steel Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Steel Manufacturing Lead",
+        "Steel Manufacturing Specialist",
+        "Steel Manufacturing Coordinator",
+        "Steel Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cement_manufacturing",
+      "name": "Cement Manufacturing",
+      "description": "Specialized Cement Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Cement Manufacturing Lead",
+        "Cement Manufacturing Specialist",
+        "Cement Manufacturing Coordinator",
+        "Cement Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "packaging_manufacturing",
+      "name": "Packaging Manufacturing",
+      "description": "Specialized Packaging Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Packaging Manufacturing Lead",
+        "Packaging Manufacturing Specialist",
+        "Packaging Manufacturing Coordinator",
+        "Packaging Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "electronics_manufacturing",
+      "name": "Electronics Manufacturing",
+      "description": "Specialized Electronics Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Electronics Manufacturing Lead",
+        "Electronics Manufacturing Specialist",
+        "Electronics Manufacturing Coordinator",
+        "Electronics Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "machinery_manufacturing",
+      "name": "Machinery Manufacturing",
+      "description": "Specialized Machinery Manufacturing operations and workflows within 4. Manufacturing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Plant Production & Assembly Operations",
+        "Quality Control & Assurance (QA/QC)",
+        "Plant Tooling & Mechanical Maintenance",
+        "Raw Materials Procurement & Supply Chain"
+      ],
+      "specializedDesignations": [
+        "Machinery Manufacturing Lead",
+        "Machinery Manufacturing Specialist",
+        "Machinery Manufacturing Coordinator",
+        "Machinery Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Shop Floor & Plant Telemetry Hub",
+      "customBadge": null,
+      "description": "Shop Floor & Plant Telemetry Hub tailored specifically for 4. Manufacturing operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Plant Engineers & Line Roster",
+      "customBadge": null,
+      "description": "Plant Engineers & Line Roster tailored specifically for 4. Manufacturing operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Production Lines & Assembly Bays",
+      "customBadge": null,
+      "description": "Production Lines & Assembly Bays tailored specifically for 4. Manufacturing operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Factory Floor Biometric & RFID Badges",
+      "customBadge": null,
+      "description": "Factory Floor Biometric & RFID Badges tailored specifically for 4. Manufacturing operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "CNC Machines & Plant Tooling Center",
+      "customBadge": null,
+      "description": "CNC Machines & Plant Tooling Center tailored specifically for 4. Manufacturing operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Preventive Maintenance & Work Orders",
+      "customBadge": null,
+      "description": "Preventive Maintenance & Work Orders tailored specifically for 4. Manufacturing operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "3-Shift Biometric Attendance (A/B/C)",
+      "customBadge": null,
+      "description": "3-Shift Biometric Attendance (A/B/C) tailored specifically for 4. Manufacturing operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Factory Act Statutory Leaves",
+      "customBadge": null,
+      "description": "Factory Act Statutory Leaves tailored specifically for 4. Manufacturing operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Overtime & Shop Floor Wage Roll",
+      "customBadge": null,
+      "description": "Overtime & Shop Floor Wage Roll tailored specifically for 4. Manufacturing operational model."
+    },
+    "expenses": {
+      "enabled": false,
+      "customTitle": "Manufacturing Expenses",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 4. Manufacturing operational requirements."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Apprentice & CNC Operator Hiring",
+      "customBadge": null,
+      "description": "Apprentice & CNC Operator Hiring tailored specifically for 4. Manufacturing operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Manufacturing Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 4. Manufacturing operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Labor Clearance & Gratuity Settlement",
+      "customBadge": null,
+      "description": "Labor Clearance & Gratuity Settlement tailored specifically for 4. Manufacturing operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Machine Breakdown & Maintenance Desk",
+      "customBadge": null,
+      "description": "Machine Breakdown & Maintenance Desk tailored specifically for 4. Manufacturing operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Shift Supervisors & Line Leads Radio",
+      "customBadge": null,
+      "description": "Shift Supervisors & Line Leads Radio tailored specifically for 4. Manufacturing operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "OSHA Safety Alerts & Fire Drills",
+      "customBadge": null,
+      "description": "OSHA Safety Alerts & Fire Drills tailored specifically for 4. Manufacturing operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Factory Inspectorate & ISO Audits",
+      "customBadge": null,
+      "description": "Factory Inspectorate & ISO Audits tailored specifically for 4. Manufacturing operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Manufacturing Settings",
+      "customBadge": null,
+      "description": "Manufacturing Settings tailored specifically for 4. Manufacturing operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Manufacturing Offer letter",
+      "customBadge": null,
+      "description": "Manufacturing Offer letter tailored specifically for 4. Manufacturing operational model."
+    }
+  },
+  "departments": [
+    "Plant Production & Assembly Operations",
+    "Quality Control & Assurance (QA/QC)",
+    "Plant Tooling & Mechanical Maintenance",
+    "Raw Materials Procurement & Supply Chain",
+    "EHS (Environment, Health & Safety)",
+    "Industrial Engineering & Process Design",
+    "Finished Goods Storage & Dispatch",
+    "Plant Administration & Compliance"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Plant Head / VP Manufacturing",
+    "managerLabel": "Production / Plant Operations Manager",
+    "leadLabel": "Shift In-Charge / Line Supervisor",
+    "specialistLabel": "Industrial / Quality Assurance Engineer",
+    "associateLabel": "CNC Operator / Assembly Technician",
+    "traineeLabel": "ITI Apprentice / Diploma Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Plant Directorate & Leadership",
+      "posts": [
+        "Plant Head",
+        "VP Manufacturing Operations",
+        "General Manager Production",
+        "Chief Quality Officer"
+      ]
+    },
+    {
+      "groupName": "Production & Plant Managers",
+      "posts": [
+        "Assembly Line Manager",
+        "QA/QC Manager",
+        "Plant Tooling Head",
+        "Supply Chain Superintendent"
+      ]
+    },
+    {
+      "groupName": "Shift In-Charge & Lead Engineers",
+      "posts": [
+        "Shift Supervisor (A/B/C)",
+        "Senior Industrial Engineer",
+        "Lead Quality Auditor",
+        "Maintenance Engineer"
+      ]
+    },
+    {
+      "groupName": "Engineers & CNC Specialists",
+      "posts": [
+        "CNC Programmer",
+        "Production Line Engineer",
+        "Quality Control Inspector",
+        "Electrical Technician"
+      ]
+    },
+    {
+      "groupName": "Technicians & Machine Operators",
+      "posts": [
+        "Machine Operator",
+        "Fitter & Assembler",
+        "Tool Room Tech",
+        "Warehouse Dispatch Officer"
+      ]
+    },
+    {
+      "groupName": "Apprentices & Shop Floor Trainees",
+      "posts": [
+        "ITI Trade Apprentice",
+        "Diploma Trainee Engineer",
+        "Shop Floor Intern",
+        "Safety Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Plant Engineers, Technicians & Operators",
+    "unitTitle": "Assembly Lines & Production Divisions",
+    "taskTitle": "Preventive Maintenance & Work Orders",
+    "assetTitle": "CNC Machinery, Tooling & Line Assets",
+    "clientTitle": "Industrial Clients & Distributors"
+  },
+  "kpis": [
+    {
+      "label": "Overall Equipment Effectiveness (OEE)",
+      "unit": "%",
+      "target": "89.4%"
+    },
+    {
+      "label": "First Pass Quality Yield",
+      "unit": "%",
+      "target": "99.2%"
+    },
+    {
+      "label": "Mean Time Between Failures (MTBF)",
+      "unit": "Hours",
+      "target": "480h"
+    },
+    {
+      "label": "Safety Record (LTI Free)",
+      "unit": "Days",
+      "target": "365 Days"
+    }
+  ]
+}

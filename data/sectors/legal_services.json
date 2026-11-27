@@ -1,0 +1,472 @@
+{
+  "sectorId": "legal_services",
+  "sectorName": "21. Legal Services",
+  "icon": "Scale",
+  "badgeColor": "slate",
+  "categories": [
+    {
+      "id": "law_firms",
+      "name": "Law Firms",
+      "description": "Specialized Law Firms operations and workflows within 21. Legal Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Corporate M&A & Private Equity",
+        "Commercial Litigation & Dispute Resolution",
+        "Intellectual Property (IP) & Patents",
+        "Banking, Restructuring & Insolvency"
+      ],
+      "specializedDesignations": [
+        "Law Firms Lead",
+        "Law Firms Specialist",
+        "Law Firms Coordinator",
+        "Law Firms Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "legal_consultancy",
+      "name": "Legal Consultancy",
+      "description": "Specialized Legal Consultancy operations and workflows within 21. Legal Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Corporate M&A & Private Equity",
+        "Commercial Litigation & Dispute Resolution",
+        "Intellectual Property (IP) & Patents",
+        "Banking, Restructuring & Insolvency"
+      ],
+      "specializedDesignations": [
+        "Legal Consultancy Lead",
+        "Legal Consultancy Specialist",
+        "Legal Consultancy Coordinator",
+        "Legal Consultancy Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "arbitration",
+      "name": "Arbitration",
+      "description": "Specialized Arbitration operations and workflows within 21. Legal Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Corporate M&A & Private Equity",
+        "Commercial Litigation & Dispute Resolution",
+        "Intellectual Property (IP) & Patents",
+        "Banking, Restructuring & Insolvency"
+      ],
+      "specializedDesignations": [
+        "Arbitration Lead",
+        "Arbitration Specialist",
+        "Arbitration Coordinator",
+        "Arbitration Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "notary",
+      "name": "Notary",
+      "description": "Specialized Notary operations and workflows within 21. Legal Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Corporate M&A & Private Equity",
+        "Commercial Litigation & Dispute Resolution",
+        "Intellectual Property (IP) & Patents",
+        "Banking, Restructuring & Insolvency"
+      ],
+      "specializedDesignations": [
+        "Notary Lead",
+        "Notary Specialist",
+        "Notary Coordinator",
+        "Notary Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "corporate_law",
+      "name": "Corporate Law",
+      "description": "Specialized Corporate Law operations and workflows within 21. Legal Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Corporate M&A & Private Equity",
+        "Commercial Litigation & Dispute Resolution",
+        "Intellectual Property (IP) & Patents",
+        "Banking, Restructuring & Insolvency"
+      ],
+      "specializedDesignations": [
+        "Corporate Law Lead",
+        "Corporate Law Specialist",
+        "Corporate Law Coordinator",
+        "Corporate Law Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "ip_law",
+      "name": "IP Law",
+      "description": "Specialized IP Law operations and workflows within 21. Legal Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Corporate M&A & Private Equity",
+        "Commercial Litigation & Dispute Resolution",
+        "Intellectual Property (IP) & Patents",
+        "Banking, Restructuring & Insolvency"
+      ],
+      "specializedDesignations": [
+        "IP Law Lead",
+        "IP Law Specialist",
+        "IP Law Coordinator",
+        "IP Law Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Legal Services Dashboard",
+      "customBadge": null,
+      "description": "Legal Services Dashboard tailored specifically for 21. Legal Services operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Legal Services Employee",
+      "customBadge": null,
+      "description": "Legal Services Employee tailored specifically for 21. Legal Services operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Legal Services Department",
+      "customBadge": null,
+      "description": "Legal Services Department tailored specifically for 21. Legal Services operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Legal Services Id card",
+      "customBadge": null,
+      "description": "Legal Services Id card tailored specifically for 21. Legal Services operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Legal Services Assets",
+      "customBadge": null,
+      "description": "Legal Services Assets tailored specifically for 21. Legal Services operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Legal Services Tasks",
+      "customBadge": null,
+      "description": "Legal Services Tasks tailored specifically for 21. Legal Services operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Legal Services Attendance",
+      "customBadge": null,
+      "description": "Legal Services Attendance tailored specifically for 21. Legal Services operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Legal Services Leave",
+      "customBadge": null,
+      "description": "Legal Services Leave tailored specifically for 21. Legal Services operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Legal Services Payroll",
+      "customBadge": null,
+      "description": "Legal Services Payroll tailored specifically for 21. Legal Services operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Legal Services Expenses",
+      "customBadge": null,
+      "description": "Legal Services Expenses tailored specifically for 21. Legal Services operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Legal Services Recruitment",
+      "customBadge": null,
+      "description": "Legal Services Recruitment tailored specifically for 21. Legal Services operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Legal Services Performance",
+      "customBadge": null,
+      "description": "Legal Services Performance tailored specifically for 21. Legal Services operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Legal Services Offboarding",
+      "customBadge": null,
+      "description": "Legal Services Offboarding tailored specifically for 21. Legal Services operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Legal Services Helpdesk",
+      "customBadge": null,
+      "description": "Legal Services Helpdesk tailored specifically for 21. Legal Services operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Legal Services Chat",
+      "customBadge": null,
+      "description": "Legal Services Chat tailored specifically for 21. Legal Services operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Legal Services Broadcast",
+      "customBadge": null,
+      "description": "Legal Services Broadcast tailored specifically for 21. Legal Services operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Legal Services Reports",
+      "customBadge": null,
+      "description": "Legal Services Reports tailored specifically for 21. Legal Services operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Legal Services Settings",
+      "customBadge": null,
+      "description": "Legal Services Settings tailored specifically for 21. Legal Services operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Legal Services Offer letter",
+      "customBadge": null,
+      "description": "Legal Services Offer letter tailored specifically for 21. Legal Services operational model."
+    }
+  },
+  "departments": [
+    "Corporate M&A & Private Equity",
+    "Commercial Litigation & Dispute Resolution",
+    "Intellectual Property (IP) & Patents",
+    "Banking, Restructuring & Insolvency",
+    "Labor, Employment & Statutory Compliance",
+    "Paralegal Research & Drafting"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Senior Managing Partner",
+    "managerLabel": "Partner / Practice Head",
+    "leadLabel": "Principal Legal Associate",
+    "specialistLabel": "Senior Advocate / Counsel",
+    "associateLabel": "Junior Associate / Litigator",
+    "traineeLabel": "Paralegal / Law Intern"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Senior Managing Partner",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Partner / Practice Head",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Principal Legal Associate",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Advocate / Counsel",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Junior Associate / Litigator",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Paralegal / Law Intern",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Advocates, Counsels & Paralegals",
+    "unitTitle": "Chambers & Practice Groups",
+    "taskTitle": "Court Filings & Due Diligence Briefs",
+    "assetTitle": "Law Archives & Encrypted Terminals",
+    "clientTitle": "Litigants, Corporations & Petitioners"
+  },
+  "kpis": [
+    {
+      "label": "Litigation Settlement Success",
+      "unit": "%",
+      "target": "91.5%"
+    },
+    {
+      "label": "Due Diligence TAT",
+      "unit": "Days",
+      "target": "< 4 Days"
+    },
+    {
+      "label": "Billable Hours Utilization",
+      "unit": "Hours/mo",
+      "target": "185h"
+    }
+  ]
+}

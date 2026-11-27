@@ -1,0 +1,507 @@
+{
+  "sectorId": "beauty_wellness",
+  "sectorName": "26. Beauty & Wellness",
+  "icon": "Sparkles",
+  "badgeColor": "rose",
+  "categories": [
+    {
+      "id": "salons",
+      "name": "Salons",
+      "description": "Specialized Salons operations and workflows within 26. Beauty & Wellness.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Hair Styling & Color Studio",
+        "Skin Care, Facial & Aesthetics",
+        "Spa Therapy, Massage & Ayurveda",
+        "Nail Art & Make-up Styling"
+      ],
+      "specializedDesignations": [
+        "Salons Lead",
+        "Salons Specialist",
+        "Salons Coordinator",
+        "Salons Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "spa",
+      "name": "Spa",
+      "description": "Specialized Spa operations and workflows within 26. Beauty & Wellness.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Hair Styling & Color Studio",
+        "Skin Care, Facial & Aesthetics",
+        "Spa Therapy, Massage & Ayurveda",
+        "Nail Art & Make-up Styling"
+      ],
+      "specializedDesignations": [
+        "Spa Lead",
+        "Spa Specialist",
+        "Spa Coordinator",
+        "Spa Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "gym",
+      "name": "Gym",
+      "description": "Specialized Gym operations and workflows within 26. Beauty & Wellness.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Hair Styling & Color Studio",
+        "Skin Care, Facial & Aesthetics",
+        "Spa Therapy, Massage & Ayurveda",
+        "Nail Art & Make-up Styling"
+      ],
+      "specializedDesignations": [
+        "Gym Lead",
+        "Gym Specialist",
+        "Gym Coordinator",
+        "Gym Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "yoga_centers",
+      "name": "Yoga Centers",
+      "description": "Specialized Yoga Centers operations and workflows within 26. Beauty & Wellness.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Hair Styling & Color Studio",
+        "Skin Care, Facial & Aesthetics",
+        "Spa Therapy, Massage & Ayurveda",
+        "Nail Art & Make-up Styling"
+      ],
+      "specializedDesignations": [
+        "Yoga Centers Lead",
+        "Yoga Centers Specialist",
+        "Yoga Centers Coordinator",
+        "Yoga Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fitness_clubs",
+      "name": "Fitness Clubs",
+      "description": "Specialized Fitness Clubs operations and workflows within 26. Beauty & Wellness.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Hair Styling & Color Studio",
+        "Skin Care, Facial & Aesthetics",
+        "Spa Therapy, Massage & Ayurveda",
+        "Nail Art & Make-up Styling"
+      ],
+      "specializedDesignations": [
+        "Fitness Clubs Lead",
+        "Fitness Clubs Specialist",
+        "Fitness Clubs Coordinator",
+        "Fitness Clubs Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cosmetic_clinics",
+      "name": "Cosmetic Clinics",
+      "description": "Specialized Cosmetic Clinics operations and workflows within 26. Beauty & Wellness.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Hair Styling & Color Studio",
+        "Skin Care, Facial & Aesthetics",
+        "Spa Therapy, Massage & Ayurveda",
+        "Nail Art & Make-up Styling"
+      ],
+      "specializedDesignations": [
+        "Cosmetic Clinics Lead",
+        "Cosmetic Clinics Specialist",
+        "Cosmetic Clinics Coordinator",
+        "Cosmetic Clinics Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "skin_clinics",
+      "name": "Skin Clinics",
+      "description": "Specialized Skin Clinics operations and workflows within 26. Beauty & Wellness.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Hair Styling & Color Studio",
+        "Skin Care, Facial & Aesthetics",
+        "Spa Therapy, Massage & Ayurveda",
+        "Nail Art & Make-up Styling"
+      ],
+      "specializedDesignations": [
+        "Skin Clinics Lead",
+        "Skin Clinics Specialist",
+        "Skin Clinics Coordinator",
+        "Skin Clinics Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Dashboard",
+      "customBadge": null,
+      "description": "Beauty & Wellness Dashboard tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Employee",
+      "customBadge": null,
+      "description": "Beauty & Wellness Employee tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Department",
+      "customBadge": null,
+      "description": "Beauty & Wellness Department tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Id card",
+      "customBadge": null,
+      "description": "Beauty & Wellness Id card tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Assets",
+      "customBadge": null,
+      "description": "Beauty & Wellness Assets tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Tasks",
+      "customBadge": null,
+      "description": "Beauty & Wellness Tasks tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Attendance",
+      "customBadge": null,
+      "description": "Beauty & Wellness Attendance tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Leave",
+      "customBadge": null,
+      "description": "Beauty & Wellness Leave tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Payroll",
+      "customBadge": null,
+      "description": "Beauty & Wellness Payroll tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Expenses",
+      "customBadge": null,
+      "description": "Beauty & Wellness Expenses tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Recruitment",
+      "customBadge": null,
+      "description": "Beauty & Wellness Recruitment tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Beauty & Wellness Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 26. Beauty & Wellness operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Offboarding",
+      "customBadge": null,
+      "description": "Beauty & Wellness Offboarding tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Helpdesk",
+      "customBadge": null,
+      "description": "Beauty & Wellness Helpdesk tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Chat",
+      "customBadge": null,
+      "description": "Beauty & Wellness Chat tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Broadcast",
+      "customBadge": null,
+      "description": "Beauty & Wellness Broadcast tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Reports",
+      "customBadge": null,
+      "description": "Beauty & Wellness Reports tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Settings",
+      "customBadge": null,
+      "description": "Beauty & Wellness Settings tailored specifically for 26. Beauty & Wellness operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Beauty & Wellness Offer letter",
+      "customBadge": null,
+      "description": "Beauty & Wellness Offer letter tailored specifically for 26. Beauty & Wellness operational model."
+    }
+  },
+  "departments": [
+    "Hair Styling & Color Studio",
+    "Skin Care, Facial & Aesthetics",
+    "Spa Therapy, Massage & Ayurveda",
+    "Nail Art & Make-up Styling",
+    "Salon Operations & Product Retail",
+    "Hygiene, Sanitization & Linen"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Director of Wellness & Salons",
+    "managerLabel": "Salon General Manager",
+    "leadLabel": "Creative Style Director",
+    "specialistLabel": "Senior Aesthetician / Therapist",
+    "associateLabel": "Hair Stylist / Beautician",
+    "traineeLabel": "Salon Apprentice"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Director of Wellness & Salons",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Salon General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Creative Style Director",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Aesthetician / Therapist",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Hair Stylist / Beautician",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Salon Apprentice",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Aestheticians, Stylists & Therapists",
+    "unitTitle": "Salons, Spas & Wellness Clinics",
+    "taskTitle": "Beauty & Wellness Work Orders & Tasks",
+    "assetTitle": "Laser Beauty Rigs & Spa Equipment",
+    "clientTitle": "Clients & Salon Members"
+  },
+  "kpis": [
+    {
+      "label": "Salon Chair Occupancy Rate",
+      "unit": "%",
+      "target": "78%"
+    },
+    {
+      "label": "Client Retention Ratio",
+      "unit": "%",
+      "target": "82.5%"
+    },
+    {
+      "label": "Hygiene & Cleanliness Score",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

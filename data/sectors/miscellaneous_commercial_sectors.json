@@ -1,0 +1,851 @@
+{
+  "sectorId": "miscellaneous_commercial_sectors",
+  "sectorName": "50. Miscellaneous Commercial Sectors",
+  "icon": "Building",
+  "badgeColor": "purple",
+  "categories": [
+    {
+      "id": "co_working_spaces",
+      "name": "Co-working Spaces",
+      "description": "Specialized Co-working Spaces operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Co-working Spaces Lead",
+        "Co-working Spaces Specialist",
+        "Co-working Spaces Coordinator",
+        "Co-working Spaces Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "franchise_businesses",
+      "name": "Franchise Businesses",
+      "description": "Specialized Franchise Businesses operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Franchise Businesses Lead",
+        "Franchise Businesses Specialist",
+        "Franchise Businesses Coordinator",
+        "Franchise Businesses Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "pet_care",
+      "name": "Pet Care",
+      "description": "Specialized Pet Care operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Pet Care Lead",
+        "Pet Care Specialist",
+        "Pet Care Coordinator",
+        "Pet Care Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "veterinary_hospitals",
+      "name": "Veterinary Hospitals",
+      "description": "Specialized Veterinary Hospitals operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Veterinary Hospitals Lead",
+        "Veterinary Hospitals Specialist",
+        "Veterinary Hospitals Coordinator",
+        "Veterinary Hospitals Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "auction_houses",
+      "name": "Auction Houses",
+      "description": "Specialized Auction Houses operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Auction Houses Lead",
+        "Auction Houses Specialist",
+        "Auction Houses Coordinator",
+        "Auction Houses Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "art_galleries",
+      "name": "Art Galleries",
+      "description": "Specialized Art Galleries operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Art Galleries Lead",
+        "Art Galleries Specialist",
+        "Art Galleries Coordinator",
+        "Art Galleries Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "ngos",
+      "name": "NGOs",
+      "description": "Specialized NGOs operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "NGOs Lead",
+        "NGOs Specialist",
+        "NGOs Coordinator",
+        "NGOs Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "associations",
+      "name": "Associations",
+      "description": "Specialized Associations operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Associations Lead",
+        "Associations Specialist",
+        "Associations Coordinator",
+        "Associations Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "chambers_of_commerce",
+      "name": "Chambers of Commerce",
+      "description": "Specialized Chambers of Commerce operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Chambers of Commerce Lead",
+        "Chambers of Commerce Specialist",
+        "Chambers of Commerce Coordinator",
+        "Chambers of Commerce Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "trade_organizations",
+      "name": "Trade Organizations",
+      "description": "Specialized Trade Organizations operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Trade Organizations Lead",
+        "Trade Organizations Specialist",
+        "Trade Organizations Coordinator",
+        "Trade Organizations Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "industrial_associations",
+      "name": "Industrial Associations",
+      "description": "Specialized Industrial Associations operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Industrial Associations Lead",
+        "Industrial Associations Specialist",
+        "Industrial Associations Coordinator",
+        "Industrial Associations Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "business_parks",
+      "name": "Business Parks",
+      "description": "Specialized Business Parks operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Business Parks Lead",
+        "Business Parks Specialist",
+        "Business Parks Coordinator",
+        "Business Parks Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "science_parks",
+      "name": "Science Parks",
+      "description": "Specialized Science Parks operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Science Parks Lead",
+        "Science Parks Specialist",
+        "Science Parks Coordinator",
+        "Science Parks Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "incubation_centers",
+      "name": "Incubation Centers",
+      "description": "Specialized Incubation Centers operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Incubation Centers Lead",
+        "Incubation Centers Specialist",
+        "Incubation Centers Coordinator",
+        "Incubation Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "startup_accelerators",
+      "name": "Startup Accelerators",
+      "description": "Specialized Startup Accelerators operations and workflows within 50. Miscellaneous Commercial Sectors.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Miscellaneous Commercial Sectors Executive Operations",
+        "Miscellaneous Commercial Sectors Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Startup Accelerators Lead",
+        "Startup Accelerators Specialist",
+        "Startup Accelerators Coordinator",
+        "Startup Accelerators Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Dashboard",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Dashboard tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Employee",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Employee tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Department",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Department tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Id card",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Id card tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Assets",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Assets tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Tasks",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Tasks tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Attendance",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Attendance tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Leave",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Leave tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Payroll",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Payroll tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Expenses",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Expenses tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Recruitment",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Recruitment tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Performance",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Performance tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Offboarding",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Offboarding tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Helpdesk",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Helpdesk tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Chat",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Chat tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Broadcast",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Broadcast tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Reports",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Reports tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Settings",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Settings tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Miscellaneous Commercial Sectors Offer letter",
+      "customBadge": null,
+      "description": "Miscellaneous Commercial Sectors Offer letter tailored specifically for 50. Miscellaneous Commercial Sectors operational model."
+    }
+  },
+  "departments": [
+    "Miscellaneous Commercial Sectors Executive Operations",
+    "Miscellaneous Commercial Sectors Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - Miscellaneous Commercial Sectors",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - Miscellaneous Commercial Sectors",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Miscellaneous Commercial Sectors Personnel & Specialists",
+    "unitTitle": "Miscellaneous Commercial Sectors Units & Divisions",
+    "taskTitle": "Miscellaneous Commercial Sectors Work Orders & Tasks",
+    "assetTitle": "Miscellaneous Commercial Sectors Equipment & Assets",
+    "clientTitle": "Miscellaneous Commercial Sectors Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "Miscellaneous Commercial Sectors Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

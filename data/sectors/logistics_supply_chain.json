@@ -1,0 +1,513 @@
+{
+  "sectorId": "logistics_supply_chain",
+  "sectorName": "14. Logistics & Supply Chain",
+  "icon": "Truck",
+  "badgeColor": "amber",
+  "categories": [
+    {
+      "id": "courier_services",
+      "name": "Courier Services",
+      "description": "Specialized Courier Services operations and workflows within 14. Logistics & Supply Chain.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Line-Haul Fleet & Transport",
+        "Hub Sorting & Cross-Docking",
+        "Last-Mile Delivery & Pickups",
+        "Freight Forwarding & Customs"
+      ],
+      "specializedDesignations": [
+        "Courier Services Lead",
+        "Courier Services Specialist",
+        "Courier Services Coordinator",
+        "Courier Services Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "warehousing",
+      "name": "Warehousing",
+      "description": "Specialized Warehousing operations and workflows within 14. Logistics & Supply Chain.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Line-Haul Fleet & Transport",
+        "Hub Sorting & Cross-Docking",
+        "Last-Mile Delivery & Pickups",
+        "Freight Forwarding & Customs"
+      ],
+      "specializedDesignations": [
+        "Warehousing Lead",
+        "Warehousing Specialist",
+        "Warehousing Coordinator",
+        "Warehousing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "freight_forwarding",
+      "name": "Freight Forwarding",
+      "description": "Specialized Freight Forwarding operations and workflows within 14. Logistics & Supply Chain.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Line-Haul Fleet & Transport",
+        "Hub Sorting & Cross-Docking",
+        "Last-Mile Delivery & Pickups",
+        "Freight Forwarding & Customs"
+      ],
+      "specializedDesignations": [
+        "Freight Forwarding Lead",
+        "Freight Forwarding Specialist",
+        "Freight Forwarding Coordinator",
+        "Freight Forwarding Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "shipping",
+      "name": "Shipping",
+      "description": "Specialized Shipping operations and workflows within 14. Logistics & Supply Chain.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Line-Haul Fleet & Transport",
+        "Hub Sorting & Cross-Docking",
+        "Last-Mile Delivery & Pickups",
+        "Freight Forwarding & Customs"
+      ],
+      "specializedDesignations": [
+        "Shipping Lead",
+        "Shipping Specialist",
+        "Shipping Coordinator",
+        "Shipping Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cold_storage",
+      "name": "Cold Storage",
+      "description": "Specialized Cold Storage operations and workflows within 14. Logistics & Supply Chain.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Line-Haul Fleet & Transport",
+        "Hub Sorting & Cross-Docking",
+        "Last-Mile Delivery & Pickups",
+        "Freight Forwarding & Customs"
+      ],
+      "specializedDesignations": [
+        "Cold Storage Lead",
+        "Cold Storage Specialist",
+        "Cold Storage Coordinator",
+        "Cold Storage Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "packers_movers",
+      "name": "Packers & Movers",
+      "description": "Specialized Packers & Movers operations and workflows within 14. Logistics & Supply Chain.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Line-Haul Fleet & Transport",
+        "Hub Sorting & Cross-Docking",
+        "Last-Mile Delivery & Pickups",
+        "Freight Forwarding & Customs"
+      ],
+      "specializedDesignations": [
+        "Packers & Movers Lead",
+        "Packers & Movers Specialist",
+        "Packers & Movers Coordinator",
+        "Packers & Movers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "inventory_management",
+      "name": "Inventory Management",
+      "description": "Specialized Inventory Management operations and workflows within 14. Logistics & Supply Chain.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Line-Haul Fleet & Transport",
+        "Hub Sorting & Cross-Docking",
+        "Last-Mile Delivery & Pickups",
+        "Freight Forwarding & Customs"
+      ],
+      "specializedDesignations": [
+        "Inventory Management Lead",
+        "Inventory Management Specialist",
+        "Inventory Management Coordinator",
+        "Inventory Management Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Supply Chain Tower & Fleet Hub",
+      "customBadge": null,
+      "description": "Supply Chain Tower & Fleet Hub tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Fleet Drivers & Hub Operators",
+      "customBadge": null,
+      "description": "Fleet Drivers & Hub Operators tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Sorting Centers & Cross-Docks",
+      "customBadge": null,
+      "description": "Sorting Centers & Cross-Docks tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Driver Smart Cards & Yard Badges",
+      "customBadge": null,
+      "description": "Driver Smart Cards & Yard Badges tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Commercial Trucks, Vans & Forklifts",
+      "customBadge": null,
+      "description": "Commercial Trucks, Vans & Forklifts tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Route Manifests & Cargo Dispatches",
+      "customBadge": null,
+      "description": "Route Manifests & Cargo Dispatches tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Telematics Check-in & Trip Logs",
+      "customBadge": null,
+      "description": "Telematics Check-in & Trip Logs tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Long-Haul Rest Days & Driver Offs",
+      "customBadge": null,
+      "description": "Long-Haul Rest Days & Driver Offs tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Trip Allowances, Mileage & Driver Pay",
+      "customBadge": null,
+      "description": "Trip Allowances, Mileage & Driver Pay tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Highway Tolls, FastTag & Diesel Claims",
+      "customBadge": null,
+      "description": "Highway Tolls, FastTag & Diesel Claims tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Commercial Driver & Hub Crew ATS",
+      "customBadge": null,
+      "description": "Commercial Driver & Hub Crew ATS tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Logistics & Supply Chain Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 14. Logistics & Supply Chain operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Fleet Handover & Trip Settled Exit",
+      "customBadge": null,
+      "description": "Fleet Handover & Trip Settled Exit tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Breakdown Assistance & Hub Helpdesk",
+      "customBadge": null,
+      "description": "Breakdown Assistance & Hub Helpdesk tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Control Tower & Fleet Radio Chat",
+      "customBadge": null,
+      "description": "Control Tower & Fleet Radio Chat tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Highway Alerts & Weather Advisories",
+      "customBadge": null,
+      "description": "Highway Alerts & Weather Advisories tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "OTIF Performance & Fuel Audits",
+      "customBadge": null,
+      "description": "OTIF Performance & Fuel Audits tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Logistics & Supply Chain Settings",
+      "customBadge": null,
+      "description": "Logistics & Supply Chain Settings tailored specifically for 14. Logistics & Supply Chain operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Logistics & Supply Chain Offer letter",
+      "customBadge": null,
+      "description": "Logistics & Supply Chain Offer letter tailored specifically for 14. Logistics & Supply Chain operational model."
+    }
+  },
+  "departments": [
+    "Line-Haul Fleet & Transport",
+    "Hub Sorting & Cross-Docking",
+    "Last-Mile Delivery & Pickups",
+    "Freight Forwarding & Customs",
+    "Fleet Maintenance & Fuel Center",
+    "Cargo Safety & Transit Claims",
+    "Supply Chain Control Tower"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "VP Supply Chain / Chief Logistics Officer",
+    "managerLabel": "Distribution Hub Manager / Fleet Director",
+    "leadLabel": "Route Dispatch Lead / Yard Supervisor",
+    "specialistLabel": "Freight Pricing Analyst / Customs Specialist",
+    "associateLabel": "Forklift Operator / Commercial Driver",
+    "traineeLabel": "Logistics Trainee / Yard Apprentice"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Logistics Directorate",
+      "posts": [
+        "Chief Logistics Officer",
+        "VP Line-Haul Operations",
+        "Director of Supply Chain Tech",
+        "Head of Customs Broking"
+      ]
+    },
+    {
+      "groupName": "Hub & Fleet Managers",
+      "posts": [
+        "Regional Hub General Manager",
+        "Fleet Maintenance Manager",
+        "Control Tower Superintendent",
+        "Last-Mile City Manager"
+      ]
+    },
+    {
+      "groupName": "Dispatch Leads & Yard Heads",
+      "posts": [
+        "Chief Dispatcher",
+        "Yard Operations Supervisor",
+        "Line-Haul Route Planner",
+        "Cargo Safety Lead"
+      ]
+    },
+    {
+      "groupName": "Specialists & Customs Brokers",
+      "posts": [
+        "Customs Clearance Agent",
+        "Fleet Telematics Analyst",
+        "Hazardous Cargo Specialist",
+        "Inventory Controller"
+      ]
+    },
+    {
+      "groupName": "Drivers & Hub Crew",
+      "posts": [
+        "Heavy Vehicle Commercial Driver",
+        "Forklift Operator",
+        "Cross-Dock Sorter",
+        "Manifest Clerk"
+      ]
+    },
+    {
+      "groupName": "Apprentices & Trainees",
+      "posts": [
+        "Supply Chain Trainee",
+        "Fleet Maintenance Apprentice",
+        "Yard Intern",
+        "Logistics Operations Trainee"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Supply Chain Officers, Drivers & Dispatchers",
+    "unitTitle": "Distribution Hubs & Cross-Docks",
+    "taskTitle": "Freight Consignments & Manifests",
+    "assetTitle": "Fleet Trucks, Forklifts & Pallet Jacks",
+    "clientTitle": "Shippers, Consignees & Cargo Clients"
+  },
+  "kpis": [
+    {
+      "label": "On-Time In-Full (OTIF)",
+      "unit": "%",
+      "target": "97.8%"
+    },
+    {
+      "label": "Fleet Vehicle Utilization",
+      "unit": "%",
+      "target": "93.5%"
+    },
+    {
+      "label": "Average Dwell Time",
+      "unit": "Hours",
+      "target": "< 1.8h"
+    },
+    {
+      "label": "Transit Loss & Damage",
+      "unit": "%",
+      "target": "< 0.08%"
+    }
+  ]
+}

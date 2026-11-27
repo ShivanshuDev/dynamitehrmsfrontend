@@ -1,0 +1,109 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hrms-auth-hyperscale
+  namespace: production
+  labels:
+    app: hrms-auth-hyperscale
+    tier: edge-auth
+spec:
+  replicas: 20
+  selector:
+    matchLabels:
+      app: hrms-auth-hyperscale
+  template:
+    metadata:
+      labels:
+        app: hrms-auth-hyperscale
+    spec:
+      # Linux Kernel TCP & Socket tuning for 10M Concurrency
+      securityContext:
+        sysctls:
+          - name: net.core.somaxconn
+            value: "65535"
+          - name: net.ipv4.tcp_max_syn_backlog
+            value: "65535"
+          - name: net.ipv4.ip_local_port_range
+            value: "1024 65535"
+          - name: net.ipv4.tcp_tw_reuse
+            value: "1"
+          - name: net.ipv4.tcp_fin_timeout
+            value: "15"
+      containers:
+        - name: nextjs-auth-worker
+          image: weardynamite/hrms-next-app:latest
+          ports:
+            - containerPort: 3000
+          resources:
+            requests:
+              cpu: "1000m"
+              memory: "1536Mi"
+            limits:
+              cpu: "4000m"
+              memory: "4096Mi"
+          env:
+            - name: NODE_ENV
+              value: "production"
+            - name: KAFKA_WRITE_BEHIND_TOPIC
+              value: "hrms.auth.logins"
+            - name: CIRCUIT_BREAKER_P99_THRESHOLD_MS
+              value: "350"
+          readinessProbe:
+            httpGet:
+              path: /api/health
+              port: 3000
+            initialDelaySeconds: 3
+            periodSeconds: 2
+          livenessProbe:
+            httpGet:
+              path: /api/health
+              port: 3000
+            initialDelaySeconds: 10
+            periodSeconds: 5
+---
+# =========================================================================
+# Horizontal Pod Autoscaler (HPA) for 10 Million Concurrency Spikes
+# Scales from 20 baseline pods to 500 pods automatically during shift changes
+# =========================================================================
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: hrms-auth-hpa
+  namespace: production
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: hrms-auth-hyperscale
+  minReplicas: 20
+  maxReplicas: 500
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 65
+    - type: Resource
+      resource:
+        name: memory
+        target:
+          type: Utilization
+          averageUtilization: 75
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 0 # Instant scale-up during morning clock-in surge
+      policies:
+        - type: Percent
+          value: 100
+          periodSeconds: 15
+        - type: Pods
+          value: 50
+          periodSeconds: 15
+      selectPolicy: Max
+    scaleDown:
+      stabilizationWindowSeconds: 300 # 5 min cooldown to prevent flapping
+      policies:
+        - type: Percent
+          value: 10
+          periodSeconds: 60

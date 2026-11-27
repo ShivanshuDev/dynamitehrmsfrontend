@@ -1,0 +1,679 @@
+{
+  "sectorId": "education",
+  "sectorName": "2. Education",
+  "icon": "GraduationCap",
+  "badgeColor": "blue",
+  "categories": [
+    {
+      "id": "schools",
+      "name": "Schools",
+      "description": "Specialized Schools operations and workflows within 2. Education.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Academic Affairs & Curriculum",
+        "Admissions & Student Enrollment",
+        "Examinations, Evaluation & Records",
+        "Faculty of Engineering & Tech"
+      ],
+      "specializedDesignations": [
+        "Schools Lead",
+        "Schools Specialist",
+        "Schools Coordinator",
+        "Schools Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "colleges",
+      "name": "Colleges",
+      "description": "Specialized Colleges operations and workflows within 2. Education.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Academic Affairs & Curriculum",
+        "Admissions & Student Enrollment",
+        "Examinations, Evaluation & Records",
+        "Faculty of Engineering & Tech"
+      ],
+      "specializedDesignations": [
+        "Colleges Lead",
+        "Colleges Specialist",
+        "Colleges Coordinator",
+        "Colleges Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "universities",
+      "name": "Universities",
+      "description": "Specialized Universities operations and workflows within 2. Education.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Academic Affairs & Curriculum",
+        "Admissions & Student Enrollment",
+        "Examinations, Evaluation & Records",
+        "Faculty of Engineering & Tech"
+      ],
+      "specializedDesignations": [
+        "Universities Lead",
+        "Universities Specialist",
+        "Universities Coordinator",
+        "Universities Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "coaching_institutes",
+      "name": "Coaching Institutes",
+      "description": "Specialized Coaching Institutes operations and workflows within 2. Education.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Academic Affairs & Curriculum",
+        "Admissions & Student Enrollment",
+        "Examinations, Evaluation & Records",
+        "Faculty of Engineering & Tech"
+      ],
+      "specializedDesignations": [
+        "Coaching Institutes Lead",
+        "Coaching Institutes Specialist",
+        "Coaching Institutes Coordinator",
+        "Coaching Institutes Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "training_centers",
+      "name": "Training Centers",
+      "description": "Specialized Training Centers operations and workflows within 2. Education.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Academic Affairs & Curriculum",
+        "Admissions & Student Enrollment",
+        "Examinations, Evaluation & Records",
+        "Faculty of Engineering & Tech"
+      ],
+      "specializedDesignations": [
+        "Training Centers Lead",
+        "Training Centers Specialist",
+        "Training Centers Coordinator",
+        "Training Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "online_learning_platforms",
+      "name": "Online Learning Platforms",
+      "description": "Specialized Online Learning Platforms operations and workflows within 2. Education.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Academic Affairs & Curriculum",
+        "Admissions & Student Enrollment",
+        "Examinations, Evaluation & Records",
+        "Faculty of Engineering & Tech"
+      ],
+      "specializedDesignations": [
+        "Online Learning Platforms Lead",
+        "Online Learning Platforms Specialist",
+        "Online Learning Platforms Coordinator",
+        "Online Learning Platforms Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "skill_development_centers",
+      "name": "Skill Development Centers",
+      "description": "Specialized Skill Development Centers operations and workflows within 2. Education.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Academic Affairs & Curriculum",
+        "Admissions & Student Enrollment",
+        "Examinations, Evaluation & Records",
+        "Faculty of Engineering & Tech"
+      ],
+      "specializedDesignations": [
+        "Skill Development Centers Lead",
+        "Skill Development Centers Specialist",
+        "Skill Development Centers Coordinator",
+        "Skill Development Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "day_care_centers",
+      "name": "Day Care Centers",
+      "description": "Specialized Day Care Centers operations and workflows within 2. Education.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Academic Affairs & Curriculum",
+        "Admissions & Student Enrollment",
+        "Examinations, Evaluation & Records",
+        "Faculty of Engineering & Tech"
+      ],
+      "specializedDesignations": [
+        "Day Care Centers Lead",
+        "Day Care Centers Specialist",
+        "Day Care Centers Coordinator",
+        "Day Care Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "montessori_schools",
+      "name": "Montessori Schools",
+      "description": "Specialized Montessori Schools operations and workflows within 2. Education.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Academic Affairs & Curriculum",
+        "Admissions & Student Enrollment",
+        "Examinations, Evaluation & Records",
+        "Faculty of Engineering & Tech"
+      ],
+      "specializedDesignations": [
+        "Montessori Schools Lead",
+        "Montessori Schools Specialist",
+        "Montessori Schools Coordinator",
+        "Montessori Schools Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "libraries",
+      "name": "Libraries",
+      "description": "Specialized Libraries operations and workflows within 2. Education.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Academic Affairs & Curriculum",
+        "Admissions & Student Enrollment",
+        "Examinations, Evaluation & Records",
+        "Faculty of Engineering & Tech"
+      ],
+      "specializedDesignations": [
+        "Libraries Lead",
+        "Libraries Specialist",
+        "Libraries Coordinator",
+        "Libraries Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "vocational_institutes",
+      "name": "Vocational Institutes",
+      "description": "Specialized Vocational Institutes operations and workflows within 2. Education.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Academic Affairs & Curriculum",
+        "Admissions & Student Enrollment",
+        "Examinations, Evaluation & Records",
+        "Faculty of Engineering & Tech"
+      ],
+      "specializedDesignations": [
+        "Vocational Institutes Lead",
+        "Vocational Institutes Specialist",
+        "Vocational Institutes Coordinator",
+        "Vocational Institutes Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Academic Directorate & Campus Hub",
+      "customBadge": null,
+      "description": "Academic Directorate & Campus Hub tailored specifically for 2. Education operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Faculty & Staff Directory",
+      "customBadge": null,
+      "description": "Faculty & Staff Directory tailored specifically for 2. Education operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Colleges & Academic Departments",
+      "customBadge": null,
+      "description": "Colleges & Academic Departments tailored specifically for 2. Education operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Campus RFID & Library Passes",
+      "customBadge": null,
+      "description": "Campus RFID & Library Passes tailored specifically for 2. Education operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Laboratories & Digital Classrooms",
+      "customBadge": null,
+      "description": "Laboratories & Digital Classrooms tailored specifically for 2. Education operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Accreditation (NAAC/UGC) & Syllabus",
+      "customBadge": null,
+      "description": "Accreditation (NAAC/UGC) & Syllabus tailored specifically for 2. Education operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Lecture & Faculty Attendance",
+      "customBadge": null,
+      "description": "Lecture & Faculty Attendance tailored specifically for 2. Education operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Sabbatical & Vacation Leaves",
+      "customBadge": null,
+      "description": "Sabbatical & Vacation Leaves tailored specifically for 2. Education operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Faculty UGC / 7th Pay Scale",
+      "customBadge": null,
+      "description": "Faculty UGC / 7th Pay Scale tailored specifically for 2. Education operational model."
+    },
+    "expenses": {
+      "enabled": false,
+      "customTitle": "Education Expenses",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 2. Education operational requirements."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Professor & Lecturer Hiring",
+      "customBadge": null,
+      "description": "Professor & Lecturer Hiring tailored specifically for 2. Education operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Academic Research & Citations Appraisals",
+      "customBadge": null,
+      "description": "Academic Research & Citations Appraisals tailored specifically for 2. Education operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Faculty Sabbatical & Exit Clearance",
+      "customBadge": null,
+      "description": "Faculty Sabbatical & Exit Clearance tailored specifically for 2. Education operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Campus IT & Facilities Support",
+      "customBadge": null,
+      "description": "Campus IT & Facilities Support tailored specifically for 2. Education operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Department Faculty & Staff Exchange",
+      "customBadge": null,
+      "description": "Department Faculty & Staff Exchange tailored specifically for 2. Education operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Campus Notices & Exam Circulars",
+      "customBadge": null,
+      "description": "Campus Notices & Exam Circulars tailored specifically for 2. Education operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "NIRF, NAAC & Student Audits",
+      "customBadge": null,
+      "description": "NIRF, NAAC & Student Audits tailored specifically for 2. Education operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Education Settings",
+      "customBadge": null,
+      "description": "Education Settings tailored specifically for 2. Education operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Education Offer letter",
+      "customBadge": null,
+      "description": "Education Offer letter tailored specifically for 2. Education operational model."
+    }
+  },
+  "departments": [
+    "Academic Affairs & Curriculum",
+    "Admissions & Student Enrollment",
+    "Examinations, Evaluation & Records",
+    "Faculty of Engineering & Tech",
+    "Faculty of Management & Arts",
+    "Student Welfare & Hostels",
+    "Central Library & Digital Archives",
+    "Research, Grants & Innovation",
+    "Campus Administration & Facilities"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chancellor / Principal / Director",
+    "managerLabel": "Academic Dean / Department Head",
+    "leadLabel": "Professor / Senior Academic Chair",
+    "specialistLabel": "Associate / Assistant Professor",
+    "associateLabel": "Lecturer / Lab Instructor / Teacher",
+    "traineeLabel": "Teaching Assistant / Research Scholar"
+  },
+  "postGroups": [
+    {
+      "groupName": "Directorate & Academic Council",
+      "posts": [
+        "Vice-Chancellor",
+        "Principal / Dean",
+        "Registrar",
+        "Director Academic Affairs"
+      ]
+    },
+    {
+      "groupName": "Department Chairs & Heads",
+      "posts": [
+        "HOD Computer Science",
+        "HOD Management Studies",
+        "Controller of Examinations",
+        "Chief Librarian"
+      ]
+    },
+    {
+      "groupName": "Professors & Lead Faculty",
+      "posts": [
+        "Distinguished Professor",
+        "Senior Chair Professor",
+        "Curriculum Architect",
+        "Lead Researcher"
+      ]
+    },
+    {
+      "groupName": "Lecturers & Subject Faculty",
+      "posts": [
+        "Associate Professor",
+        "Assistant Professor",
+        "Senior Lecturer",
+        "Academic Counselor"
+      ]
+    },
+    {
+      "groupName": "Instructors & Lab Technicians",
+      "posts": [
+        "Lab Instructor",
+        "Subject Teacher",
+        "Campus Network Officer",
+        "Examination Officer"
+      ]
+    },
+    {
+      "groupName": "Teaching Assistants & Fellows",
+      "posts": [
+        "Graduate Teaching Assistant (TA)",
+        "Research Fellow (JRF)",
+        "Trainee Teacher",
+        "Library Assistant"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Faculty, Deans & Staff",
+    "unitTitle": "Schools & Academic Depts",
+    "taskTitle": "Accreditation & Syllabi Tasks",
+    "assetTitle": "Science Labs & Smart Classrooms",
+    "clientTitle": "Students, Scholars & Parents"
+  },
+  "kpis": [
+    {
+      "label": "Student Retention Ratio",
+      "unit": "%",
+      "target": "96.2%"
+    },
+    {
+      "label": "Faculty Course Coverage",
+      "unit": "%",
+      "target": "100%"
+    },
+    {
+      "label": "NAAC / NIRF Score",
+      "unit": "Score",
+      "target": "3.85 / 4.0"
+    },
+    {
+      "label": "Student-to-Faculty Ratio",
+      "unit": "Ratio",
+      "target": "15:1"
+    }
+  ]
+}

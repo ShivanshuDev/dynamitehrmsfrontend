@@ -1,0 +1,520 @@
+{
+  "sectorId": "ecommerce",
+  "sectorName": "8. E-Commerce",
+  "icon": "ShoppingCart",
+  "badgeColor": "purple",
+  "categories": [
+    {
+      "id": "online_shopping",
+      "name": "Online Shopping",
+      "description": "Specialized Online Shopping operations and workflows within 8. E-Commerce.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Digital Marketplace & Category Growth",
+        "Fulfillment Center & Warehouse Ops",
+        "Performance Marketing, SEO & Ads",
+        "Catalog & Product Imagery Studio"
+      ],
+      "specializedDesignations": [
+        "Online Shopping Lead",
+        "Online Shopping Specialist",
+        "Online Shopping Coordinator",
+        "Online Shopping Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "marketplace",
+      "name": "Marketplace",
+      "description": "Specialized Marketplace operations and workflows within 8. E-Commerce.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Digital Marketplace & Category Growth",
+        "Fulfillment Center & Warehouse Ops",
+        "Performance Marketing, SEO & Ads",
+        "Catalog & Product Imagery Studio"
+      ],
+      "specializedDesignations": [
+        "Marketplace Lead",
+        "Marketplace Specialist",
+        "Marketplace Coordinator",
+        "Marketplace Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "d2c_brands",
+      "name": "D2C Brands",
+      "description": "Specialized D2C Brands operations and workflows within 8. E-Commerce.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Digital Marketplace & Category Growth",
+        "Fulfillment Center & Warehouse Ops",
+        "Performance Marketing, SEO & Ads",
+        "Catalog & Product Imagery Studio"
+      ],
+      "specializedDesignations": [
+        "D2C Brands Lead",
+        "D2C Brands Specialist",
+        "D2C Brands Coordinator",
+        "D2C Brands Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "grocery_delivery",
+      "name": "Grocery Delivery",
+      "description": "Specialized Grocery Delivery operations and workflows within 8. E-Commerce.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Digital Marketplace & Category Growth",
+        "Fulfillment Center & Warehouse Ops",
+        "Performance Marketing, SEO & Ads",
+        "Catalog & Product Imagery Studio"
+      ],
+      "specializedDesignations": [
+        "Grocery Delivery Lead",
+        "Grocery Delivery Specialist",
+        "Grocery Delivery Coordinator",
+        "Grocery Delivery Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "food_delivery",
+      "name": "Food Delivery",
+      "description": "Specialized Food Delivery operations and workflows within 8. E-Commerce.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Digital Marketplace & Category Growth",
+        "Fulfillment Center & Warehouse Ops",
+        "Performance Marketing, SEO & Ads",
+        "Catalog & Product Imagery Studio"
+      ],
+      "specializedDesignations": [
+        "Food Delivery Lead",
+        "Food Delivery Specialist",
+        "Food Delivery Coordinator",
+        "Food Delivery Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "b2b_commerce",
+      "name": "B2B Commerce",
+      "description": "Specialized B2B Commerce operations and workflows within 8. E-Commerce.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Digital Marketplace & Category Growth",
+        "Fulfillment Center & Warehouse Ops",
+        "Performance Marketing, SEO & Ads",
+        "Catalog & Product Imagery Studio"
+      ],
+      "specializedDesignations": [
+        "B2B Commerce Lead",
+        "B2B Commerce Specialist",
+        "B2B Commerce Coordinator",
+        "B2B Commerce Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "wholesale_platforms",
+      "name": "Wholesale Platforms",
+      "description": "Specialized Wholesale Platforms operations and workflows within 8. E-Commerce.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Digital Marketplace & Category Growth",
+        "Fulfillment Center & Warehouse Ops",
+        "Performance Marketing, SEO & Ads",
+        "Catalog & Product Imagery Studio"
+      ],
+      "specializedDesignations": [
+        "Wholesale Platforms Lead",
+        "Wholesale Platforms Specialist",
+        "Wholesale Platforms Coordinator",
+        "Wholesale Platforms Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Marketplace Metrics & Fulfillment Hub",
+      "customBadge": null,
+      "description": "Marketplace Metrics & Fulfillment Hub tailored specifically for 8. E-Commerce operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Operations Staff & Seller Support",
+      "customBadge": null,
+      "description": "Operations Staff & Seller Support tailored specifically for 8. E-Commerce operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Category Desks & Fulfillment Centers",
+      "customBadge": null,
+      "description": "Category Desks & Fulfillment Centers tailored specifically for 8. E-Commerce operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Fulfillment Center Badges & Passes",
+      "customBadge": null,
+      "description": "Fulfillment Center Badges & Passes tailored specifically for 8. E-Commerce operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Warehouse Racks, Scanners & Laptops",
+      "customBadge": null,
+      "description": "Warehouse Racks, Scanners & Laptops tailored specifically for 8. E-Commerce operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Daily Order Batches & Catalog Audits",
+      "customBadge": null,
+      "description": "Daily Order Batches & Catalog Audits tailored specifically for 8. E-Commerce operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Warehouse Shift Clocking & Biometrics",
+      "customBadge": null,
+      "description": "Warehouse Shift Clocking & Biometrics tailored specifically for 8. E-Commerce operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Peak-Season Shifts & Duty Leaves",
+      "customBadge": null,
+      "description": "Peak-Season Shifts & Duty Leaves tailored specifically for 8. E-Commerce operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Fulfillment & Corporate Staff Payroll",
+      "customBadge": null,
+      "description": "Fulfillment & Corporate Staff Payroll tailored specifically for 8. E-Commerce operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Marketing Campaigns & Cloud SaaS Claims",
+      "customBadge": null,
+      "description": "Marketing Campaigns & Cloud SaaS Claims tailored specifically for 8. E-Commerce operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Growth Marketers & Warehouse Staff ATS",
+      "customBadge": null,
+      "description": "Growth Marketers & Warehouse Staff ATS tailored specifically for 8. E-Commerce operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Order SLA & Growth Targets OKRs",
+      "customBadge": null,
+      "description": "Order SLA & Growth Targets OKRs tailored specifically for 8. E-Commerce operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Hub Asset Clearance & Final Settlement",
+      "customBadge": null,
+      "description": "Hub Asset Clearance & Final Settlement tailored specifically for 8. E-Commerce operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Seller & Tech Integration Helpdesk",
+      "customBadge": null,
+      "description": "Seller & Tech Integration Helpdesk tailored specifically for 8. E-Commerce operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Hub Dispatch & Operations Team Chat",
+      "customBadge": null,
+      "description": "Hub Dispatch & Operations Team Chat tailored specifically for 8. E-Commerce operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Flash Deal Alerts & Operational Bulletins",
+      "customBadge": null,
+      "description": "Flash Deal Alerts & Operational Bulletins tailored specifically for 8. E-Commerce operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Fulfillment SLA & Unit Economics Reports",
+      "customBadge": null,
+      "description": "Fulfillment SLA & Unit Economics Reports tailored specifically for 8. E-Commerce operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "E-Commerce Settings",
+      "customBadge": null,
+      "description": "E-Commerce Settings tailored specifically for 8. E-Commerce operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "E-Commerce Offer letter",
+      "customBadge": null,
+      "description": "E-Commerce Offer letter tailored specifically for 8. E-Commerce operational model."
+    }
+  },
+  "departments": [
+    "Digital Marketplace & Category Growth",
+    "Fulfillment Center & Warehouse Ops",
+    "Performance Marketing, SEO & Ads",
+    "Catalog & Product Imagery Studio",
+    "Logistics, Last-Mile & Reverse Pickups",
+    "Seller Onboarding & Vendor Relations",
+    "Customer Experience & Dispute Resolution"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief E-commerce Officer / VP Fulfillment",
+    "managerLabel": "Category Director / Hub Operations Manager",
+    "leadLabel": "Logistics Lead / Senior Catalog Architect",
+    "specialistLabel": "SEO/SEM Specialist / Inventory Analyst",
+    "associateLabel": "Fulfillment Associate / Customer Care Rep",
+    "traineeLabel": "Operations Intern / Catalog Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "E-commerce Executive Council",
+      "posts": [
+        "VP Online Marketplace",
+        "Chief Commercial Officer",
+        "Director of Fulfillment",
+        "Head of Growth"
+      ]
+    },
+    {
+      "groupName": "Category & Warehouse Directors",
+      "posts": [
+        "Category General Manager",
+        "Fulfillment Hub Manager",
+        "Customer Experience Head",
+        "Last-Mile Delivery Head"
+      ]
+    },
+    {
+      "groupName": "Growth Leads & Architects",
+      "posts": [
+        "Lead Digital Marketer",
+        "Senior Catalog Specialist",
+        "Warehouse Operations Lead",
+        "Logistics Analyst"
+      ]
+    },
+    {
+      "groupName": "Analysts & Coordinators",
+      "posts": [
+        "Seller Relationship Manager",
+        "PPC Campaign Specialist",
+        "Return & Refund Analyst",
+        "Quality Auditor"
+      ]
+    },
+    {
+      "groupName": "Operators & Care Agents",
+      "posts": [
+        "Fulfillment Picker/Packer",
+        "Customer Support Agent",
+        "Catalog Upload Specialist",
+        "Dispatch Associate"
+      ]
+    },
+    {
+      "groupName": "E-com Trainees & Apprentices",
+      "posts": [
+        "E-commerce Intern",
+        "Catalog Trainee",
+        "Warehouse Operations Trainee",
+        "Social Media Apprentice"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "E-commerce Operators & Catalog Leads",
+    "unitTitle": "Fulfillment Hubs & Category Pods",
+    "taskTitle": "Order Fulfillment & Catalog Tasks",
+    "assetTitle": "Sorting Rigs, Scanners & Cloud Hubs",
+    "clientTitle": "Online Buyers & Marketplace Sellers"
+  },
+  "kpis": [
+    {
+      "label": "Order Dispatch TAT",
+      "unit": "%",
+      "target": "96.8%"
+    },
+    {
+      "label": "Return to Origin (RTO)",
+      "unit": "%",
+      "target": "< 6.2%"
+    },
+    {
+      "label": "Conversion Rate",
+      "unit": "%",
+      "target": "3.8%"
+    },
+    {
+      "label": "Customer First Response",
+      "unit": "mins",
+      "target": "< 2.5m"
+    }
+  ]
+}

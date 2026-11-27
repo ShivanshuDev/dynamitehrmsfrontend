@@ -1,0 +1,388 @@
+{
+  "sectorId": "import_export",
+  "sectorName": "43. Import & Export",
+  "icon": "Globe",
+  "badgeColor": "cyan",
+  "categories": [
+    {
+      "id": "export_houses",
+      "name": "Export Houses",
+      "description": "Specialized Export Houses operations and workflows within 43. Import & Export.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "International Trade & Export Documentation",
+        "Customs Clearance & Tariff Classification",
+        "Letter of Credit (LC) & Trade Finance",
+        "Freight Forwarding & Container Bookings"
+      ],
+      "specializedDesignations": [
+        "Export Houses Lead",
+        "Export Houses Specialist",
+        "Export Houses Coordinator",
+        "Export Houses Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "import_companies",
+      "name": "Import Companies",
+      "description": "Specialized Import Companies operations and workflows within 43. Import & Export.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "International Trade & Export Documentation",
+        "Customs Clearance & Tariff Classification",
+        "Letter of Credit (LC) & Trade Finance",
+        "Freight Forwarding & Container Bookings"
+      ],
+      "specializedDesignations": [
+        "Import Companies Lead",
+        "Import Companies Specialist",
+        "Import Companies Coordinator",
+        "Import Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "trading_companies",
+      "name": "Trading Companies",
+      "description": "Specialized Trading Companies operations and workflows within 43. Import & Export.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "International Trade & Export Documentation",
+        "Customs Clearance & Tariff Classification",
+        "Letter of Credit (LC) & Trade Finance",
+        "Freight Forwarding & Container Bookings"
+      ],
+      "specializedDesignations": [
+        "Trading Companies Lead",
+        "Trading Companies Specialist",
+        "Trading Companies Coordinator",
+        "Trading Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "customs_brokers",
+      "name": "Customs Brokers",
+      "description": "Specialized Customs Brokers operations and workflows within 43. Import & Export.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "International Trade & Export Documentation",
+        "Customs Clearance & Tariff Classification",
+        "Letter of Credit (LC) & Trade Finance",
+        "Freight Forwarding & Container Bookings"
+      ],
+      "specializedDesignations": [
+        "Customs Brokers Lead",
+        "Customs Brokers Specialist",
+        "Customs Brokers Coordinator",
+        "Customs Brokers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Import & Export Dashboard",
+      "customBadge": null,
+      "description": "Import & Export Dashboard tailored specifically for 43. Import & Export operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Import & Export Employee",
+      "customBadge": null,
+      "description": "Import & Export Employee tailored specifically for 43. Import & Export operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Import & Export Department",
+      "customBadge": null,
+      "description": "Import & Export Department tailored specifically for 43. Import & Export operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Import & Export Id card",
+      "customBadge": null,
+      "description": "Import & Export Id card tailored specifically for 43. Import & Export operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Import & Export Assets",
+      "customBadge": null,
+      "description": "Import & Export Assets tailored specifically for 43. Import & Export operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Import & Export Tasks",
+      "customBadge": null,
+      "description": "Import & Export Tasks tailored specifically for 43. Import & Export operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Import & Export Attendance",
+      "customBadge": null,
+      "description": "Import & Export Attendance tailored specifically for 43. Import & Export operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Import & Export Leave",
+      "customBadge": null,
+      "description": "Import & Export Leave tailored specifically for 43. Import & Export operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Import & Export Payroll",
+      "customBadge": null,
+      "description": "Import & Export Payroll tailored specifically for 43. Import & Export operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Import & Export Expenses",
+      "customBadge": null,
+      "description": "Import & Export Expenses tailored specifically for 43. Import & Export operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Import & Export Recruitment",
+      "customBadge": null,
+      "description": "Import & Export Recruitment tailored specifically for 43. Import & Export operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Import & Export Performance",
+      "customBadge": null,
+      "description": "Import & Export Performance tailored specifically for 43. Import & Export operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Import & Export Offboarding",
+      "customBadge": null,
+      "description": "Import & Export Offboarding tailored specifically for 43. Import & Export operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Import & Export Helpdesk",
+      "customBadge": null,
+      "description": "Import & Export Helpdesk tailored specifically for 43. Import & Export operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Import & Export Chat",
+      "customBadge": null,
+      "description": "Import & Export Chat tailored specifically for 43. Import & Export operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Import & Export Broadcast",
+      "customBadge": null,
+      "description": "Import & Export Broadcast tailored specifically for 43. Import & Export operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Import & Export Reports",
+      "customBadge": null,
+      "description": "Import & Export Reports tailored specifically for 43. Import & Export operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Import & Export Settings",
+      "customBadge": null,
+      "description": "Import & Export Settings tailored specifically for 43. Import & Export operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Import & Export Offer letter",
+      "customBadge": null,
+      "description": "Import & Export Offer letter tailored specifically for 43. Import & Export operational model."
+    }
+  },
+  "departments": [
+    "International Trade & Export Documentation",
+    "Customs Clearance & Tariff Classification",
+    "Letter of Credit (LC) & Trade Finance",
+    "Freight Forwarding & Container Bookings",
+    "Foreign Trade Policy & Duty Drawbacks",
+    "Marine Cargo Insurance & Inspection"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Director of Global Trade",
+    "managerLabel": "Export-Import Operations Manager",
+    "leadLabel": "Senior Customs Broker Lead",
+    "specialistLabel": "Trade Finance Specialist",
+    "associateLabel": "Documentation Officer",
+    "traineeLabel": "EXIM Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Director of Global Trade",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Export-Import Operations Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Senior Customs Broker Lead",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Trade Finance Specialist",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Documentation Officer",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "EXIM Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Trade Officers, Customs Agents & Brokers",
+    "unitTitle": "Export Desks & Custom Clearance Bays",
+    "taskTitle": "Bill of Lading & Letter of Credit Tasks",
+    "assetTitle": "Customs Terminals & Cargo Scanning Consoles",
+    "clientTitle": "Foreign Importers & Domestic Exporters"
+  },
+  "kpis": [
+    {
+      "label": "Customs Clearance Cycle Time",
+      "unit": "Hours",
+      "target": "< 12h"
+    },
+    {
+      "label": "Letter of Credit Compliance",
+      "unit": "%",
+      "target": "100%"
+    },
+    {
+      "label": "Export Consignment OTIF",
+      "unit": "%",
+      "target": "98.2%"
+    }
+  ]
+}

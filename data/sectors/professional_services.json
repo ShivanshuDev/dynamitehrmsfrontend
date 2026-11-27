@@ -1,0 +1,431 @@
+{
+  "sectorId": "professional_services",
+  "sectorName": "41. Professional Services",
+  "icon": "Building",
+  "badgeColor": "slate",
+  "categories": [
+    {
+      "id": "chartered_accountants",
+      "name": "Chartered Accountants",
+      "description": "Specialized Chartered Accountants operations and workflows within 41. Professional Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Professional Services Executive Operations",
+        "Professional Services Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Chartered Accountants Lead",
+        "Chartered Accountants Specialist",
+        "Chartered Accountants Coordinator",
+        "Chartered Accountants Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "company_secretaries",
+      "name": "Company Secretaries",
+      "description": "Specialized Company Secretaries operations and workflows within 41. Professional Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Professional Services Executive Operations",
+        "Professional Services Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Company Secretaries Lead",
+        "Company Secretaries Specialist",
+        "Company Secretaries Coordinator",
+        "Company Secretaries Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "auditors",
+      "name": "Auditors",
+      "description": "Specialized Auditors operations and workflows within 41. Professional Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Professional Services Executive Operations",
+        "Professional Services Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Auditors Lead",
+        "Auditors Specialist",
+        "Auditors Coordinator",
+        "Auditors Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "business_consultants",
+      "name": "Business Consultants",
+      "description": "Specialized Business Consultants operations and workflows within 41. Professional Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Professional Services Executive Operations",
+        "Professional Services Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Business Consultants Lead",
+        "Business Consultants Specialist",
+        "Business Consultants Coordinator",
+        "Business Consultants Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "tax_consultants",
+      "name": "Tax Consultants",
+      "description": "Specialized Tax Consultants operations and workflows within 41. Professional Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Professional Services Executive Operations",
+        "Professional Services Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Tax Consultants Lead",
+        "Tax Consultants Specialist",
+        "Tax Consultants Coordinator",
+        "Tax Consultants Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Professional Services Dashboard",
+      "customBadge": null,
+      "description": "Professional Services Dashboard tailored specifically for 41. Professional Services operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Professional Services Employee",
+      "customBadge": null,
+      "description": "Professional Services Employee tailored specifically for 41. Professional Services operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Professional Services Department",
+      "customBadge": null,
+      "description": "Professional Services Department tailored specifically for 41. Professional Services operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Professional Services Id card",
+      "customBadge": null,
+      "description": "Professional Services Id card tailored specifically for 41. Professional Services operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Professional Services Assets",
+      "customBadge": null,
+      "description": "Professional Services Assets tailored specifically for 41. Professional Services operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Professional Services Tasks",
+      "customBadge": null,
+      "description": "Professional Services Tasks tailored specifically for 41. Professional Services operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Professional Services Attendance",
+      "customBadge": null,
+      "description": "Professional Services Attendance tailored specifically for 41. Professional Services operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Professional Services Leave",
+      "customBadge": null,
+      "description": "Professional Services Leave tailored specifically for 41. Professional Services operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Professional Services Payroll",
+      "customBadge": null,
+      "description": "Professional Services Payroll tailored specifically for 41. Professional Services operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Professional Services Expenses",
+      "customBadge": null,
+      "description": "Professional Services Expenses tailored specifically for 41. Professional Services operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Professional Services Recruitment",
+      "customBadge": null,
+      "description": "Professional Services Recruitment tailored specifically for 41. Professional Services operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Professional Services Performance",
+      "customBadge": null,
+      "description": "Professional Services Performance tailored specifically for 41. Professional Services operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Professional Services Offboarding",
+      "customBadge": null,
+      "description": "Professional Services Offboarding tailored specifically for 41. Professional Services operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Professional Services Helpdesk",
+      "customBadge": null,
+      "description": "Professional Services Helpdesk tailored specifically for 41. Professional Services operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Professional Services Chat",
+      "customBadge": null,
+      "description": "Professional Services Chat tailored specifically for 41. Professional Services operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Professional Services Broadcast",
+      "customBadge": null,
+      "description": "Professional Services Broadcast tailored specifically for 41. Professional Services operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Professional Services Reports",
+      "customBadge": null,
+      "description": "Professional Services Reports tailored specifically for 41. Professional Services operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Professional Services Settings",
+      "customBadge": null,
+      "description": "Professional Services Settings tailored specifically for 41. Professional Services operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Professional Services Offer letter",
+      "customBadge": null,
+      "description": "Professional Services Offer letter tailored specifically for 41. Professional Services operational model."
+    }
+  },
+  "departments": [
+    "Professional Services Executive Operations",
+    "Professional Services Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - Professional Services",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - Professional Services",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Professional Services Personnel & Specialists",
+    "unitTitle": "Professional Services Units & Divisions",
+    "taskTitle": "Professional Services Work Orders & Tasks",
+    "assetTitle": "Professional Services Equipment & Assets",
+    "clientTitle": "Professional Services Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "Professional Services Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "sectorId": "bpo_kpo",
+  "sectorName": "48. BPO & KPO",
+  "icon": "Headset",
+  "badgeColor": "indigo",
+  "categories": [
+    {
+      "id": "call_centers",
+      "name": "Call Centers",
+      "description": "Specialized Call Centers operations and workflows within 48. BPO & KPO.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Customer Voice Support Operations",
+        "Back-Office Processing & Data Entry",
+        "Quality Assurance & Call Auditing",
+        "Workforce Management & Shift Rostering"
+      ],
+      "specializedDesignations": [
+        "Call Centers Lead",
+        "Call Centers Specialist",
+        "Call Centers Coordinator",
+        "Call Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "customer_support",
+      "name": "Customer Support",
+      "description": "Specialized Customer Support operations and workflows within 48. BPO & KPO.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Customer Voice Support Operations",
+        "Back-Office Processing & Data Entry",
+        "Quality Assurance & Call Auditing",
+        "Workforce Management & Shift Rostering"
+      ],
+      "specializedDesignations": [
+        "Customer Support Lead",
+        "Customer Support Specialist",
+        "Customer Support Coordinator",
+        "Customer Support Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "technical_support",
+      "name": "Technical Support",
+      "description": "Specialized Technical Support operations and workflows within 48. BPO & KPO.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Customer Voice Support Operations",
+        "Back-Office Processing & Data Entry",
+        "Quality Assurance & Call Auditing",
+        "Workforce Management & Shift Rostering"
+      ],
+      "specializedDesignations": [
+        "Technical Support Lead",
+        "Technical Support Specialist",
+        "Technical Support Coordinator",
+        "Technical Support Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "knowledge_process_outsourcing",
+      "name": "Knowledge Process Outsourcing",
+      "description": "Specialized Knowledge Process Outsourcing operations and workflows within 48. BPO & KPO.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Customer Voice Support Operations",
+        "Back-Office Processing & Data Entry",
+        "Quality Assurance & Call Auditing",
+        "Workforce Management & Shift Rostering"
+      ],
+      "specializedDesignations": [
+        "Knowledge Process Outsourcing Lead",
+        "Knowledge Process Outsourcing Specialist",
+        "Knowledge Process Outsourcing Coordinator",
+        "Knowledge Process Outsourcing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "shared_services",
+      "name": "Shared Services",
+      "description": "Specialized Shared Services operations and workflows within 48. BPO & KPO.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Customer Voice Support Operations",
+        "Back-Office Processing & Data Entry",
+        "Quality Assurance & Call Auditing",
+        "Workforce Management & Shift Rostering"
+      ],
+      "specializedDesignations": [
+        "Shared Services Lead",
+        "Shared Services Specialist",
+        "Shared Services Coordinator",
+        "Shared Services Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Dashboard",
+      "customBadge": null,
+      "description": "BPO & KPO Dashboard tailored specifically for 48. BPO & KPO operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Employee",
+      "customBadge": null,
+      "description": "BPO & KPO Employee tailored specifically for 48. BPO & KPO operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Department",
+      "customBadge": null,
+      "description": "BPO & KPO Department tailored specifically for 48. BPO & KPO operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Id card",
+      "customBadge": null,
+      "description": "BPO & KPO Id card tailored specifically for 48. BPO & KPO operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Assets",
+      "customBadge": null,
+      "description": "BPO & KPO Assets tailored specifically for 48. BPO & KPO operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Tasks",
+      "customBadge": null,
+      "description": "BPO & KPO Tasks tailored specifically for 48. BPO & KPO operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Attendance",
+      "customBadge": null,
+      "description": "BPO & KPO Attendance tailored specifically for 48. BPO & KPO operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Leave",
+      "customBadge": null,
+      "description": "BPO & KPO Leave tailored specifically for 48. BPO & KPO operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Payroll",
+      "customBadge": null,
+      "description": "BPO & KPO Payroll tailored specifically for 48. BPO & KPO operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Expenses",
+      "customBadge": null,
+      "description": "BPO & KPO Expenses tailored specifically for 48. BPO & KPO operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Recruitment",
+      "customBadge": null,
+      "description": "BPO & KPO Recruitment tailored specifically for 48. BPO & KPO operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Performance",
+      "customBadge": null,
+      "description": "BPO & KPO Performance tailored specifically for 48. BPO & KPO operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Offboarding",
+      "customBadge": null,
+      "description": "BPO & KPO Offboarding tailored specifically for 48. BPO & KPO operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Helpdesk",
+      "customBadge": null,
+      "description": "BPO & KPO Helpdesk tailored specifically for 48. BPO & KPO operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Chat",
+      "customBadge": null,
+      "description": "BPO & KPO Chat tailored specifically for 48. BPO & KPO operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Broadcast",
+      "customBadge": null,
+      "description": "BPO & KPO Broadcast tailored specifically for 48. BPO & KPO operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Reports",
+      "customBadge": null,
+      "description": "BPO & KPO Reports tailored specifically for 48. BPO & KPO operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Settings",
+      "customBadge": null,
+      "description": "BPO & KPO Settings tailored specifically for 48. BPO & KPO operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "BPO & KPO Offer letter",
+      "customBadge": null,
+      "description": "BPO & KPO Offer letter tailored specifically for 48. BPO & KPO operational model."
+    }
+  },
+  "departments": [
+    "Customer Voice Support Operations",
+    "Back-Office Processing & Data Entry",
+    "Quality Assurance & Call Auditing",
+    "Workforce Management & Shift Rostering",
+    "Knowledge Process Outsourcing (KPO)",
+    "Client Relations & SLA Governance"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "VP Business Process Operations",
+    "managerLabel": "Senior Operations Manager",
+    "leadLabel": "Team Lead (TL) - Voice/Non-Voice",
+    "specialistLabel": "Quality Auditor / Process Trainer",
+    "associateLabel": "Customer Support Executive (CSE)",
+    "traineeLabel": "Process Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "VP Business Process Operations",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Senior Operations Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead (TL) - Voice/Non-Voice",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Quality Auditor / Process Trainer",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Customer Support Executive (CSE)",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Process Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Process Executives, Team Leads & Analysts",
+    "unitTitle": "Call Floors & Process Bays",
+    "taskTitle": "Call Queues, Ticket Batches & Audits",
+    "assetTitle": "VoIP Headsets, Dual Monitors & Workstations",
+    "clientTitle": "Enterprise Process Clients & End Users"
+  },
+  "kpis": [
+    {
+      "label": "First Contact Resolution (FCR)",
+      "unit": "%",
+      "target": "88.5%"
+    },
+    {
+      "label": "Average Handling Time (AHT)",
+      "unit": "secs",
+      "target": "< 280s"
+    },
+    {
+      "label": "Customer Satisfaction (CSAT)",
+      "unit": "%",
+      "target": "94.2%"
+    }
+  ]
+}

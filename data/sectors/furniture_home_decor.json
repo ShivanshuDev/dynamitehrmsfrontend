@@ -1,0 +1,431 @@
+{
+  "sectorId": "furniture_home_decor",
+  "sectorName": "32. Furniture & Home Decor",
+  "icon": "Building",
+  "badgeColor": "orange",
+  "categories": [
+    {
+      "id": "furniture_manufacturing",
+      "name": "Furniture Manufacturing",
+      "description": "Specialized Furniture Manufacturing operations and workflows within 32. Furniture & Home Decor.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Furniture & Home Decor Executive Operations",
+        "Furniture & Home Decor Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Furniture Manufacturing Lead",
+        "Furniture Manufacturing Specialist",
+        "Furniture Manufacturing Coordinator",
+        "Furniture Manufacturing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "modular_kitchen",
+      "name": "Modular Kitchen",
+      "description": "Specialized Modular Kitchen operations and workflows within 32. Furniture & Home Decor.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Furniture & Home Decor Executive Operations",
+        "Furniture & Home Decor Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Modular Kitchen Lead",
+        "Modular Kitchen Specialist",
+        "Modular Kitchen Coordinator",
+        "Modular Kitchen Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "interior_decor",
+      "name": "Interior Decor",
+      "description": "Specialized Interior Decor operations and workflows within 32. Furniture & Home Decor.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Furniture & Home Decor Executive Operations",
+        "Furniture & Home Decor Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Interior Decor Lead",
+        "Interior Decor Specialist",
+        "Interior Decor Coordinator",
+        "Interior Decor Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "home_furnishing",
+      "name": "Home Furnishing",
+      "description": "Specialized Home Furnishing operations and workflows within 32. Furniture & Home Decor.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Furniture & Home Decor Executive Operations",
+        "Furniture & Home Decor Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Home Furnishing Lead",
+        "Home Furnishing Specialist",
+        "Home Furnishing Coordinator",
+        "Home Furnishing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "lighting",
+      "name": "Lighting",
+      "description": "Specialized Lighting operations and workflows within 32. Furniture & Home Decor.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Furniture & Home Decor Executive Operations",
+        "Furniture & Home Decor Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Lighting Lead",
+        "Lighting Specialist",
+        "Lighting Coordinator",
+        "Lighting Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Dashboard",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Dashboard tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Employee",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Employee tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Department",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Department tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Id card",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Id card tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Assets",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Assets tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Tasks",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Tasks tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Attendance",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Attendance tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Leave",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Leave tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Payroll",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Payroll tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Expenses",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Expenses tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Recruitment",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Recruitment tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Performance",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Performance tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Offboarding",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Offboarding tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Helpdesk",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Helpdesk tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Chat",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Chat tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Broadcast",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Broadcast tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Reports",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Reports tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Settings",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Settings tailored specifically for 32. Furniture & Home Decor operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Furniture & Home Decor Offer letter",
+      "customBadge": null,
+      "description": "Furniture & Home Decor Offer letter tailored specifically for 32. Furniture & Home Decor operational model."
+    }
+  },
+  "departments": [
+    "Furniture & Home Decor Executive Operations",
+    "Furniture & Home Decor Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - Furniture & Home Decor",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - Furniture & Home Decor",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Furniture & Home Decor Personnel & Specialists",
+    "unitTitle": "Furniture & Home Decor Units & Divisions",
+    "taskTitle": "Furniture & Home Decor Work Orders & Tasks",
+    "assetTitle": "Furniture & Home Decor Equipment & Assets",
+    "clientTitle": "Furniture & Home Decor Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "Furniture & Home Decor Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

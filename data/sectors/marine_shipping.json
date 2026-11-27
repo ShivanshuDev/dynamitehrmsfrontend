@@ -1,0 +1,430 @@
+{
+  "sectorId": "marine_shipping",
+  "sectorName": "36. Marine & Shipping",
+  "icon": "Anchor",
+  "badgeColor": "blue",
+  "categories": [
+    {
+      "id": "ports",
+      "name": "Ports",
+      "description": "Specialized Ports operations and workflows within 36. Marine & Shipping.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Vessel Fleet Operations & Navigation",
+        "Marine Engineering & Propulsion MRO",
+        "Port Berthing & Stevedoring Ops",
+        "Customs Broking & Container Logistics"
+      ],
+      "specializedDesignations": [
+        "Ports Lead",
+        "Ports Specialist",
+        "Ports Coordinator",
+        "Ports Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "shipbuilding",
+      "name": "Shipbuilding",
+      "description": "Specialized Shipbuilding operations and workflows within 36. Marine & Shipping.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Vessel Fleet Operations & Navigation",
+        "Marine Engineering & Propulsion MRO",
+        "Port Berthing & Stevedoring Ops",
+        "Customs Broking & Container Logistics"
+      ],
+      "specializedDesignations": [
+        "Shipbuilding Lead",
+        "Shipbuilding Specialist",
+        "Shipbuilding Coordinator",
+        "Shipbuilding Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "shipping_companies",
+      "name": "Shipping Companies",
+      "description": "Specialized Shipping Companies operations and workflows within 36. Marine & Shipping.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Vessel Fleet Operations & Navigation",
+        "Marine Engineering & Propulsion MRO",
+        "Port Berthing & Stevedoring Ops",
+        "Customs Broking & Container Logistics"
+      ],
+      "specializedDesignations": [
+        "Shipping Companies Lead",
+        "Shipping Companies Specialist",
+        "Shipping Companies Coordinator",
+        "Shipping Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "marine_logistics",
+      "name": "Marine Logistics",
+      "description": "Specialized Marine Logistics operations and workflows within 36. Marine & Shipping.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Vessel Fleet Operations & Navigation",
+        "Marine Engineering & Propulsion MRO",
+        "Port Berthing & Stevedoring Ops",
+        "Customs Broking & Container Logistics"
+      ],
+      "specializedDesignations": [
+        "Marine Logistics Lead",
+        "Marine Logistics Specialist",
+        "Marine Logistics Coordinator",
+        "Marine Logistics Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fishing_industry",
+      "name": "Fishing Industry",
+      "description": "Specialized Fishing Industry operations and workflows within 36. Marine & Shipping.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Vessel Fleet Operations & Navigation",
+        "Marine Engineering & Propulsion MRO",
+        "Port Berthing & Stevedoring Ops",
+        "Customs Broking & Container Logistics"
+      ],
+      "specializedDesignations": [
+        "Fishing Industry Lead",
+        "Fishing Industry Specialist",
+        "Fishing Industry Coordinator",
+        "Fishing Industry Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Dashboard",
+      "customBadge": null,
+      "description": "Marine & Shipping Dashboard tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Employee",
+      "customBadge": null,
+      "description": "Marine & Shipping Employee tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Department",
+      "customBadge": null,
+      "description": "Marine & Shipping Department tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Id card",
+      "customBadge": null,
+      "description": "Marine & Shipping Id card tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Assets",
+      "customBadge": null,
+      "description": "Marine & Shipping Assets tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Tasks",
+      "customBadge": null,
+      "description": "Marine & Shipping Tasks tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Attendance",
+      "customBadge": null,
+      "description": "Marine & Shipping Attendance tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Leave",
+      "customBadge": null,
+      "description": "Marine & Shipping Leave tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Payroll",
+      "customBadge": null,
+      "description": "Marine & Shipping Payroll tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Expenses",
+      "customBadge": null,
+      "description": "Marine & Shipping Expenses tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Recruitment",
+      "customBadge": null,
+      "description": "Marine & Shipping Recruitment tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Performance",
+      "customBadge": null,
+      "description": "Marine & Shipping Performance tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Offboarding",
+      "customBadge": null,
+      "description": "Marine & Shipping Offboarding tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Helpdesk",
+      "customBadge": null,
+      "description": "Marine & Shipping Helpdesk tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Chat",
+      "customBadge": null,
+      "description": "Marine & Shipping Chat tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Broadcast",
+      "customBadge": null,
+      "description": "Marine & Shipping Broadcast tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Reports",
+      "customBadge": null,
+      "description": "Marine & Shipping Reports tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Settings",
+      "customBadge": null,
+      "description": "Marine & Shipping Settings tailored specifically for 36. Marine & Shipping operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Marine & Shipping Offer letter",
+      "customBadge": null,
+      "description": "Marine & Shipping Offer letter tailored specifically for 36. Marine & Shipping operational model."
+    }
+  },
+  "departments": [
+    "Vessel Fleet Operations & Navigation",
+    "Marine Engineering & Propulsion MRO",
+    "Port Berthing & Stevedoring Ops",
+    "Customs Broking & Container Logistics",
+    "Marine Safety & Port State Control",
+    "Bunkering & Voyage Fuel Optimization"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Fleet Managing Director",
+    "managerLabel": "Port Operations General Manager",
+    "leadLabel": "Master Mariner / Ship Captain",
+    "specialistLabel": "Chief Marine Engineer",
+    "associateLabel": "Deck Officer / Stevedore Lead",
+    "traineeLabel": "Deck Cadet / Engine Apprentice"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Fleet Managing Director",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Port Operations General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Master Mariner / Ship Captain",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Chief Marine Engineer",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Deck Officer / Stevedore Lead",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Deck Cadet / Engine Apprentice",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Captains, Marine Engineers & Stevedores",
+    "unitTitle": "Cargo Vessels & Port Terminals",
+    "taskTitle": "Voyage Logs & Container Stowage Plans",
+    "assetTitle": "Container Vessels, Quay Cranes & Tugs",
+    "clientTitle": "Exporters, Importers & Cargo Consignees"
+  },
+  "kpis": [
+    {
+      "label": "Vessel Turnaround Time in Port",
+      "unit": "Hours",
+      "target": "< 18h"
+    },
+    {
+      "label": "IMO Environmental & Safety Score",
+      "unit": "%",
+      "target": "100%"
+    },
+    {
+      "label": "Fuel Bunkering Efficiency",
+      "unit": "Tons/nm",
+      "target": "Optimized"
+    }
+  ]
+}

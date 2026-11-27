@@ -1,0 +1,389 @@
+{
+  "sectorId": "warehousing_industrial_parks",
+  "sectorName": "42. Warehousing & Industrial Parks",
+  "icon": "Building",
+  "badgeColor": "stone",
+  "categories": [
+    {
+      "id": "logistics_parks",
+      "name": "Logistics Parks",
+      "description": "Specialized Logistics Parks operations and workflows within 42. Warehousing & Industrial Parks.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Warehousing & Industrial Parks Executive Operations",
+        "Warehousing & Industrial Parks Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Logistics Parks Lead",
+        "Logistics Parks Specialist",
+        "Logistics Parks Coordinator",
+        "Logistics Parks Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "distribution_centers",
+      "name": "Distribution Centers",
+      "description": "Specialized Distribution Centers operations and workflows within 42. Warehousing & Industrial Parks.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Warehousing & Industrial Parks Executive Operations",
+        "Warehousing & Industrial Parks Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Distribution Centers Lead",
+        "Distribution Centers Specialist",
+        "Distribution Centers Coordinator",
+        "Distribution Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cold_storage",
+      "name": "Cold Storage",
+      "description": "Specialized Cold Storage operations and workflows within 42. Warehousing & Industrial Parks.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Warehousing & Industrial Parks Executive Operations",
+        "Warehousing & Industrial Parks Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Cold Storage Lead",
+        "Cold Storage Specialist",
+        "Cold Storage Coordinator",
+        "Cold Storage Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fulfillment_centers",
+      "name": "Fulfillment Centers",
+      "description": "Specialized Fulfillment Centers operations and workflows within 42. Warehousing & Industrial Parks.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Warehousing & Industrial Parks Executive Operations",
+        "Warehousing & Industrial Parks Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Fulfillment Centers Lead",
+        "Fulfillment Centers Specialist",
+        "Fulfillment Centers Coordinator",
+        "Fulfillment Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Dashboard",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Dashboard tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Employee",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Employee tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Department",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Department tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Id card",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Id card tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Assets",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Assets tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Tasks",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Tasks tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Attendance",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Attendance tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Leave",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Leave tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Payroll",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Payroll tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Expenses",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Expenses tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Recruitment",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Recruitment tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Performance",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Performance tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Offboarding",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Offboarding tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Helpdesk",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Helpdesk tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Chat",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Chat tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Broadcast",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Broadcast tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Reports",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Reports tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Settings",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Settings tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Warehousing & Industrial Parks Offer letter",
+      "customBadge": null,
+      "description": "Warehousing & Industrial Parks Offer letter tailored specifically for 42. Warehousing & Industrial Parks operational model."
+    }
+  },
+  "departments": [
+    "Warehousing & Industrial Parks Executive Operations",
+    "Warehousing & Industrial Parks Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - Warehousing & Industrial Parks",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - Warehousing & Industrial Parks",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Warehousing & Industrial Parks Personnel & Specialists",
+    "unitTitle": "Warehousing & Industrial Parks Units & Divisions",
+    "taskTitle": "Warehousing & Industrial Parks Work Orders & Tasks",
+    "assetTitle": "Warehousing & Industrial Parks Equipment & Assets",
+    "clientTitle": "Warehousing & Industrial Parks Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "Warehousing & Industrial Parks Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

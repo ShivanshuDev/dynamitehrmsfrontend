@@ -1,0 +1,388 @@
+{
+  "sectorId": "research_development",
+  "sectorName": "38. Research & Development",
+  "icon": "Microscope",
+  "badgeColor": "indigo",
+  "categories": [
+    {
+      "id": "research_institutes",
+      "name": "Research Institutes",
+      "description": "Specialized Research Institutes operations and workflows within 38. Research & Development.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Fundamental Sciences & Physics Lab",
+        "Biotechnology & Genetic Engineering",
+        "Material Science & Nanotech Lab",
+        "Patent Portfolio & IP Commercialization"
+      ],
+      "specializedDesignations": [
+        "Research Institutes Lead",
+        "Research Institutes Specialist",
+        "Research Institutes Coordinator",
+        "Research Institutes Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "laboratories",
+      "name": "Laboratories",
+      "description": "Specialized Laboratories operations and workflows within 38. Research & Development.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Fundamental Sciences & Physics Lab",
+        "Biotechnology & Genetic Engineering",
+        "Material Science & Nanotech Lab",
+        "Patent Portfolio & IP Commercialization"
+      ],
+      "specializedDesignations": [
+        "Laboratories Lead",
+        "Laboratories Specialist",
+        "Laboratories Coordinator",
+        "Laboratories Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "product_development",
+      "name": "Product Development",
+      "description": "Specialized Product Development operations and workflows within 38. Research & Development.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Fundamental Sciences & Physics Lab",
+        "Biotechnology & Genetic Engineering",
+        "Material Science & Nanotech Lab",
+        "Patent Portfolio & IP Commercialization"
+      ],
+      "specializedDesignations": [
+        "Product Development Lead",
+        "Product Development Specialist",
+        "Product Development Coordinator",
+        "Product Development Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "innovation_centers",
+      "name": "Innovation Centers",
+      "description": "Specialized Innovation Centers operations and workflows within 38. Research & Development.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Fundamental Sciences & Physics Lab",
+        "Biotechnology & Genetic Engineering",
+        "Material Science & Nanotech Lab",
+        "Patent Portfolio & IP Commercialization"
+      ],
+      "specializedDesignations": [
+        "Innovation Centers Lead",
+        "Innovation Centers Specialist",
+        "Innovation Centers Coordinator",
+        "Innovation Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Research & Development Dashboard",
+      "customBadge": null,
+      "description": "Research & Development Dashboard tailored specifically for 38. Research & Development operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Research & Development Employee",
+      "customBadge": null,
+      "description": "Research & Development Employee tailored specifically for 38. Research & Development operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Research & Development Department",
+      "customBadge": null,
+      "description": "Research & Development Department tailored specifically for 38. Research & Development operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Research & Development Id card",
+      "customBadge": null,
+      "description": "Research & Development Id card tailored specifically for 38. Research & Development operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Research & Development Assets",
+      "customBadge": null,
+      "description": "Research & Development Assets tailored specifically for 38. Research & Development operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Research & Development Tasks",
+      "customBadge": null,
+      "description": "Research & Development Tasks tailored specifically for 38. Research & Development operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Research & Development Attendance",
+      "customBadge": null,
+      "description": "Research & Development Attendance tailored specifically for 38. Research & Development operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Research & Development Leave",
+      "customBadge": null,
+      "description": "Research & Development Leave tailored specifically for 38. Research & Development operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Research & Development Payroll",
+      "customBadge": null,
+      "description": "Research & Development Payroll tailored specifically for 38. Research & Development operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Research & Development Expenses",
+      "customBadge": null,
+      "description": "Research & Development Expenses tailored specifically for 38. Research & Development operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Research & Development Recruitment",
+      "customBadge": null,
+      "description": "Research & Development Recruitment tailored specifically for 38. Research & Development operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Research & Development Performance",
+      "customBadge": null,
+      "description": "Research & Development Performance tailored specifically for 38. Research & Development operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Research & Development Offboarding",
+      "customBadge": null,
+      "description": "Research & Development Offboarding tailored specifically for 38. Research & Development operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Research & Development Helpdesk",
+      "customBadge": null,
+      "description": "Research & Development Helpdesk tailored specifically for 38. Research & Development operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Research & Development Chat",
+      "customBadge": null,
+      "description": "Research & Development Chat tailored specifically for 38. Research & Development operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Research & Development Broadcast",
+      "customBadge": null,
+      "description": "Research & Development Broadcast tailored specifically for 38. Research & Development operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Research & Development Reports",
+      "customBadge": null,
+      "description": "Research & Development Reports tailored specifically for 38. Research & Development operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Research & Development Settings",
+      "customBadge": null,
+      "description": "Research & Development Settings tailored specifically for 38. Research & Development operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Research & Development Offer letter",
+      "customBadge": null,
+      "description": "Research & Development Offer letter tailored specifically for 38. Research & Development operational model."
+    }
+  },
+  "departments": [
+    "Fundamental Sciences & Physics Lab",
+    "Biotechnology & Genetic Engineering",
+    "Material Science & Nanotech Lab",
+    "Patent Portfolio & IP Commercialization",
+    "Research Grants & Sponsored Projects",
+    "Laboratory Safety & Hazardous Waste"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Director of Research & Innovation",
+    "managerLabel": "Dean of Research Laboratories",
+    "leadLabel": "Principal Investigator (PI)",
+    "specialistLabel": "Senior Research Scientist",
+    "associateLabel": "Postdoctoral Fellow / Lab Analyst",
+    "traineeLabel": "Junior Research Fellow (JRF)"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Director of Research & Innovation",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Dean of Research Laboratories",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Principal Investigator (PI)",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Research Scientist",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Postdoctoral Fellow / Lab Analyst",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Junior Research Fellow (JRF)",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Principal Investigators, Scientists & Fellows",
+    "unitTitle": "Research Labs & Cleanrooms",
+    "taskTitle": "Experiment Protocols & Patent Filings",
+    "assetTitle": "Spectrometers, Electron Microscopes & Rigs",
+    "clientTitle": "Grant Agencies, Industry Partners & Academia"
+  },
+  "kpis": [
+    {
+      "label": "Patent Filings & Grants Count",
+      "unit": "Count",
+      "target": "18 Patents"
+    },
+    {
+      "label": "Published High-Impact Papers",
+      "unit": "Count",
+      "target": "35 Papers"
+    },
+    {
+      "label": "Research Grant Utilization",
+      "unit": "%",
+      "target": "99.5%"
+    }
+  ]
+}

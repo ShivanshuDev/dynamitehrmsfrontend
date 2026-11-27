@@ -1,0 +1,637 @@
+{
+  "sectorId": "real_estate",
+  "sectorName": "3. Real Estate",
+  "icon": "Building2",
+  "badgeColor": "amber",
+  "categories": [
+    {
+      "id": "residential_builders",
+      "name": "Residential Builders",
+      "description": "Specialized Residential Builders operations and workflows within 3. Real Estate.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Project Planning & Architecture",
+        "Civil Construction & Site Execution",
+        "Structural Quality Control & Testing",
+        "Heavy Machinery & Site Logistics"
+      ],
+      "specializedDesignations": [
+        "Residential Builders Lead",
+        "Residential Builders Specialist",
+        "Residential Builders Coordinator",
+        "Residential Builders Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "commercial_builders",
+      "name": "Commercial Builders",
+      "description": "Specialized Commercial Builders operations and workflows within 3. Real Estate.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Project Planning & Architecture",
+        "Civil Construction & Site Execution",
+        "Structural Quality Control & Testing",
+        "Heavy Machinery & Site Logistics"
+      ],
+      "specializedDesignations": [
+        "Commercial Builders Lead",
+        "Commercial Builders Specialist",
+        "Commercial Builders Coordinator",
+        "Commercial Builders Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "property_dealers",
+      "name": "Property Dealers",
+      "description": "Specialized Property Dealers operations and workflows within 3. Real Estate.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Project Planning & Architecture",
+        "Civil Construction & Site Execution",
+        "Structural Quality Control & Testing",
+        "Heavy Machinery & Site Logistics"
+      ],
+      "specializedDesignations": [
+        "Property Dealers Lead",
+        "Property Dealers Specialist",
+        "Property Dealers Coordinator",
+        "Property Dealers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "property_management",
+      "name": "Property Management",
+      "description": "Specialized Property Management operations and workflows within 3. Real Estate.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Project Planning & Architecture",
+        "Civil Construction & Site Execution",
+        "Structural Quality Control & Testing",
+        "Heavy Machinery & Site Logistics"
+      ],
+      "specializedDesignations": [
+        "Property Management Lead",
+        "Property Management Specialist",
+        "Property Management Coordinator",
+        "Property Management Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "construction_companies",
+      "name": "Construction Companies",
+      "description": "Specialized Construction Companies operations and workflows within 3. Real Estate.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Project Planning & Architecture",
+        "Civil Construction & Site Execution",
+        "Structural Quality Control & Testing",
+        "Heavy Machinery & Site Logistics"
+      ],
+      "specializedDesignations": [
+        "Construction Companies Lead",
+        "Construction Companies Specialist",
+        "Construction Companies Coordinator",
+        "Construction Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "interior_designers",
+      "name": "Interior Designers",
+      "description": "Specialized Interior Designers operations and workflows within 3. Real Estate.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Project Planning & Architecture",
+        "Civil Construction & Site Execution",
+        "Structural Quality Control & Testing",
+        "Heavy Machinery & Site Logistics"
+      ],
+      "specializedDesignations": [
+        "Interior Designers Lead",
+        "Interior Designers Specialist",
+        "Interior Designers Coordinator",
+        "Interior Designers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "architects",
+      "name": "Architects",
+      "description": "Specialized Architects operations and workflows within 3. Real Estate.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Project Planning & Architecture",
+        "Civil Construction & Site Execution",
+        "Structural Quality Control & Testing",
+        "Heavy Machinery & Site Logistics"
+      ],
+      "specializedDesignations": [
+        "Architects Lead",
+        "Architects Specialist",
+        "Architects Coordinator",
+        "Architects Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "smart_city_projects",
+      "name": "Smart City Projects",
+      "description": "Specialized Smart City Projects operations and workflows within 3. Real Estate.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Project Planning & Architecture",
+        "Civil Construction & Site Execution",
+        "Structural Quality Control & Testing",
+        "Heavy Machinery & Site Logistics"
+      ],
+      "specializedDesignations": [
+        "Smart City Projects Lead",
+        "Smart City Projects Specialist",
+        "Smart City Projects Coordinator",
+        "Smart City Projects Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "warehouses",
+      "name": "Warehouses",
+      "description": "Specialized Warehouses operations and workflows within 3. Real Estate.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Project Planning & Architecture",
+        "Civil Construction & Site Execution",
+        "Structural Quality Control & Testing",
+        "Heavy Machinery & Site Logistics"
+      ],
+      "specializedDesignations": [
+        "Warehouses Lead",
+        "Warehouses Specialist",
+        "Warehouses Coordinator",
+        "Warehouses Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "industrial_parks",
+      "name": "Industrial Parks",
+      "description": "Specialized Industrial Parks operations and workflows within 3. Real Estate.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Project Planning & Architecture",
+        "Civil Construction & Site Execution",
+        "Structural Quality Control & Testing",
+        "Heavy Machinery & Site Logistics"
+      ],
+      "specializedDesignations": [
+        "Industrial Parks Lead",
+        "Industrial Parks Specialist",
+        "Industrial Parks Coordinator",
+        "Industrial Parks Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Site Milestones & Development Hub",
+      "customBadge": null,
+      "description": "Site Milestones & Development Hub tailored specifically for 3. Real Estate operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Site Engineers & Broker Directory",
+      "customBadge": null,
+      "description": "Site Engineers & Broker Directory tailored specifically for 3. Real Estate operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Project Locations & Developments",
+      "customBadge": null,
+      "description": "Project Locations & Developments tailored specifically for 3. Real Estate operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Site Access RFID & Worker Badges",
+      "customBadge": null,
+      "description": "Site Access RFID & Worker Badges tailored specifically for 3. Real Estate operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Heavy Machinery & Site Tools",
+      "customBadge": null,
+      "description": "Heavy Machinery & Site Tools tailored specifically for 3. Real Estate operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Construction Schedulers & Milestones",
+      "customBadge": null,
+      "description": "Construction Schedulers & Milestones tailored specifically for 3. Real Estate operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Site Geo-Punching & Contractor Roster",
+      "customBadge": null,
+      "description": "Site Geo-Punching & Contractor Roster tailored specifically for 3. Real Estate operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Site Crew & Office Duty Leaves",
+      "customBadge": null,
+      "description": "Site Crew & Office Duty Leaves tailored specifically for 3. Real Estate operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Civil Contractor Wages & Payroll",
+      "customBadge": null,
+      "description": "Civil Contractor Wages & Payroll tailored specifically for 3. Real Estate operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Site Material & Field Travel Claims",
+      "customBadge": null,
+      "description": "Site Material & Field Travel Claims tailored specifically for 3. Real Estate operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Civil Engineers & Sales Executives ATS",
+      "customBadge": null,
+      "description": "Civil Engineers & Sales Executives ATS tailored specifically for 3. Real Estate operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Real Estate Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 3. Real Estate operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Contractor Clearance & Final Settlements",
+      "customBadge": null,
+      "description": "Contractor Clearance & Final Settlements tailored specifically for 3. Real Estate operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Site Maintenance & Equipment Breakdown",
+      "customBadge": null,
+      "description": "Site Maintenance & Equipment Breakdown tailored specifically for 3. Real Estate operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Field Engineers & Project Squad Chat",
+      "customBadge": null,
+      "description": "Field Engineers & Project Squad Chat tailored specifically for 3. Real Estate operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Site Safety Alerts & Emergency Drills",
+      "customBadge": null,
+      "description": "Site Safety Alerts & Emergency Drills tailored specifically for 3. Real Estate operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "RERA Audits & Construction Progress",
+      "customBadge": null,
+      "description": "RERA Audits & Construction Progress tailored specifically for 3. Real Estate operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Real Estate Settings",
+      "customBadge": null,
+      "description": "Real Estate Settings tailored specifically for 3. Real Estate operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Real Estate Offer letter",
+      "customBadge": null,
+      "description": "Real Estate Offer letter tailored specifically for 3. Real Estate operational model."
+    }
+  },
+  "departments": [
+    "Project Planning & Architecture",
+    "Civil Construction & Site Execution",
+    "Structural Quality Control & Testing",
+    "Heavy Machinery & Site Logistics",
+    "Sales, Channel Partners & CRM",
+    "Legal, Land Title & RERA Compliance",
+    "Billing, Contracts & Estimations",
+    "Safety, Health & Environment (HSE)"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Managing Director / Chief Project Officer",
+    "managerLabel": "Project Director / Regional Site Head",
+    "leadLabel": "Senior Site Engineer / Lead Architect",
+    "specialistLabel": "Civil Engineer / Quantity Surveyor",
+    "associateLabel": "Site Supervisor / Sales Associate",
+    "traineeLabel": "Graduate Site Trainee / Sales Apprentice"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Real Estate Board",
+      "posts": [
+        "Managing Director",
+        "Chief Project Officer",
+        "VP Real Estate Development",
+        "General Counsel - Land Titles"
+      ]
+    },
+    {
+      "groupName": "Project & Site Managers",
+      "posts": [
+        "Project Director",
+        "Construction Site Head",
+        "Regional Sales Head",
+        "Chief Structural Consultant"
+      ]
+    },
+    {
+      "groupName": "Lead Architects & Engineers",
+      "posts": [
+        "Senior Project Architect",
+        "Lead Civil Engineer",
+        "Senior Quantity Surveyor",
+        "HSE Safety Officer"
+      ]
+    },
+    {
+      "groupName": "Site Engineers & Sales Leads",
+      "posts": [
+        "Civil Site Engineer",
+        "Channel Partner Manager",
+        "Interior Fitout Coordinator",
+        "MEP Engineer"
+      ]
+    },
+    {
+      "groupName": "Supervisors & Sales Reps",
+      "posts": [
+        "Site Works Supervisor",
+        "Property Sales Consultant",
+        "Surveyor",
+        "Storekeeper"
+      ]
+    },
+    {
+      "groupName": "Trainees & Site Apprentices",
+      "posts": [
+        "Graduate Engineer Trainee (Civil)",
+        "Sales Trainee",
+        "Surveyor Apprentice",
+        "Safety Trainee"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Site Engineers & Real Estate Agents",
+    "unitTitle": "Construction Sites & Project Wings",
+    "taskTitle": "Project Milestones & Site Handover",
+    "assetTitle": "Heavy Machinery, Cranes & Scaffolding",
+    "clientTitle": "Property Buyers & Investors"
+  },
+  "kpis": [
+    {
+      "label": "Milestone Adherence Rate",
+      "unit": "%",
+      "target": "97.5%"
+    },
+    {
+      "label": "Zero-Incident Safety Hours",
+      "unit": "Hours",
+      "target": "250,000h"
+    },
+    {
+      "label": "Inventory Absorption",
+      "unit": "Units/mo",
+      "target": "45 Units"
+    },
+    {
+      "label": "RERA Compliance Score",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "sectorId": "mining_metals",
+  "sectorName": "28. Mining & Metals",
+  "icon": "Building",
+  "badgeColor": "stone",
+  "categories": [
+    {
+      "id": "coal_mining",
+      "name": "Coal Mining",
+      "description": "Specialized Coal Mining operations and workflows within 28. Mining & Metals.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Mining & Metals Executive Operations",
+        "Mining & Metals Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Coal Mining Lead",
+        "Coal Mining Specialist",
+        "Coal Mining Coordinator",
+        "Coal Mining Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "iron_ore",
+      "name": "Iron Ore",
+      "description": "Specialized Iron Ore operations and workflows within 28. Mining & Metals.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Mining & Metals Executive Operations",
+        "Mining & Metals Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Iron Ore Lead",
+        "Iron Ore Specialist",
+        "Iron Ore Coordinator",
+        "Iron Ore Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "gold_mining",
+      "name": "Gold Mining",
+      "description": "Specialized Gold Mining operations and workflows within 28. Mining & Metals.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Mining & Metals Executive Operations",
+        "Mining & Metals Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Gold Mining Lead",
+        "Gold Mining Specialist",
+        "Gold Mining Coordinator",
+        "Gold Mining Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "description": "Specialized Copper operations and workflows within 28. Mining & Metals.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Mining & Metals Executive Operations",
+        "Mining & Metals Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Copper Lead",
+        "Copper Specialist",
+        "Copper Coordinator",
+        "Copper Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "aluminum",
+      "name": "Aluminum",
+      "description": "Specialized Aluminum operations and workflows within 28. Mining & Metals.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Mining & Metals Executive Operations",
+        "Mining & Metals Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Aluminum Lead",
+        "Aluminum Specialist",
+        "Aluminum Coordinator",
+        "Aluminum Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "steel_plants",
+      "name": "Steel Plants",
+      "description": "Specialized Steel Plants operations and workflows within 28. Mining & Metals.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Mining & Metals Executive Operations",
+        "Mining & Metals Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Steel Plants Lead",
+        "Steel Plants Specialist",
+        "Steel Plants Coordinator",
+        "Steel Plants Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Dashboard",
+      "customBadge": null,
+      "description": "Mining & Metals Dashboard tailored specifically for 28. Mining & Metals operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Employee",
+      "customBadge": null,
+      "description": "Mining & Metals Employee tailored specifically for 28. Mining & Metals operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Department",
+      "customBadge": null,
+      "description": "Mining & Metals Department tailored specifically for 28. Mining & Metals operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Id card",
+      "customBadge": null,
+      "description": "Mining & Metals Id card tailored specifically for 28. Mining & Metals operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Assets",
+      "customBadge": null,
+      "description": "Mining & Metals Assets tailored specifically for 28. Mining & Metals operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Tasks",
+      "customBadge": null,
+      "description": "Mining & Metals Tasks tailored specifically for 28. Mining & Metals operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Attendance",
+      "customBadge": null,
+      "description": "Mining & Metals Attendance tailored specifically for 28. Mining & Metals operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Leave",
+      "customBadge": null,
+      "description": "Mining & Metals Leave tailored specifically for 28. Mining & Metals operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Payroll",
+      "customBadge": null,
+      "description": "Mining & Metals Payroll tailored specifically for 28. Mining & Metals operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Expenses",
+      "customBadge": null,
+      "description": "Mining & Metals Expenses tailored specifically for 28. Mining & Metals operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Recruitment",
+      "customBadge": null,
+      "description": "Mining & Metals Recruitment tailored specifically for 28. Mining & Metals operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Performance",
+      "customBadge": null,
+      "description": "Mining & Metals Performance tailored specifically for 28. Mining & Metals operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Offboarding",
+      "customBadge": null,
+      "description": "Mining & Metals Offboarding tailored specifically for 28. Mining & Metals operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Helpdesk",
+      "customBadge": null,
+      "description": "Mining & Metals Helpdesk tailored specifically for 28. Mining & Metals operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Chat",
+      "customBadge": null,
+      "description": "Mining & Metals Chat tailored specifically for 28. Mining & Metals operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Broadcast",
+      "customBadge": null,
+      "description": "Mining & Metals Broadcast tailored specifically for 28. Mining & Metals operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Reports",
+      "customBadge": null,
+      "description": "Mining & Metals Reports tailored specifically for 28. Mining & Metals operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Settings",
+      "customBadge": null,
+      "description": "Mining & Metals Settings tailored specifically for 28. Mining & Metals operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Mining & Metals Offer letter",
+      "customBadge": null,
+      "description": "Mining & Metals Offer letter tailored specifically for 28. Mining & Metals operational model."
+    }
+  },
+  "departments": [
+    "Mining & Metals Executive Operations",
+    "Mining & Metals Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - Mining & Metals",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - Mining & Metals",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Mining & Metals Personnel & Specialists",
+    "unitTitle": "Mining & Metals Units & Divisions",
+    "taskTitle": "Mining & Metals Work Orders & Tasks",
+    "assetTitle": "Mining & Metals Equipment & Assets",
+    "clientTitle": "Mining & Metals Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "Mining & Metals Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

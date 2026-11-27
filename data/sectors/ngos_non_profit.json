@@ -1,0 +1,431 @@
+{
+  "sectorId": "ngos_non_profit",
+  "sectorName": "24. NGOs & Non-Profit",
+  "icon": "Building",
+  "badgeColor": "teal",
+  "categories": [
+    {
+      "id": "charitable_trusts",
+      "name": "Charitable Trusts",
+      "description": "Specialized Charitable Trusts operations and workflows within 24. NGOs & Non-Profit.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "NGOs & Non-Profit Executive Operations",
+        "NGOs & Non-Profit Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Charitable Trusts Lead",
+        "Charitable Trusts Specialist",
+        "Charitable Trusts Coordinator",
+        "Charitable Trusts Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "foundations",
+      "name": "Foundations",
+      "description": "Specialized Foundations operations and workflows within 24. NGOs & Non-Profit.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "NGOs & Non-Profit Executive Operations",
+        "NGOs & Non-Profit Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Foundations Lead",
+        "Foundations Specialist",
+        "Foundations Coordinator",
+        "Foundations Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "social_welfare",
+      "name": "Social Welfare",
+      "description": "Specialized Social Welfare operations and workflows within 24. NGOs & Non-Profit.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "NGOs & Non-Profit Executive Operations",
+        "NGOs & Non-Profit Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Social Welfare Lead",
+        "Social Welfare Specialist",
+        "Social Welfare Coordinator",
+        "Social Welfare Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "education_ngos",
+      "name": "Education NGOs",
+      "description": "Specialized Education NGOs operations and workflows within 24. NGOs & Non-Profit.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "NGOs & Non-Profit Executive Operations",
+        "NGOs & Non-Profit Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Education NGOs Lead",
+        "Education NGOs Specialist",
+        "Education NGOs Coordinator",
+        "Education NGOs Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "healthcare_ngos",
+      "name": "Healthcare NGOs",
+      "description": "Specialized Healthcare NGOs operations and workflows within 24. NGOs & Non-Profit.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "NGOs & Non-Profit Executive Operations",
+        "NGOs & Non-Profit Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Healthcare NGOs Lead",
+        "Healthcare NGOs Specialist",
+        "Healthcare NGOs Coordinator",
+        "Healthcare NGOs Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Dashboard",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Dashboard tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Employee",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Employee tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Department",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Department tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Id card",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Id card tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Assets",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Assets tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Tasks",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Tasks tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Attendance",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Attendance tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Leave",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Leave tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Payroll",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Payroll tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Expenses",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Expenses tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Recruitment",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Recruitment tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Performance",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Performance tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Offboarding",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Offboarding tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Helpdesk",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Helpdesk tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Chat",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Chat tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Broadcast",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Broadcast tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Reports",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Reports tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Settings",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Settings tailored specifically for 24. NGOs & Non-Profit operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "NGOs & Non-Profit Offer letter",
+      "customBadge": null,
+      "description": "NGOs & Non-Profit Offer letter tailored specifically for 24. NGOs & Non-Profit operational model."
+    }
+  },
+  "departments": [
+    "NGOs & Non-Profit Executive Operations",
+    "NGOs & Non-Profit Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - NGOs & Non-Profit",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - NGOs & Non-Profit",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "NGOs & Non-Profit Personnel & Specialists",
+    "unitTitle": "NGOs & Non-Profit Units & Divisions",
+    "taskTitle": "NGOs & Non-Profit Work Orders & Tasks",
+    "assetTitle": "NGOs & Non-Profit Equipment & Assets",
+    "clientTitle": "NGOs & Non-Profit Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "NGOs & Non-Profit Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

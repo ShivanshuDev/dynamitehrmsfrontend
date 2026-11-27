@@ -1,0 +1,430 @@
+{
+  "sectorId": "human_resources",
+  "sectorName": "22. Human Resources",
+  "icon": "Users",
+  "badgeColor": "indigo",
+  "categories": [
+    {
+      "id": "recruitment_agencies",
+      "name": "Recruitment Agencies",
+      "description": "Specialized Recruitment Agencies operations and workflows within 22. Human Resources.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Executive Search & Leadership Hiring",
+        "High-Volume & Technical Staffing",
+        "HR Business Partnering (HRBP)",
+        "Total Rewards, Payroll & Benefits"
+      ],
+      "specializedDesignations": [
+        "Recruitment Agencies Lead",
+        "Recruitment Agencies Specialist",
+        "Recruitment Agencies Coordinator",
+        "Recruitment Agencies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "staffing_companies",
+      "name": "Staffing Companies",
+      "description": "Specialized Staffing Companies operations and workflows within 22. Human Resources.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Executive Search & Leadership Hiring",
+        "High-Volume & Technical Staffing",
+        "HR Business Partnering (HRBP)",
+        "Total Rewards, Payroll & Benefits"
+      ],
+      "specializedDesignations": [
+        "Staffing Companies Lead",
+        "Staffing Companies Specialist",
+        "Staffing Companies Coordinator",
+        "Staffing Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "payroll_services",
+      "name": "Payroll Services",
+      "description": "Specialized Payroll Services operations and workflows within 22. Human Resources.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Executive Search & Leadership Hiring",
+        "High-Volume & Technical Staffing",
+        "HR Business Partnering (HRBP)",
+        "Total Rewards, Payroll & Benefits"
+      ],
+      "specializedDesignations": [
+        "Payroll Services Lead",
+        "Payroll Services Specialist",
+        "Payroll Services Coordinator",
+        "Payroll Services Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "hr_consulting",
+      "name": "HR Consulting",
+      "description": "Specialized HR Consulting operations and workflows within 22. Human Resources.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Executive Search & Leadership Hiring",
+        "High-Volume & Technical Staffing",
+        "HR Business Partnering (HRBP)",
+        "Total Rewards, Payroll & Benefits"
+      ],
+      "specializedDesignations": [
+        "HR Consulting Lead",
+        "HR Consulting Specialist",
+        "HR Consulting Coordinator",
+        "HR Consulting Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "executive_search",
+      "name": "Executive Search",
+      "description": "Specialized Executive Search operations and workflows within 22. Human Resources.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Executive Search & Leadership Hiring",
+        "High-Volume & Technical Staffing",
+        "HR Business Partnering (HRBP)",
+        "Total Rewards, Payroll & Benefits"
+      ],
+      "specializedDesignations": [
+        "Executive Search Lead",
+        "Executive Search Specialist",
+        "Executive Search Coordinator",
+        "Executive Search Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Human Resources Dashboard",
+      "customBadge": null,
+      "description": "Human Resources Dashboard tailored specifically for 22. Human Resources operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Human Resources Employee",
+      "customBadge": null,
+      "description": "Human Resources Employee tailored specifically for 22. Human Resources operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Human Resources Department",
+      "customBadge": null,
+      "description": "Human Resources Department tailored specifically for 22. Human Resources operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Human Resources Id card",
+      "customBadge": null,
+      "description": "Human Resources Id card tailored specifically for 22. Human Resources operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Human Resources Assets",
+      "customBadge": null,
+      "description": "Human Resources Assets tailored specifically for 22. Human Resources operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Human Resources Tasks",
+      "customBadge": null,
+      "description": "Human Resources Tasks tailored specifically for 22. Human Resources operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Human Resources Attendance",
+      "customBadge": null,
+      "description": "Human Resources Attendance tailored specifically for 22. Human Resources operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Human Resources Leave",
+      "customBadge": null,
+      "description": "Human Resources Leave tailored specifically for 22. Human Resources operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Human Resources Payroll",
+      "customBadge": null,
+      "description": "Human Resources Payroll tailored specifically for 22. Human Resources operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Human Resources Expenses",
+      "customBadge": null,
+      "description": "Human Resources Expenses tailored specifically for 22. Human Resources operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Human Resources Recruitment",
+      "customBadge": null,
+      "description": "Human Resources Recruitment tailored specifically for 22. Human Resources operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Human Resources Performance",
+      "customBadge": null,
+      "description": "Human Resources Performance tailored specifically for 22. Human Resources operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Human Resources Offboarding",
+      "customBadge": null,
+      "description": "Human Resources Offboarding tailored specifically for 22. Human Resources operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Human Resources Helpdesk",
+      "customBadge": null,
+      "description": "Human Resources Helpdesk tailored specifically for 22. Human Resources operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Human Resources Chat",
+      "customBadge": null,
+      "description": "Human Resources Chat tailored specifically for 22. Human Resources operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Human Resources Broadcast",
+      "customBadge": null,
+      "description": "Human Resources Broadcast tailored specifically for 22. Human Resources operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Human Resources Reports",
+      "customBadge": null,
+      "description": "Human Resources Reports tailored specifically for 22. Human Resources operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Human Resources Settings",
+      "customBadge": null,
+      "description": "Human Resources Settings tailored specifically for 22. Human Resources operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Human Resources Offer letter",
+      "customBadge": null,
+      "description": "Human Resources Offer letter tailored specifically for 22. Human Resources operational model."
+    }
+  },
+  "departments": [
+    "Executive Search & Leadership Hiring",
+    "High-Volume & Technical Staffing",
+    "HR Business Partnering (HRBP)",
+    "Total Rewards, Payroll & Benefits",
+    "Learning, Org Development & Culture",
+    "Employee Relations & Labor Governance"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Human Resources Officer (CHRO)",
+    "managerLabel": "Head of Talent Acquisition",
+    "leadLabel": "Lead Technical Recruiter",
+    "specialistLabel": "Senior HRBP Specialist",
+    "associateLabel": "Talent Sourcing Associate",
+    "traineeLabel": "HR Operations Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Human Resources Officer (CHRO)",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Head of Talent Acquisition",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Lead Technical Recruiter",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior HRBP Specialist",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Talent Sourcing Associate",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "HR Operations Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Talent Partners, Recruiters & HR Specialists",
+    "unitTitle": "Recruitment Hubs & HR Practices",
+    "taskTitle": "Candidate Pipelines & Appraisal Reviews",
+    "assetTitle": "ATS Software & Assessment Engines",
+    "clientTitle": "Hiring Employers & Candidates"
+  },
+  "kpis": [
+    {
+      "label": "Time-to-Hire (Tech)",
+      "unit": "Days",
+      "target": "< 22 Days"
+    },
+    {
+      "label": "Offer Acceptance Rate",
+      "unit": "%",
+      "target": "92.4%"
+    },
+    {
+      "label": "Employee Engagement eNPS",
+      "unit": "Score",
+      "target": "+68"
+    }
+  ]
+}

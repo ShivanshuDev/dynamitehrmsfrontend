@@ -1,0 +1,548 @@
+{
+  "sectorId": "food_beverage",
+  "sectorName": "11. Food & Beverage",
+  "icon": "UtensilsCrossed",
+  "badgeColor": "red",
+  "categories": [
+    {
+      "id": "restaurants",
+      "name": "Restaurants",
+      "description": "Specialized Restaurants operations and workflows within 11. Food & Beverage.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Culinary Production & Processing",
+        "Food Safety & FSSAI Standards",
+        "Recipe R&D & Sensory Labs",
+        "Cold Chain & Ingredients Logistics"
+      ],
+      "specializedDesignations": [
+        "Restaurants Lead",
+        "Restaurants Specialist",
+        "Restaurants Coordinator",
+        "Restaurants Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "bakery",
+      "name": "Bakery",
+      "description": "Specialized Bakery operations and workflows within 11. Food & Beverage.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Culinary Production & Processing",
+        "Food Safety & FSSAI Standards",
+        "Recipe R&D & Sensory Labs",
+        "Cold Chain & Ingredients Logistics"
+      ],
+      "specializedDesignations": [
+        "Bakery Lead",
+        "Bakery Specialist",
+        "Bakery Coordinator",
+        "Bakery Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "sweet_shops",
+      "name": "Sweet Shops",
+      "description": "Specialized Sweet Shops operations and workflows within 11. Food & Beverage.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Culinary Production & Processing",
+        "Food Safety & FSSAI Standards",
+        "Recipe R&D & Sensory Labs",
+        "Cold Chain & Ingredients Logistics"
+      ],
+      "specializedDesignations": [
+        "Sweet Shops Lead",
+        "Sweet Shops Specialist",
+        "Sweet Shops Coordinator",
+        "Sweet Shops Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "dairy",
+      "name": "Dairy",
+      "description": "Specialized Dairy operations and workflows within 11. Food & Beverage.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Culinary Production & Processing",
+        "Food Safety & FSSAI Standards",
+        "Recipe R&D & Sensory Labs",
+        "Cold Chain & Ingredients Logistics"
+      ],
+      "specializedDesignations": [
+        "Dairy Lead",
+        "Dairy Specialist",
+        "Dairy Coordinator",
+        "Dairy Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "beverage_companies",
+      "name": "Beverage Companies",
+      "description": "Specialized Beverage Companies operations and workflows within 11. Food & Beverage.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Culinary Production & Processing",
+        "Food Safety & FSSAI Standards",
+        "Recipe R&D & Sensory Labs",
+        "Cold Chain & Ingredients Logistics"
+      ],
+      "specializedDesignations": [
+        "Beverage Companies Lead",
+        "Beverage Companies Specialist",
+        "Beverage Companies Coordinator",
+        "Beverage Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "ice_cream_parlors",
+      "name": "Ice Cream Parlors",
+      "description": "Specialized Ice Cream Parlors operations and workflows within 11. Food & Beverage.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Culinary Production & Processing",
+        "Food Safety & FSSAI Standards",
+        "Recipe R&D & Sensory Labs",
+        "Cold Chain & Ingredients Logistics"
+      ],
+      "specializedDesignations": [
+        "Ice Cream Parlors Lead",
+        "Ice Cream Parlors Specialist",
+        "Ice Cream Parlors Coordinator",
+        "Ice Cream Parlors Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fast_food_chains",
+      "name": "Fast Food Chains",
+      "description": "Specialized Fast Food Chains operations and workflows within 11. Food & Beverage.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Culinary Production & Processing",
+        "Food Safety & FSSAI Standards",
+        "Recipe R&D & Sensory Labs",
+        "Cold Chain & Ingredients Logistics"
+      ],
+      "specializedDesignations": [
+        "Fast Food Chains Lead",
+        "Fast Food Chains Specialist",
+        "Fast Food Chains Coordinator",
+        "Fast Food Chains Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cloud_kitchens",
+      "name": "Cloud Kitchens",
+      "description": "Specialized Cloud Kitchens operations and workflows within 11. Food & Beverage.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Culinary Production & Processing",
+        "Food Safety & FSSAI Standards",
+        "Recipe R&D & Sensory Labs",
+        "Cold Chain & Ingredients Logistics"
+      ],
+      "specializedDesignations": [
+        "Cloud Kitchens Lead",
+        "Cloud Kitchens Specialist",
+        "Cloud Kitchens Coordinator",
+        "Cloud Kitchens Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Dashboard",
+      "customBadge": null,
+      "description": "Food & Beverage Dashboard tailored specifically for 11. Food & Beverage operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Employee",
+      "customBadge": null,
+      "description": "Food & Beverage Employee tailored specifically for 11. Food & Beverage operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Department",
+      "customBadge": null,
+      "description": "Food & Beverage Department tailored specifically for 11. Food & Beverage operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Id card",
+      "customBadge": null,
+      "description": "Food & Beverage Id card tailored specifically for 11. Food & Beverage operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Assets",
+      "customBadge": null,
+      "description": "Food & Beverage Assets tailored specifically for 11. Food & Beverage operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Tasks",
+      "customBadge": null,
+      "description": "Food & Beverage Tasks tailored specifically for 11. Food & Beverage operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Attendance",
+      "customBadge": null,
+      "description": "Food & Beverage Attendance tailored specifically for 11. Food & Beverage operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Leave",
+      "customBadge": null,
+      "description": "Food & Beverage Leave tailored specifically for 11. Food & Beverage operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Payroll",
+      "customBadge": null,
+      "description": "Food & Beverage Payroll tailored specifically for 11. Food & Beverage operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Expenses",
+      "customBadge": null,
+      "description": "Food & Beverage Expenses tailored specifically for 11. Food & Beverage operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Recruitment",
+      "customBadge": null,
+      "description": "Food & Beverage Recruitment tailored specifically for 11. Food & Beverage operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Food & Beverage Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 11. Food & Beverage operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Offboarding",
+      "customBadge": null,
+      "description": "Food & Beverage Offboarding tailored specifically for 11. Food & Beverage operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Helpdesk",
+      "customBadge": null,
+      "description": "Food & Beverage Helpdesk tailored specifically for 11. Food & Beverage operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Chat",
+      "customBadge": null,
+      "description": "Food & Beverage Chat tailored specifically for 11. Food & Beverage operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Broadcast",
+      "customBadge": null,
+      "description": "Food & Beverage Broadcast tailored specifically for 11. Food & Beverage operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Reports",
+      "customBadge": null,
+      "description": "Food & Beverage Reports tailored specifically for 11. Food & Beverage operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Settings",
+      "customBadge": null,
+      "description": "Food & Beverage Settings tailored specifically for 11. Food & Beverage operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Food & Beverage Offer letter",
+      "customBadge": null,
+      "description": "Food & Beverage Offer letter tailored specifically for 11. Food & Beverage operational model."
+    }
+  },
+  "departments": [
+    "Culinary Production & Processing",
+    "Food Safety & FSSAI Standards",
+    "Recipe R&D & Sensory Labs",
+    "Cold Chain & Ingredients Logistics",
+    "Packaging & Canning Operations",
+    "Quality Assurance & Microbiology"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Director of Culinary Operations",
+    "managerLabel": "Commissary / Plant Manager",
+    "leadLabel": "Head Brewer / Master Chef",
+    "specialistLabel": "Food Technologist",
+    "associateLabel": "Line Cook / Barista",
+    "traineeLabel": "Kitchen Apprentice"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Director of Culinary Operations",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Commissary / Plant Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Head Brewer / Master Chef",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Food Technologist",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Line Cook / Barista",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Kitchen Apprentice",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Chefs, Food Technologists & Brewers",
+    "unitTitle": "Kitchens & Processing Plants",
+    "taskTitle": "Recipe Batches & Hygiene Audits",
+    "assetTitle": "Ovens, Vats & Cold Storage",
+    "clientTitle": "Diners, Distributors & Retailers"
+  },
+  "kpis": [
+    {
+      "label": "FSSAI Hygiene Index",
+      "unit": "%",
+      "target": "100%"
+    },
+    {
+      "label": "Batch Yield Accuracy",
+      "unit": "%",
+      "target": "99.4%"
+    },
+    {
+      "label": "Cold Chain Adherence",
+      "unit": "%",
+      "target": "99.9%"
+    }
+  ]
+}

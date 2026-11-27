@@ -1,0 +1,430 @@
+{
+  "sectorId": "telecommunications",
+  "sectorName": "16. Telecommunications",
+  "icon": "Radio",
+  "badgeColor": "cyan",
+  "categories": [
+    {
+      "id": "mobile_operators",
+      "name": "Mobile Operators",
+      "description": "Specialized Mobile Operators operations and workflows within 16. Telecommunications.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Network Operations Center (NOC)",
+        "Radio Frequency (RF) Engineering",
+        "Optical Fiber Cable (OFC) Ops",
+        "5G Infrastructure & Core Network"
+      ],
+      "specializedDesignations": [
+        "Mobile Operators Lead",
+        "Mobile Operators Specialist",
+        "Mobile Operators Coordinator",
+        "Mobile Operators Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "internet_providers",
+      "name": "Internet Providers",
+      "description": "Specialized Internet Providers operations and workflows within 16. Telecommunications.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Network Operations Center (NOC)",
+        "Radio Frequency (RF) Engineering",
+        "Optical Fiber Cable (OFC) Ops",
+        "5G Infrastructure & Core Network"
+      ],
+      "specializedDesignations": [
+        "Internet Providers Lead",
+        "Internet Providers Specialist",
+        "Internet Providers Coordinator",
+        "Internet Providers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "broadband",
+      "name": "Broadband",
+      "description": "Specialized Broadband operations and workflows within 16. Telecommunications.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Network Operations Center (NOC)",
+        "Radio Frequency (RF) Engineering",
+        "Optical Fiber Cable (OFC) Ops",
+        "5G Infrastructure & Core Network"
+      ],
+      "specializedDesignations": [
+        "Broadband Lead",
+        "Broadband Specialist",
+        "Broadband Coordinator",
+        "Broadband Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fiber_networks",
+      "name": "Fiber Networks",
+      "description": "Specialized Fiber Networks operations and workflows within 16. Telecommunications.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Network Operations Center (NOC)",
+        "Radio Frequency (RF) Engineering",
+        "Optical Fiber Cable (OFC) Ops",
+        "5G Infrastructure & Core Network"
+      ],
+      "specializedDesignations": [
+        "Fiber Networks Lead",
+        "Fiber Networks Specialist",
+        "Fiber Networks Coordinator",
+        "Fiber Networks Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "satellite_communication",
+      "name": "Satellite Communication",
+      "description": "Specialized Satellite Communication operations and workflows within 16. Telecommunications.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Network Operations Center (NOC)",
+        "Radio Frequency (RF) Engineering",
+        "Optical Fiber Cable (OFC) Ops",
+        "5G Infrastructure & Core Network"
+      ],
+      "specializedDesignations": [
+        "Satellite Communication Lead",
+        "Satellite Communication Specialist",
+        "Satellite Communication Coordinator",
+        "Satellite Communication Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Telecommunications Dashboard",
+      "customBadge": null,
+      "description": "Telecommunications Dashboard tailored specifically for 16. Telecommunications operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Telecommunications Employee",
+      "customBadge": null,
+      "description": "Telecommunications Employee tailored specifically for 16. Telecommunications operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Telecommunications Department",
+      "customBadge": null,
+      "description": "Telecommunications Department tailored specifically for 16. Telecommunications operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Telecommunications Id card",
+      "customBadge": null,
+      "description": "Telecommunications Id card tailored specifically for 16. Telecommunications operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Telecommunications Assets",
+      "customBadge": null,
+      "description": "Telecommunications Assets tailored specifically for 16. Telecommunications operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Telecommunications Tasks",
+      "customBadge": null,
+      "description": "Telecommunications Tasks tailored specifically for 16. Telecommunications operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Telecommunications Attendance",
+      "customBadge": null,
+      "description": "Telecommunications Attendance tailored specifically for 16. Telecommunications operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Telecommunications Leave",
+      "customBadge": null,
+      "description": "Telecommunications Leave tailored specifically for 16. Telecommunications operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Telecommunications Payroll",
+      "customBadge": null,
+      "description": "Telecommunications Payroll tailored specifically for 16. Telecommunications operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Telecommunications Expenses",
+      "customBadge": null,
+      "description": "Telecommunications Expenses tailored specifically for 16. Telecommunications operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Telecommunications Recruitment",
+      "customBadge": null,
+      "description": "Telecommunications Recruitment tailored specifically for 16. Telecommunications operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Telecommunications Performance",
+      "customBadge": null,
+      "description": "Telecommunications Performance tailored specifically for 16. Telecommunications operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Telecommunications Offboarding",
+      "customBadge": null,
+      "description": "Telecommunications Offboarding tailored specifically for 16. Telecommunications operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Telecommunications Helpdesk",
+      "customBadge": null,
+      "description": "Telecommunications Helpdesk tailored specifically for 16. Telecommunications operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Telecommunications Chat",
+      "customBadge": null,
+      "description": "Telecommunications Chat tailored specifically for 16. Telecommunications operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Telecommunications Broadcast",
+      "customBadge": null,
+      "description": "Telecommunications Broadcast tailored specifically for 16. Telecommunications operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Telecommunications Reports",
+      "customBadge": null,
+      "description": "Telecommunications Reports tailored specifically for 16. Telecommunications operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Telecommunications Settings",
+      "customBadge": null,
+      "description": "Telecommunications Settings tailored specifically for 16. Telecommunications operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Telecommunications Offer letter",
+      "customBadge": null,
+      "description": "Telecommunications Offer letter tailored specifically for 16. Telecommunications operational model."
+    }
+  },
+  "departments": [
+    "Network Operations Center (NOC)",
+    "Radio Frequency (RF) Engineering",
+    "Optical Fiber Cable (OFC) Ops",
+    "5G Infrastructure & Core Network",
+    "Tower Site Maintenance & Power",
+    "Broadband Enterprise Services"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Network Officer (CNO)",
+    "managerLabel": "Circle Operations Head",
+    "leadLabel": "Lead RF Engineer",
+    "specialistLabel": "Fiber Splicing Specialist",
+    "associateLabel": "Tower Field Technician",
+    "traineeLabel": "Telecom Engineering Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Network Officer (CNO)",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Circle Operations Head",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Lead RF Engineer",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Fiber Splicing Specialist",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Tower Field Technician",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Telecom Engineering Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Telecom Engineers & RF Specialists",
+    "unitTitle": "Network Circles & NOC Centers",
+    "taskTitle": "Fiber Maintenance & Tower Work Orders",
+    "assetTitle": "Base Stations, Routers & Optical Rigs",
+    "clientTitle": "Subscribers & Enterprise Tenants"
+  },
+  "kpis": [
+    {
+      "label": "Network Uptime SLA",
+      "unit": "%",
+      "target": "99.98%"
+    },
+    {
+      "label": "Call Drop Rate",
+      "unit": "%",
+      "target": "< 0.35%"
+    },
+    {
+      "label": "Mean Time to Repair (MTTR)",
+      "unit": "Hours",
+      "target": "< 2.2h"
+    }
+  ]
+}

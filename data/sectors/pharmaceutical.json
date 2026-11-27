@@ -1,0 +1,500 @@
+{
+  "sectorId": "pharmaceutical",
+  "sectorName": "18. Pharmaceutical",
+  "icon": "Pill",
+  "badgeColor": "rose",
+  "categories": [
+    {
+      "id": "drug_manufacturers",
+      "name": "Drug Manufacturers",
+      "description": "Specialized Drug Manufacturers operations and workflows within 18. Pharmaceutical.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Active Pharmaceutical Ingredients (API)",
+        "Solid Dosage & Sterile Injectables",
+        "Quality Assurance & US-FDA Compliance",
+        "Analytical Chemistry & QC Testing"
+      ],
+      "specializedDesignations": [
+        "Drug Manufacturers Lead",
+        "Drug Manufacturers Specialist",
+        "Drug Manufacturers Coordinator",
+        "Drug Manufacturers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "medical_devices",
+      "name": "Medical Devices",
+      "description": "Specialized Medical Devices operations and workflows within 18. Pharmaceutical.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Active Pharmaceutical Ingredients (API)",
+        "Solid Dosage & Sterile Injectables",
+        "Quality Assurance & US-FDA Compliance",
+        "Analytical Chemistry & QC Testing"
+      ],
+      "specializedDesignations": [
+        "Medical Devices Lead",
+        "Medical Devices Specialist",
+        "Medical Devices Coordinator",
+        "Medical Devices Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "biotechnology",
+      "name": "Biotechnology",
+      "description": "Specialized Biotechnology operations and workflows within 18. Pharmaceutical.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Active Pharmaceutical Ingredients (API)",
+        "Solid Dosage & Sterile Injectables",
+        "Quality Assurance & US-FDA Compliance",
+        "Analytical Chemistry & QC Testing"
+      ],
+      "specializedDesignations": [
+        "Biotechnology Lead",
+        "Biotechnology Specialist",
+        "Biotechnology Coordinator",
+        "Biotechnology Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "vaccine_companies",
+      "name": "Vaccine Companies",
+      "description": "Specialized Vaccine Companies operations and workflows within 18. Pharmaceutical.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Active Pharmaceutical Ingredients (API)",
+        "Solid Dosage & Sterile Injectables",
+        "Quality Assurance & US-FDA Compliance",
+        "Analytical Chemistry & QC Testing"
+      ],
+      "specializedDesignations": [
+        "Vaccine Companies Lead",
+        "Vaccine Companies Specialist",
+        "Vaccine Companies Coordinator",
+        "Vaccine Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "clinical_research",
+      "name": "Clinical Research",
+      "description": "Specialized Clinical Research operations and workflows within 18. Pharmaceutical.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Active Pharmaceutical Ingredients (API)",
+        "Solid Dosage & Sterile Injectables",
+        "Quality Assurance & US-FDA Compliance",
+        "Analytical Chemistry & QC Testing"
+      ],
+      "specializedDesignations": [
+        "Clinical Research Lead",
+        "Clinical Research Specialist",
+        "Clinical Research Coordinator",
+        "Clinical Research Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cro",
+      "name": "CRO",
+      "description": "Specialized CRO operations and workflows within 18. Pharmaceutical.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Active Pharmaceutical Ingredients (API)",
+        "Solid Dosage & Sterile Injectables",
+        "Quality Assurance & US-FDA Compliance",
+        "Analytical Chemistry & QC Testing"
+      ],
+      "specializedDesignations": [
+        "CRO Lead",
+        "CRO Specialist",
+        "CRO Coordinator",
+        "CRO Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "api_manufacturers",
+      "name": "API Manufacturers",
+      "description": "Specialized API Manufacturers operations and workflows within 18. Pharmaceutical.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Active Pharmaceutical Ingredients (API)",
+        "Solid Dosage & Sterile Injectables",
+        "Quality Assurance & US-FDA Compliance",
+        "Analytical Chemistry & QC Testing"
+      ],
+      "specializedDesignations": [
+        "API Manufacturers Lead",
+        "API Manufacturers Specialist",
+        "API Manufacturers Coordinator",
+        "API Manufacturers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Dashboard",
+      "customBadge": null,
+      "description": "Pharmaceutical Dashboard tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Employee",
+      "customBadge": null,
+      "description": "Pharmaceutical Employee tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Department",
+      "customBadge": null,
+      "description": "Pharmaceutical Department tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Id card",
+      "customBadge": null,
+      "description": "Pharmaceutical Id card tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Assets",
+      "customBadge": null,
+      "description": "Pharmaceutical Assets tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Tasks",
+      "customBadge": null,
+      "description": "Pharmaceutical Tasks tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Attendance",
+      "customBadge": null,
+      "description": "Pharmaceutical Attendance tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Leave",
+      "customBadge": null,
+      "description": "Pharmaceutical Leave tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Payroll",
+      "customBadge": null,
+      "description": "Pharmaceutical Payroll tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "expenses": {
+      "enabled": false,
+      "customTitle": "Pharmaceutical Expenses",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 18. Pharmaceutical operational requirements."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Recruitment",
+      "customBadge": null,
+      "description": "Pharmaceutical Recruitment tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Pharmaceutical Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 18. Pharmaceutical operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Offboarding",
+      "customBadge": null,
+      "description": "Pharmaceutical Offboarding tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Helpdesk",
+      "customBadge": null,
+      "description": "Pharmaceutical Helpdesk tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Chat",
+      "customBadge": null,
+      "description": "Pharmaceutical Chat tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Broadcast",
+      "customBadge": null,
+      "description": "Pharmaceutical Broadcast tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Reports",
+      "customBadge": null,
+      "description": "Pharmaceutical Reports tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Settings",
+      "customBadge": null,
+      "description": "Pharmaceutical Settings tailored specifically for 18. Pharmaceutical operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Pharmaceutical Offer letter",
+      "customBadge": null,
+      "description": "Pharmaceutical Offer letter tailored specifically for 18. Pharmaceutical operational model."
+    }
+  },
+  "departments": [
+    "Active Pharmaceutical Ingredients (API)",
+    "Solid Dosage & Sterile Injectables",
+    "Quality Assurance & US-FDA Compliance",
+    "Analytical Chemistry & QC Testing",
+    "Formulation R&D & Stability Labs",
+    "Regulatory Dossier Filings"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "VP Regulatory & Quality",
+    "managerLabel": "Formulation Plant Manager",
+    "leadLabel": "QA Batch Release Lead",
+    "specialistLabel": "HPLC Analytical Chemist",
+    "associateLabel": "Cleanroom Operator",
+    "traineeLabel": "B.Pharm Graduate Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "VP Regulatory & Quality",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Formulation Plant Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "QA Batch Release Lead",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "HPLC Analytical Chemist",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Cleanroom Operator",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "B.Pharm Graduate Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Pharmacists, Chemists & Scientists",
+    "unitTitle": "Cleanrooms & Formulation Labs",
+    "taskTitle": "Batch Records (BMR) & Stability Studies",
+    "assetTitle": "Pharmaceutical Equipment & Assets",
+    "clientTitle": "Hospitals, Pharmacies & Distributors"
+  },
+  "kpis": [
+    {
+      "label": "GMP / US-FDA Compliance",
+      "unit": "%",
+      "target": "100%"
+    },
+    {
+      "label": "Batch Release Right First Time",
+      "unit": "%",
+      "target": "99.6%"
+    },
+    {
+      "label": "Cleanroom Particulate Standard",
+      "unit": "Grade",
+      "target": "Grade A Zero Contam"
+    }
+  ]
+}

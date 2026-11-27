@@ -1,0 +1,431 @@
+{
+  "sectorId": "consumer_goods_fmcg",
+  "sectorName": "45. Consumer Goods (FMCG)",
+  "icon": "Building",
+  "badgeColor": "amber",
+  "categories": [
+    {
+      "id": "packaged_foods",
+      "name": "Packaged Foods",
+      "description": "Specialized Packaged Foods operations and workflows within 45. Consumer Goods (FMCG).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Consumer Goods (FMCG) Executive Operations",
+        "Consumer Goods (FMCG) Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Packaged Foods Lead",
+        "Packaged Foods Specialist",
+        "Packaged Foods Coordinator",
+        "Packaged Foods Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "personal_care",
+      "name": "Personal Care",
+      "description": "Specialized Personal Care operations and workflows within 45. Consumer Goods (FMCG).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Consumer Goods (FMCG) Executive Operations",
+        "Consumer Goods (FMCG) Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Personal Care Lead",
+        "Personal Care Specialist",
+        "Personal Care Coordinator",
+        "Personal Care Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "home_care",
+      "name": "Home Care",
+      "description": "Specialized Home Care operations and workflows within 45. Consumer Goods (FMCG).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Consumer Goods (FMCG) Executive Operations",
+        "Consumer Goods (FMCG) Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Home Care Lead",
+        "Home Care Specialist",
+        "Home Care Coordinator",
+        "Home Care Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "description": "Specialized Beverages operations and workflows within 45. Consumer Goods (FMCG).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Consumer Goods (FMCG) Executive Operations",
+        "Consumer Goods (FMCG) Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Beverages Lead",
+        "Beverages Specialist",
+        "Beverages Coordinator",
+        "Beverages Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "baby_products",
+      "name": "Baby Products",
+      "description": "Specialized Baby Products operations and workflows within 45. Consumer Goods (FMCG).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Consumer Goods (FMCG) Executive Operations",
+        "Consumer Goods (FMCG) Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Baby Products Lead",
+        "Baby Products Specialist",
+        "Baby Products Coordinator",
+        "Baby Products Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Dashboard",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Dashboard tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Employee",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Employee tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Department",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Department tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Id card",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Id card tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Assets",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Assets tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Tasks",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Tasks tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Attendance",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Attendance tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Leave",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Leave tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Payroll",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Payroll tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Expenses",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Expenses tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Recruitment",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Recruitment tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Performance",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Performance tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Offboarding",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Offboarding tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Helpdesk",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Helpdesk tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Chat",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Chat tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Broadcast",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Broadcast tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Reports",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Reports tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Settings",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Settings tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Consumer Goods (FMCG) Offer letter",
+      "customBadge": null,
+      "description": "Consumer Goods (FMCG) Offer letter tailored specifically for 45. Consumer Goods (FMCG) operational model."
+    }
+  },
+  "departments": [
+    "Consumer Goods (FMCG) Executive Operations",
+    "Consumer Goods (FMCG) Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - Consumer Goods (FMCG)",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - Consumer Goods (FMCG)",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Consumer Goods (FMCG) Personnel & Specialists",
+    "unitTitle": "Consumer Goods (FMCG) Units & Divisions",
+    "taskTitle": "Consumer Goods (FMCG) Work Orders & Tasks",
+    "assetTitle": "Consumer Goods (FMCG) Equipment & Assets",
+    "clientTitle": "Consumer Goods (FMCG) Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "Consumer Goods (FMCG) Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

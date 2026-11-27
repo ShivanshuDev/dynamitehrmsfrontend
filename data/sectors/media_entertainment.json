@@ -1,0 +1,556 @@
+{
+  "sectorId": "media_entertainment",
+  "sectorName": "19. Media & Entertainment",
+  "icon": "Film",
+  "badgeColor": "violet",
+  "categories": [
+    {
+      "id": "tv_channels",
+      "name": "TV Channels",
+      "description": "Specialized TV Channels operations and workflows within 19. Media & Entertainment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Creative Concept & Scripting",
+        "Principal Photography & Direction",
+        "Post-Production, VFX & Audio",
+        "Studio Facilities & Set Lighting"
+      ],
+      "specializedDesignations": [
+        "TV Channels Lead",
+        "TV Channels Specialist",
+        "TV Channels Coordinator",
+        "TV Channels Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "ott_platforms",
+      "name": "OTT Platforms",
+      "description": "Specialized OTT Platforms operations and workflows within 19. Media & Entertainment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Creative Concept & Scripting",
+        "Principal Photography & Direction",
+        "Post-Production, VFX & Audio",
+        "Studio Facilities & Set Lighting"
+      ],
+      "specializedDesignations": [
+        "OTT Platforms Lead",
+        "OTT Platforms Specialist",
+        "OTT Platforms Coordinator",
+        "OTT Platforms Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "film_production",
+      "name": "Film Production",
+      "description": "Specialized Film Production operations and workflows within 19. Media & Entertainment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Creative Concept & Scripting",
+        "Principal Photography & Direction",
+        "Post-Production, VFX & Audio",
+        "Studio Facilities & Set Lighting"
+      ],
+      "specializedDesignations": [
+        "Film Production Lead",
+        "Film Production Specialist",
+        "Film Production Coordinator",
+        "Film Production Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "music_industry",
+      "name": "Music Industry",
+      "description": "Specialized Music Industry operations and workflows within 19. Media & Entertainment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Creative Concept & Scripting",
+        "Principal Photography & Direction",
+        "Post-Production, VFX & Audio",
+        "Studio Facilities & Set Lighting"
+      ],
+      "specializedDesignations": [
+        "Music Industry Lead",
+        "Music Industry Specialist",
+        "Music Industry Coordinator",
+        "Music Industry Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "radio",
+      "name": "Radio",
+      "description": "Specialized Radio operations and workflows within 19. Media & Entertainment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Creative Concept & Scripting",
+        "Principal Photography & Direction",
+        "Post-Production, VFX & Audio",
+        "Studio Facilities & Set Lighting"
+      ],
+      "specializedDesignations": [
+        "Radio Lead",
+        "Radio Specialist",
+        "Radio Coordinator",
+        "Radio Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "description": "Specialized Gaming operations and workflows within 19. Media & Entertainment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Creative Concept & Scripting",
+        "Principal Photography & Direction",
+        "Post-Production, VFX & Audio",
+        "Studio Facilities & Set Lighting"
+      ],
+      "specializedDesignations": [
+        "Gaming Lead",
+        "Gaming Specialist",
+        "Gaming Coordinator",
+        "Gaming Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "animation",
+      "name": "Animation",
+      "description": "Specialized Animation operations and workflows within 19. Media & Entertainment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Creative Concept & Scripting",
+        "Principal Photography & Direction",
+        "Post-Production, VFX & Audio",
+        "Studio Facilities & Set Lighting"
+      ],
+      "specializedDesignations": [
+        "Animation Lead",
+        "Animation Specialist",
+        "Animation Coordinator",
+        "Animation Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "vfx",
+      "name": "VFX",
+      "description": "Specialized VFX operations and workflows within 19. Media & Entertainment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Creative Concept & Scripting",
+        "Principal Photography & Direction",
+        "Post-Production, VFX & Audio",
+        "Studio Facilities & Set Lighting"
+      ],
+      "specializedDesignations": [
+        "VFX Lead",
+        "VFX Specialist",
+        "VFX Coordinator",
+        "VFX Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Dashboard",
+      "customBadge": null,
+      "description": "Media & Entertainment Dashboard tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Employee",
+      "customBadge": null,
+      "description": "Media & Entertainment Employee tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Department",
+      "customBadge": null,
+      "description": "Media & Entertainment Department tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Id card",
+      "customBadge": null,
+      "description": "Media & Entertainment Id card tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Assets",
+      "customBadge": null,
+      "description": "Media & Entertainment Assets tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Tasks",
+      "customBadge": null,
+      "description": "Media & Entertainment Tasks tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Attendance",
+      "customBadge": null,
+      "description": "Media & Entertainment Attendance tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Leave",
+      "customBadge": null,
+      "description": "Media & Entertainment Leave tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Payroll",
+      "customBadge": null,
+      "description": "Media & Entertainment Payroll tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Expenses",
+      "customBadge": null,
+      "description": "Media & Entertainment Expenses tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Recruitment",
+      "customBadge": null,
+      "description": "Media & Entertainment Recruitment tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Performance",
+      "customBadge": null,
+      "description": "Media & Entertainment Performance tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Offboarding",
+      "customBadge": null,
+      "description": "Media & Entertainment Offboarding tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Helpdesk",
+      "customBadge": null,
+      "description": "Media & Entertainment Helpdesk tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Chat",
+      "customBadge": null,
+      "description": "Media & Entertainment Chat tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Broadcast",
+      "customBadge": null,
+      "description": "Media & Entertainment Broadcast tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Reports",
+      "customBadge": null,
+      "description": "Media & Entertainment Reports tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Settings",
+      "customBadge": null,
+      "description": "Media & Entertainment Settings tailored specifically for 19. Media & Entertainment operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Media & Entertainment Offer letter",
+      "customBadge": null,
+      "description": "Media & Entertainment Offer letter tailored specifically for 19. Media & Entertainment operational model."
+    }
+  },
+  "departments": [
+    "Creative Concept & Scripting",
+    "Principal Photography & Direction",
+    "Post-Production, VFX & Audio",
+    "Studio Facilities & Set Lighting",
+    "Artist Management & Casting",
+    "Distribution, OTT & Syndication"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Creative Officer",
+    "managerLabel": "Executive Producer",
+    "leadLabel": "Senior Art Director",
+    "specialistLabel": "Lead VFX Compositor",
+    "associateLabel": "Camera / Audio Associate",
+    "traineeLabel": "Production Assistant"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Creative Officer",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Executive Producer",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Senior Art Director",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Lead VFX Compositor",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Camera / Audio Associate",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Production Assistant",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Directors, Producers & Editors",
+    "unitTitle": "Production Studios & Soundstages",
+    "taskTitle": "Shooting Callsheets & Editing Renders",
+    "assetTitle": "Cinema Cameras, Lighting & Sound Consoles",
+    "clientTitle": "Broadcasters, Sponsors & Viewers"
+  },
+  "kpis": [
+    {
+      "label": "Shooting Schedule Adherence",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "VFX Render TAT",
+      "unit": "Hours",
+      "target": "< 12h"
+    },
+    {
+      "label": "Viewer Engagement Index",
+      "unit": "Mins",
+      "target": "48 Mins"
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "sectorId": "home_services",
+  "sectorName": "40. Home Services",
+  "icon": "Building",
+  "badgeColor": "teal",
+  "categories": [
+    {
+      "id": "plumbing",
+      "name": "Plumbing",
+      "description": "Specialized Plumbing operations and workflows within 40. Home Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Home Services Executive Operations",
+        "Home Services Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Plumbing Lead",
+        "Plumbing Specialist",
+        "Plumbing Coordinator",
+        "Plumbing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "electrical_services",
+      "name": "Electrical Services",
+      "description": "Specialized Electrical Services operations and workflows within 40. Home Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Home Services Executive Operations",
+        "Home Services Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Electrical Services Lead",
+        "Electrical Services Specialist",
+        "Electrical Services Coordinator",
+        "Electrical Services Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cleaning_services",
+      "name": "Cleaning Services",
+      "description": "Specialized Cleaning Services operations and workflows within 40. Home Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Home Services Executive Operations",
+        "Home Services Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Cleaning Services Lead",
+        "Cleaning Services Specialist",
+        "Cleaning Services Coordinator",
+        "Cleaning Services Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "pest_control",
+      "name": "Pest Control",
+      "description": "Specialized Pest Control operations and workflows within 40. Home Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Home Services Executive Operations",
+        "Home Services Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Pest Control Lead",
+        "Pest Control Specialist",
+        "Pest Control Coordinator",
+        "Pest Control Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "home_repair",
+      "name": "Home Repair",
+      "description": "Specialized Home Repair operations and workflows within 40. Home Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Home Services Executive Operations",
+        "Home Services Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Home Repair Lead",
+        "Home Repair Specialist",
+        "Home Repair Coordinator",
+        "Home Repair Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Home Services Dashboard",
+      "customBadge": null,
+      "description": "Home Services Dashboard tailored specifically for 40. Home Services operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Home Services Employee",
+      "customBadge": null,
+      "description": "Home Services Employee tailored specifically for 40. Home Services operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Home Services Department",
+      "customBadge": null,
+      "description": "Home Services Department tailored specifically for 40. Home Services operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Home Services Id card",
+      "customBadge": null,
+      "description": "Home Services Id card tailored specifically for 40. Home Services operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Home Services Assets",
+      "customBadge": null,
+      "description": "Home Services Assets tailored specifically for 40. Home Services operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Home Services Tasks",
+      "customBadge": null,
+      "description": "Home Services Tasks tailored specifically for 40. Home Services operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Home Services Attendance",
+      "customBadge": null,
+      "description": "Home Services Attendance tailored specifically for 40. Home Services operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Home Services Leave",
+      "customBadge": null,
+      "description": "Home Services Leave tailored specifically for 40. Home Services operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Home Services Payroll",
+      "customBadge": null,
+      "description": "Home Services Payroll tailored specifically for 40. Home Services operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Home Services Expenses",
+      "customBadge": null,
+      "description": "Home Services Expenses tailored specifically for 40. Home Services operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Home Services Recruitment",
+      "customBadge": null,
+      "description": "Home Services Recruitment tailored specifically for 40. Home Services operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Home Services Performance",
+      "customBadge": null,
+      "description": "Home Services Performance tailored specifically for 40. Home Services operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Home Services Offboarding",
+      "customBadge": null,
+      "description": "Home Services Offboarding tailored specifically for 40. Home Services operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Home Services Helpdesk",
+      "customBadge": null,
+      "description": "Home Services Helpdesk tailored specifically for 40. Home Services operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Home Services Chat",
+      "customBadge": null,
+      "description": "Home Services Chat tailored specifically for 40. Home Services operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Home Services Broadcast",
+      "customBadge": null,
+      "description": "Home Services Broadcast tailored specifically for 40. Home Services operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Home Services Reports",
+      "customBadge": null,
+      "description": "Home Services Reports tailored specifically for 40. Home Services operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Home Services Settings",
+      "customBadge": null,
+      "description": "Home Services Settings tailored specifically for 40. Home Services operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Home Services Offer letter",
+      "customBadge": null,
+      "description": "Home Services Offer letter tailored specifically for 40. Home Services operational model."
+    }
+  },
+  "departments": [
+    "Home Services Executive Operations",
+    "Home Services Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - Home Services",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - Home Services",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Home Services Personnel & Specialists",
+    "unitTitle": "Home Services Units & Divisions",
+    "taskTitle": "Home Services Work Orders & Tasks",
+    "assetTitle": "Home Services Equipment & Assets",
+    "clientTitle": "Home Services Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "Home Services Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

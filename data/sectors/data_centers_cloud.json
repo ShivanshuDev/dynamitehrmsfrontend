@@ -1,0 +1,388 @@
+{
+  "sectorId": "data_centers_cloud",
+  "sectorName": "49. Data Centers & Cloud",
+  "icon": "Server",
+  "badgeColor": "sky",
+  "categories": [
+    {
+      "id": "data_centers",
+      "name": "Data Centers",
+      "description": "Specialized Data Centers operations and workflows within 49. Data Centers & Cloud.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Facility Engineering (HVAC & UPS)",
+        "Server Rack Provisioning & Cabling",
+        "Network Operations Center (NOC 24/7)",
+        "Physical Security & Biometric Access"
+      ],
+      "specializedDesignations": [
+        "Data Centers Lead",
+        "Data Centers Specialist",
+        "Data Centers Coordinator",
+        "Data Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cloud_providers",
+      "name": "Cloud Providers",
+      "description": "Specialized Cloud Providers operations and workflows within 49. Data Centers & Cloud.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Facility Engineering (HVAC & UPS)",
+        "Server Rack Provisioning & Cabling",
+        "Network Operations Center (NOC 24/7)",
+        "Physical Security & Biometric Access"
+      ],
+      "specializedDesignations": [
+        "Cloud Providers Lead",
+        "Cloud Providers Specialist",
+        "Cloud Providers Coordinator",
+        "Cloud Providers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "managed_hosting",
+      "name": "Managed Hosting",
+      "description": "Specialized Managed Hosting operations and workflows within 49. Data Centers & Cloud.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Facility Engineering (HVAC & UPS)",
+        "Server Rack Provisioning & Cabling",
+        "Network Operations Center (NOC 24/7)",
+        "Physical Security & Biometric Access"
+      ],
+      "specializedDesignations": [
+        "Managed Hosting Lead",
+        "Managed Hosting Specialist",
+        "Managed Hosting Coordinator",
+        "Managed Hosting Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "disaster_recovery",
+      "name": "Disaster Recovery",
+      "description": "Specialized Disaster Recovery operations and workflows within 49. Data Centers & Cloud.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Facility Engineering (HVAC & UPS)",
+        "Server Rack Provisioning & Cabling",
+        "Network Operations Center (NOC 24/7)",
+        "Physical Security & Biometric Access"
+      ],
+      "specializedDesignations": [
+        "Disaster Recovery Lead",
+        "Disaster Recovery Specialist",
+        "Disaster Recovery Coordinator",
+        "Disaster Recovery Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Dashboard",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Dashboard tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Employee",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Employee tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Department",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Department tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Id card",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Id card tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Assets",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Assets tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Tasks",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Tasks tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Attendance",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Attendance tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Leave",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Leave tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Payroll",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Payroll tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Expenses",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Expenses tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Recruitment",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Recruitment tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Performance",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Performance tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Offboarding",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Offboarding tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Helpdesk",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Helpdesk tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Chat",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Chat tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Broadcast",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Broadcast tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Reports",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Reports tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Settings",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Settings tailored specifically for 49. Data Centers & Cloud operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Data Centers & Cloud Offer letter",
+      "customBadge": null,
+      "description": "Data Centers & Cloud Offer letter tailored specifically for 49. Data Centers & Cloud operational model."
+    }
+  },
+  "departments": [
+    "Facility Engineering (HVAC & UPS)",
+    "Server Rack Provisioning & Cabling",
+    "Network Operations Center (NOC 24/7)",
+    "Physical Security & Biometric Access",
+    "Energy Efficiency & PUE Optimization",
+    "Disaster Recovery & Redundancy Systems"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "VP Data Center Operations",
+    "managerLabel": "Facility Engineering Manager",
+    "leadLabel": "Lead Systems Infrastructure Architect",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Data Center Technician",
+    "traineeLabel": "NOC Operations Intern"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "VP Data Center Operations",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Facility Engineering Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Lead Systems Infrastructure Architect",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Data Center Technician",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "NOC Operations Intern",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Data Center Engineers & Cloud Architects",
+    "unitTitle": "Server Halls & Edge Facilities",
+    "taskTitle": "Rack Provisioning & Thermal Audits",
+    "assetTitle": "Server Racks, Chillers, UPS & Fiber Trunks",
+    "clientTitle": "Cloud Tenants & Hyperscale Clients"
+  },
+  "kpis": [
+    {
+      "label": "Power Usage Effectiveness (PUE)",
+      "unit": "Ratio",
+      "target": "1.28 PUE"
+    },
+    {
+      "label": "Facility Uptime / SLA (Tier IV)",
+      "unit": "%",
+      "target": "99.995%"
+    },
+    {
+      "label": "Mean Time to Provision Server",
+      "unit": "Hours",
+      "target": "< 2.0h"
+    }
+  ]
+}

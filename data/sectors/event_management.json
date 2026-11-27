@@ -1,0 +1,388 @@
+{
+  "sectorId": "event_management",
+  "sectorName": "39. Event Management",
+  "icon": "Calendar",
+  "badgeColor": "pink",
+  "categories": [
+    {
+      "id": "wedding_planners",
+      "name": "Wedding Planners",
+      "description": "Specialized Wedding Planners operations and workflows within 39. Event Management.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Event Production & Stage Engineering",
+        "Celebrity & Artist Hospitality (MICE)",
+        "Vendor Contracting, AV & Audio",
+        "Wedding Planning & Experiential Design"
+      ],
+      "specializedDesignations": [
+        "Wedding Planners Lead",
+        "Wedding Planners Specialist",
+        "Wedding Planners Coordinator",
+        "Wedding Planners Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "corporate_events",
+      "name": "Corporate Events",
+      "description": "Specialized Corporate Events operations and workflows within 39. Event Management.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Event Production & Stage Engineering",
+        "Celebrity & Artist Hospitality (MICE)",
+        "Vendor Contracting, AV & Audio",
+        "Wedding Planning & Experiential Design"
+      ],
+      "specializedDesignations": [
+        "Corporate Events Lead",
+        "Corporate Events Specialist",
+        "Corporate Events Coordinator",
+        "Corporate Events Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "exhibition_organizers",
+      "name": "Exhibition Organizers",
+      "description": "Specialized Exhibition Organizers operations and workflows within 39. Event Management.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Event Production & Stage Engineering",
+        "Celebrity & Artist Hospitality (MICE)",
+        "Vendor Contracting, AV & Audio",
+        "Wedding Planning & Experiential Design"
+      ],
+      "specializedDesignations": [
+        "Exhibition Organizers Lead",
+        "Exhibition Organizers Specialist",
+        "Exhibition Organizers Coordinator",
+        "Exhibition Organizers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "concert_management",
+      "name": "Concert Management",
+      "description": "Specialized Concert Management operations and workflows within 39. Event Management.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Event Production & Stage Engineering",
+        "Celebrity & Artist Hospitality (MICE)",
+        "Vendor Contracting, AV & Audio",
+        "Wedding Planning & Experiential Design"
+      ],
+      "specializedDesignations": [
+        "Concert Management Lead",
+        "Concert Management Specialist",
+        "Concert Management Coordinator",
+        "Concert Management Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Event Management Dashboard",
+      "customBadge": null,
+      "description": "Event Management Dashboard tailored specifically for 39. Event Management operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Event Management Employee",
+      "customBadge": null,
+      "description": "Event Management Employee tailored specifically for 39. Event Management operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Event Management Department",
+      "customBadge": null,
+      "description": "Event Management Department tailored specifically for 39. Event Management operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Event Management Id card",
+      "customBadge": null,
+      "description": "Event Management Id card tailored specifically for 39. Event Management operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Event Management Assets",
+      "customBadge": null,
+      "description": "Event Management Assets tailored specifically for 39. Event Management operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Event Management Tasks",
+      "customBadge": null,
+      "description": "Event Management Tasks tailored specifically for 39. Event Management operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Event Management Attendance",
+      "customBadge": null,
+      "description": "Event Management Attendance tailored specifically for 39. Event Management operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Event Management Leave",
+      "customBadge": null,
+      "description": "Event Management Leave tailored specifically for 39. Event Management operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Event Management Payroll",
+      "customBadge": null,
+      "description": "Event Management Payroll tailored specifically for 39. Event Management operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Event Management Expenses",
+      "customBadge": null,
+      "description": "Event Management Expenses tailored specifically for 39. Event Management operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Event Management Recruitment",
+      "customBadge": null,
+      "description": "Event Management Recruitment tailored specifically for 39. Event Management operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Event Management Performance",
+      "customBadge": null,
+      "description": "Event Management Performance tailored specifically for 39. Event Management operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Event Management Offboarding",
+      "customBadge": null,
+      "description": "Event Management Offboarding tailored specifically for 39. Event Management operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Event Management Helpdesk",
+      "customBadge": null,
+      "description": "Event Management Helpdesk tailored specifically for 39. Event Management operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Event Management Chat",
+      "customBadge": null,
+      "description": "Event Management Chat tailored specifically for 39. Event Management operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Event Management Broadcast",
+      "customBadge": null,
+      "description": "Event Management Broadcast tailored specifically for 39. Event Management operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Event Management Reports",
+      "customBadge": null,
+      "description": "Event Management Reports tailored specifically for 39. Event Management operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Event Management Settings",
+      "customBadge": null,
+      "description": "Event Management Settings tailored specifically for 39. Event Management operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Event Management Offer letter",
+      "customBadge": null,
+      "description": "Event Management Offer letter tailored specifically for 39. Event Management operational model."
+    }
+  },
+  "departments": [
+    "Event Production & Stage Engineering",
+    "Celebrity & Artist Hospitality (MICE)",
+    "Vendor Contracting, AV & Audio",
+    "Wedding Planning & Experiential Design",
+    "Permits, Police & Fire Licences",
+    "On-Ground Crowd & Safety Marshalls"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Event Producer",
+    "managerLabel": "Event Operations Director",
+    "leadLabel": "Stage Production Manager",
+    "specialistLabel": "AV & Lighting Technical Lead",
+    "associateLabel": "Event Floor Coordinator",
+    "traineeLabel": "Event Management Intern"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Event Producer",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Event Operations Director",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Stage Production Manager",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "AV & Lighting Technical Lead",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Event Floor Coordinator",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Event Management Intern",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Event Curators, Stage Crew & Coordinators",
+    "unitTitle": "Event Venues, Stages & Pavilions",
+    "taskTitle": "Event Run-Sheets & Vendor Setup Milestones",
+    "assetTitle": "LED Walls, Line Array Audio & Trussing",
+    "clientTitle": "Event Hosts, Corporates & Couples"
+  },
+  "kpis": [
+    {
+      "label": "Event Run-Time Adherence",
+      "unit": "%",
+      "target": "100%"
+    },
+    {
+      "label": "Client Experiential Rating",
+      "unit": "/ 5.0",
+      "target": "4.95"
+    },
+    {
+      "label": "Zero-Safety Incident Rate",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

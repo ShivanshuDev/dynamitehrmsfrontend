@@ -1,0 +1,557 @@
+{
+  "sectorId": "tourism_travel",
+  "sectorName": "10. Tourism & Travel",
+  "icon": "Building",
+  "badgeColor": "sky",
+  "categories": [
+    {
+      "id": "travel_agencies",
+      "name": "Travel Agencies",
+      "description": "Specialized Travel Agencies operations and workflows within 10. Tourism & Travel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Tourism & Travel Executive Operations",
+        "Tourism & Travel Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Travel Agencies Lead",
+        "Travel Agencies Specialist",
+        "Travel Agencies Coordinator",
+        "Travel Agencies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "tour_operators",
+      "name": "Tour Operators",
+      "description": "Specialized Tour Operators operations and workflows within 10. Tourism & Travel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Tourism & Travel Executive Operations",
+        "Tourism & Travel Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Tour Operators Lead",
+        "Tour Operators Specialist",
+        "Tour Operators Coordinator",
+        "Tour Operators Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "visa_consultants",
+      "name": "Visa Consultants",
+      "description": "Specialized Visa Consultants operations and workflows within 10. Tourism & Travel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Tourism & Travel Executive Operations",
+        "Tourism & Travel Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Visa Consultants Lead",
+        "Visa Consultants Specialist",
+        "Visa Consultants Coordinator",
+        "Visa Consultants Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "airlines",
+      "name": "Airlines",
+      "description": "Specialized Airlines operations and workflows within 10. Tourism & Travel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Tourism & Travel Executive Operations",
+        "Tourism & Travel Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Airlines Lead",
+        "Airlines Specialist",
+        "Airlines Coordinator",
+        "Airlines Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cruise_operators",
+      "name": "Cruise Operators",
+      "description": "Specialized Cruise Operators operations and workflows within 10. Tourism & Travel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Tourism & Travel Executive Operations",
+        "Tourism & Travel Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Cruise Operators Lead",
+        "Cruise Operators Specialist",
+        "Cruise Operators Coordinator",
+        "Cruise Operators Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "taxi_services",
+      "name": "Taxi Services",
+      "description": "Specialized Taxi Services operations and workflows within 10. Tourism & Travel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Tourism & Travel Executive Operations",
+        "Tourism & Travel Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Taxi Services Lead",
+        "Taxi Services Specialist",
+        "Taxi Services Coordinator",
+        "Taxi Services Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "bus_operators",
+      "name": "Bus Operators",
+      "description": "Specialized Bus Operators operations and workflows within 10. Tourism & Travel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Tourism & Travel Executive Operations",
+        "Tourism & Travel Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Bus Operators Lead",
+        "Bus Operators Specialist",
+        "Bus Operators Coordinator",
+        "Bus Operators Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "adventure_tourism",
+      "name": "Adventure Tourism",
+      "description": "Specialized Adventure Tourism operations and workflows within 10. Tourism & Travel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Tourism & Travel Executive Operations",
+        "Tourism & Travel Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Adventure Tourism Lead",
+        "Adventure Tourism Specialist",
+        "Adventure Tourism Coordinator",
+        "Adventure Tourism Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Dashboard",
+      "customBadge": null,
+      "description": "Tourism & Travel Dashboard tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Employee",
+      "customBadge": null,
+      "description": "Tourism & Travel Employee tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Department",
+      "customBadge": null,
+      "description": "Tourism & Travel Department tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Id card",
+      "customBadge": null,
+      "description": "Tourism & Travel Id card tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Assets",
+      "customBadge": null,
+      "description": "Tourism & Travel Assets tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Tasks",
+      "customBadge": null,
+      "description": "Tourism & Travel Tasks tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Attendance",
+      "customBadge": null,
+      "description": "Tourism & Travel Attendance tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Leave",
+      "customBadge": null,
+      "description": "Tourism & Travel Leave tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Payroll",
+      "customBadge": null,
+      "description": "Tourism & Travel Payroll tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Expenses",
+      "customBadge": null,
+      "description": "Tourism & Travel Expenses tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Recruitment",
+      "customBadge": null,
+      "description": "Tourism & Travel Recruitment tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Performance",
+      "customBadge": null,
+      "description": "Tourism & Travel Performance tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Offboarding",
+      "customBadge": null,
+      "description": "Tourism & Travel Offboarding tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Helpdesk",
+      "customBadge": null,
+      "description": "Tourism & Travel Helpdesk tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Chat",
+      "customBadge": null,
+      "description": "Tourism & Travel Chat tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Broadcast",
+      "customBadge": null,
+      "description": "Tourism & Travel Broadcast tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Reports",
+      "customBadge": null,
+      "description": "Tourism & Travel Reports tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Settings",
+      "customBadge": null,
+      "description": "Tourism & Travel Settings tailored specifically for 10. Tourism & Travel operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Tourism & Travel Offer letter",
+      "customBadge": null,
+      "description": "Tourism & Travel Offer letter tailored specifically for 10. Tourism & Travel operational model."
+    }
+  },
+  "departments": [
+    "Tourism & Travel Executive Operations",
+    "Tourism & Travel Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - Tourism & Travel",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - Tourism & Travel",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Tourism & Travel Personnel & Specialists",
+    "unitTitle": "Tourism & Travel Units & Divisions",
+    "taskTitle": "Tourism & Travel Work Orders & Tasks",
+    "assetTitle": "Tourism & Travel Equipment & Assets",
+    "clientTitle": "Tourism & Travel Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "Tourism & Travel Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

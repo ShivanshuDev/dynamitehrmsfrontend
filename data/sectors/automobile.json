@@ -1,0 +1,548 @@
+{
+  "sectorId": "automobile",
+  "sectorName": "12. Automobile",
+  "icon": "Car",
+  "badgeColor": "zinc",
+  "categories": [
+    {
+      "id": "car_dealers",
+      "name": "Car Dealers",
+      "description": "Specialized Car Dealers operations and workflows within 12. Automobile.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "Car Dealers Lead",
+        "Car Dealers Specialist",
+        "Car Dealers Coordinator",
+        "Car Dealers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "bike_dealers",
+      "name": "Bike Dealers",
+      "description": "Specialized Bike Dealers operations and workflows within 12. Automobile.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "Bike Dealers Lead",
+        "Bike Dealers Specialist",
+        "Bike Dealers Coordinator",
+        "Bike Dealers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "service_centers",
+      "name": "Service Centers",
+      "description": "Specialized Service Centers operations and workflows within 12. Automobile.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "Service Centers Lead",
+        "Service Centers Specialist",
+        "Service Centers Coordinator",
+        "Service Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "spare_parts",
+      "name": "Spare Parts",
+      "description": "Specialized Spare Parts operations and workflows within 12. Automobile.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "Spare Parts Lead",
+        "Spare Parts Specialist",
+        "Spare Parts Coordinator",
+        "Spare Parts Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "ev_manufacturers",
+      "name": "EV Manufacturers",
+      "description": "Specialized EV Manufacturers operations and workflows within 12. Automobile.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "EV Manufacturers Lead",
+        "EV Manufacturers Specialist",
+        "EV Manufacturers Coordinator",
+        "EV Manufacturers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "charging_stations",
+      "name": "Charging Stations",
+      "description": "Specialized Charging Stations operations and workflows within 12. Automobile.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "Charging Stations Lead",
+        "Charging Stations Specialist",
+        "Charging Stations Coordinator",
+        "Charging Stations Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "car_rental",
+      "name": "Car Rental",
+      "description": "Specialized Car Rental operations and workflows within 12. Automobile.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "Car Rental Lead",
+        "Car Rental Specialist",
+        "Car Rental Coordinator",
+        "Car Rental Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fleet_management",
+      "name": "Fleet Management",
+      "description": "Specialized Fleet Management operations and workflows within 12. Automobile.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "Fleet Management Lead",
+        "Fleet Management Specialist",
+        "Fleet Management Coordinator",
+        "Fleet Management Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Automobile Dashboard",
+      "customBadge": null,
+      "description": "Automobile Dashboard tailored specifically for 12. Automobile operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Automobile Employee",
+      "customBadge": null,
+      "description": "Automobile Employee tailored specifically for 12. Automobile operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Automobile Department",
+      "customBadge": null,
+      "description": "Automobile Department tailored specifically for 12. Automobile operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Automobile Id card",
+      "customBadge": null,
+      "description": "Automobile Id card tailored specifically for 12. Automobile operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Automobile Assets",
+      "customBadge": null,
+      "description": "Automobile Assets tailored specifically for 12. Automobile operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Automobile Tasks",
+      "customBadge": null,
+      "description": "Automobile Tasks tailored specifically for 12. Automobile operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Automobile Attendance",
+      "customBadge": null,
+      "description": "Automobile Attendance tailored specifically for 12. Automobile operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Automobile Leave",
+      "customBadge": null,
+      "description": "Automobile Leave tailored specifically for 12. Automobile operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Automobile Payroll",
+      "customBadge": null,
+      "description": "Automobile Payroll tailored specifically for 12. Automobile operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Automobile Expenses",
+      "customBadge": null,
+      "description": "Automobile Expenses tailored specifically for 12. Automobile operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Automobile Recruitment",
+      "customBadge": null,
+      "description": "Automobile Recruitment tailored specifically for 12. Automobile operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Automobile Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 12. Automobile operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Automobile Offboarding",
+      "customBadge": null,
+      "description": "Automobile Offboarding tailored specifically for 12. Automobile operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Automobile Helpdesk",
+      "customBadge": null,
+      "description": "Automobile Helpdesk tailored specifically for 12. Automobile operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Automobile Chat",
+      "customBadge": null,
+      "description": "Automobile Chat tailored specifically for 12. Automobile operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Automobile Broadcast",
+      "customBadge": null,
+      "description": "Automobile Broadcast tailored specifically for 12. Automobile operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Automobile Reports",
+      "customBadge": null,
+      "description": "Automobile Reports tailored specifically for 12. Automobile operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Automobile Settings",
+      "customBadge": null,
+      "description": "Automobile Settings tailored specifically for 12. Automobile operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Automobile Offer letter",
+      "customBadge": null,
+      "description": "Automobile Offer letter tailored specifically for 12. Automobile operational model."
+    }
+  },
+  "departments": [
+    "New Vehicle Sales & Finance",
+    "Workshop Service & Mechanical Repair",
+    "EV Powertrain & Battery Center",
+    "Spare Parts & Inventory Hub",
+    "Bodyshop, Paint & Collision",
+    "Warranty & Insurance Desk"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Dealership Principal / VP Auto",
+    "managerLabel": "Service General Manager",
+    "leadLabel": "Workshop Floor Supervisor",
+    "specialistLabel": "Master Diagnostic Tech",
+    "associateLabel": "Service Advisor / Electrician",
+    "traineeLabel": "Motor Mechanic Apprentice"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Dealership Principal / VP Auto",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Service General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Workshop Floor Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Master Diagnostic Tech",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Service Advisor / Electrician",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Motor Mechanic Apprentice",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Auto Engineers & Service Technicians",
+    "unitTitle": "Workshops & Showrooms",
+    "taskTitle": "Service Job Cards & PDI Inspections",
+    "assetTitle": "Hydraulic Lifts & Diagnostic Scanners",
+    "clientTitle": "Car Owners & Buyers"
+  },
+  "kpis": [
+    {
+      "label": "Customer Service Index (CSI)",
+      "unit": "/ 1000",
+      "target": "945 / 1000"
+    },
+    {
+      "label": "First Time Right Fix Rate",
+      "unit": "%",
+      "target": "96.2%"
+    },
+    {
+      "label": "Bay Utilization Rate",
+      "unit": "%",
+      "target": "91.8%"
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "sectorId": "advertising_marketing",
+  "sectorName": "20. Advertising & Marketing",
+  "icon": "Megaphone",
+  "badgeColor": "pink",
+  "categories": [
+    {
+      "id": "digital_marketing",
+      "name": "Digital Marketing",
+      "description": "Specialized Digital Marketing operations and workflows within 20. Advertising & Marketing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Brand Strategy & Account Planning",
+        "Creative Art Direction & Copywriting",
+        "Media Buying, PPC & Programmatic",
+        "Influencer & Social Media Marketing"
+      ],
+      "specializedDesignations": [
+        "Digital Marketing Lead",
+        "Digital Marketing Specialist",
+        "Digital Marketing Coordinator",
+        "Digital Marketing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "seo",
+      "name": "SEO",
+      "description": "Specialized SEO operations and workflows within 20. Advertising & Marketing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Brand Strategy & Account Planning",
+        "Creative Art Direction & Copywriting",
+        "Media Buying, PPC & Programmatic",
+        "Influencer & Social Media Marketing"
+      ],
+      "specializedDesignations": [
+        "SEO Lead",
+        "SEO Specialist",
+        "SEO Coordinator",
+        "SEO Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "social_media",
+      "name": "Social Media",
+      "description": "Specialized Social Media operations and workflows within 20. Advertising & Marketing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Brand Strategy & Account Planning",
+        "Creative Art Direction & Copywriting",
+        "Media Buying, PPC & Programmatic",
+        "Influencer & Social Media Marketing"
+      ],
+      "specializedDesignations": [
+        "Social Media Lead",
+        "Social Media Specialist",
+        "Social Media Coordinator",
+        "Social Media Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "branding",
+      "name": "Branding",
+      "description": "Specialized Branding operations and workflows within 20. Advertising & Marketing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Brand Strategy & Account Planning",
+        "Creative Art Direction & Copywriting",
+        "Media Buying, PPC & Programmatic",
+        "Influencer & Social Media Marketing"
+      ],
+      "specializedDesignations": [
+        "Branding Lead",
+        "Branding Specialist",
+        "Branding Coordinator",
+        "Branding Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "pr_agencies",
+      "name": "PR Agencies",
+      "description": "Specialized PR Agencies operations and workflows within 20. Advertising & Marketing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Brand Strategy & Account Planning",
+        "Creative Art Direction & Copywriting",
+        "Media Buying, PPC & Programmatic",
+        "Influencer & Social Media Marketing"
+      ],
+      "specializedDesignations": [
+        "PR Agencies Lead",
+        "PR Agencies Specialist",
+        "PR Agencies Coordinator",
+        "PR Agencies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "advertising_agencies",
+      "name": "Advertising Agencies",
+      "description": "Specialized Advertising Agencies operations and workflows within 20. Advertising & Marketing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Brand Strategy & Account Planning",
+        "Creative Art Direction & Copywriting",
+        "Media Buying, PPC & Programmatic",
+        "Influencer & Social Media Marketing"
+      ],
+      "specializedDesignations": [
+        "Advertising Agencies Lead",
+        "Advertising Agencies Specialist",
+        "Advertising Agencies Coordinator",
+        "Advertising Agencies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "event_marketing",
+      "name": "Event Marketing",
+      "description": "Specialized Event Marketing operations and workflows within 20. Advertising & Marketing.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Brand Strategy & Account Planning",
+        "Creative Art Direction & Copywriting",
+        "Media Buying, PPC & Programmatic",
+        "Influencer & Social Media Marketing"
+      ],
+      "specializedDesignations": [
+        "Event Marketing Lead",
+        "Event Marketing Specialist",
+        "Event Marketing Coordinator",
+        "Event Marketing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Dashboard",
+      "customBadge": null,
+      "description": "Advertising & Marketing Dashboard tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Employee",
+      "customBadge": null,
+      "description": "Advertising & Marketing Employee tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Department",
+      "customBadge": null,
+      "description": "Advertising & Marketing Department tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Id card",
+      "customBadge": null,
+      "description": "Advertising & Marketing Id card tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Assets",
+      "customBadge": null,
+      "description": "Advertising & Marketing Assets tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Tasks",
+      "customBadge": null,
+      "description": "Advertising & Marketing Tasks tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Attendance",
+      "customBadge": null,
+      "description": "Advertising & Marketing Attendance tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Leave",
+      "customBadge": null,
+      "description": "Advertising & Marketing Leave tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Payroll",
+      "customBadge": null,
+      "description": "Advertising & Marketing Payroll tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Expenses",
+      "customBadge": null,
+      "description": "Advertising & Marketing Expenses tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Recruitment",
+      "customBadge": null,
+      "description": "Advertising & Marketing Recruitment tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Performance",
+      "customBadge": null,
+      "description": "Advertising & Marketing Performance tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Offboarding",
+      "customBadge": null,
+      "description": "Advertising & Marketing Offboarding tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Helpdesk",
+      "customBadge": null,
+      "description": "Advertising & Marketing Helpdesk tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Chat",
+      "customBadge": null,
+      "description": "Advertising & Marketing Chat tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Broadcast",
+      "customBadge": null,
+      "description": "Advertising & Marketing Broadcast tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Reports",
+      "customBadge": null,
+      "description": "Advertising & Marketing Reports tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Settings",
+      "customBadge": null,
+      "description": "Advertising & Marketing Settings tailored specifically for 20. Advertising & Marketing operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Advertising & Marketing Offer letter",
+      "customBadge": null,
+      "description": "Advertising & Marketing Offer letter tailored specifically for 20. Advertising & Marketing operational model."
+    }
+  },
+  "departments": [
+    "Brand Strategy & Account Planning",
+    "Creative Art Direction & Copywriting",
+    "Media Buying, PPC & Programmatic",
+    "Influencer & Social Media Marketing",
+    "Public Relations & Corporate Comms",
+    "Data Intelligence & Attribution"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Marketing Officer (CMO)",
+    "managerLabel": "Agency Account Director",
+    "leadLabel": "Senior Creative Director",
+    "specialistLabel": "Growth & Media Strategist",
+    "associateLabel": "Visual Designer / Copywriter",
+    "traineeLabel": "Digital Marketing Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Marketing Officer (CMO)",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Agency Account Director",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Senior Creative Director",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Growth & Media Strategist",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Visual Designer / Copywriter",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Digital Marketing Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Growth Marketers, Copywriters & Designers",
+    "unitTitle": "Creative Squads & Media Desks",
+    "taskTitle": "Advertising & Marketing Work Orders & Tasks",
+    "assetTitle": "Mac Workstations & Ad Accounts",
+    "clientTitle": "Advertisers, Brands & Sponsors"
+  },
+  "kpis": [
+    {
+      "label": "Return on Ad Spend (ROAS)",
+      "unit": "Ratio",
+      "target": "4.8x"
+    },
+    {
+      "label": "Pitch Conversion Rate",
+      "unit": "%",
+      "target": "72%"
+    },
+    {
+      "label": "Average Cost Per Acquisition",
+      "unit": "₹",
+      "target": "₹ 220"
+    }
+  ]
+}

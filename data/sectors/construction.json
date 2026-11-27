@@ -1,0 +1,507 @@
+{
+  "sectorId": "construction",
+  "sectorName": "15. Construction",
+  "icon": "HardHat",
+  "badgeColor": "orange",
+  "categories": [
+    {
+      "id": "civil_contractors",
+      "name": "Civil Contractors",
+      "description": "Specialized Civil Contractors operations and workflows within 15. Construction.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Civil Construction & Structures",
+        "Highways & Heavy Earthmoving",
+        "Geotechnical Survey & Soil Testing",
+        "Plant, Machinery & Fleet (P&M)"
+      ],
+      "specializedDesignations": [
+        "Civil Contractors Lead",
+        "Civil Contractors Specialist",
+        "Civil Contractors Coordinator",
+        "Civil Contractors Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "description": "Specialized Infrastructure operations and workflows within 15. Construction.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Civil Construction & Structures",
+        "Highways & Heavy Earthmoving",
+        "Geotechnical Survey & Soil Testing",
+        "Plant, Machinery & Fleet (P&M)"
+      ],
+      "specializedDesignations": [
+        "Infrastructure Lead",
+        "Infrastructure Specialist",
+        "Infrastructure Coordinator",
+        "Infrastructure Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "roads",
+      "name": "Roads",
+      "description": "Specialized Roads operations and workflows within 15. Construction.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Civil Construction & Structures",
+        "Highways & Heavy Earthmoving",
+        "Geotechnical Survey & Soil Testing",
+        "Plant, Machinery & Fleet (P&M)"
+      ],
+      "specializedDesignations": [
+        "Roads Lead",
+        "Roads Specialist",
+        "Roads Coordinator",
+        "Roads Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "bridges",
+      "name": "Bridges",
+      "description": "Specialized Bridges operations and workflows within 15. Construction.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Civil Construction & Structures",
+        "Highways & Heavy Earthmoving",
+        "Geotechnical Survey & Soil Testing",
+        "Plant, Machinery & Fleet (P&M)"
+      ],
+      "specializedDesignations": [
+        "Bridges Lead",
+        "Bridges Specialist",
+        "Bridges Coordinator",
+        "Bridges Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "metro_rail",
+      "name": "Metro Rail",
+      "description": "Specialized Metro Rail operations and workflows within 15. Construction.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Civil Construction & Structures",
+        "Highways & Heavy Earthmoving",
+        "Geotechnical Survey & Soil Testing",
+        "Plant, Machinery & Fleet (P&M)"
+      ],
+      "specializedDesignations": [
+        "Metro Rail Lead",
+        "Metro Rail Specialist",
+        "Metro Rail Coordinator",
+        "Metro Rail Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "building_contractors",
+      "name": "Building Contractors",
+      "description": "Specialized Building Contractors operations and workflows within 15. Construction.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Civil Construction & Structures",
+        "Highways & Heavy Earthmoving",
+        "Geotechnical Survey & Soil Testing",
+        "Plant, Machinery & Fleet (P&M)"
+      ],
+      "specializedDesignations": [
+        "Building Contractors Lead",
+        "Building Contractors Specialist",
+        "Building Contractors Coordinator",
+        "Building Contractors Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "epc_companies",
+      "name": "EPC Companies",
+      "description": "Specialized EPC Companies operations and workflows within 15. Construction.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Civil Construction & Structures",
+        "Highways & Heavy Earthmoving",
+        "Geotechnical Survey & Soil Testing",
+        "Plant, Machinery & Fleet (P&M)"
+      ],
+      "specializedDesignations": [
+        "EPC Companies Lead",
+        "EPC Companies Specialist",
+        "EPC Companies Coordinator",
+        "EPC Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Construction Dashboard",
+      "customBadge": null,
+      "description": "Construction Dashboard tailored specifically for 15. Construction operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Construction Employee",
+      "customBadge": null,
+      "description": "Construction Employee tailored specifically for 15. Construction operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Construction Department",
+      "customBadge": null,
+      "description": "Construction Department tailored specifically for 15. Construction operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Construction Id card",
+      "customBadge": null,
+      "description": "Construction Id card tailored specifically for 15. Construction operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Construction Assets",
+      "customBadge": null,
+      "description": "Construction Assets tailored specifically for 15. Construction operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Construction Tasks",
+      "customBadge": null,
+      "description": "Construction Tasks tailored specifically for 15. Construction operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Construction Attendance",
+      "customBadge": null,
+      "description": "Construction Attendance tailored specifically for 15. Construction operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Construction Leave",
+      "customBadge": null,
+      "description": "Construction Leave tailored specifically for 15. Construction operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Construction Payroll",
+      "customBadge": null,
+      "description": "Construction Payroll tailored specifically for 15. Construction operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Construction Expenses",
+      "customBadge": null,
+      "description": "Construction Expenses tailored specifically for 15. Construction operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Construction Recruitment",
+      "customBadge": null,
+      "description": "Construction Recruitment tailored specifically for 15. Construction operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Construction Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 15. Construction operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Construction Offboarding",
+      "customBadge": null,
+      "description": "Construction Offboarding tailored specifically for 15. Construction operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Construction Helpdesk",
+      "customBadge": null,
+      "description": "Construction Helpdesk tailored specifically for 15. Construction operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Construction Chat",
+      "customBadge": null,
+      "description": "Construction Chat tailored specifically for 15. Construction operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Construction Broadcast",
+      "customBadge": null,
+      "description": "Construction Broadcast tailored specifically for 15. Construction operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Construction Reports",
+      "customBadge": null,
+      "description": "Construction Reports tailored specifically for 15. Construction operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Construction Settings",
+      "customBadge": null,
+      "description": "Construction Settings tailored specifically for 15. Construction operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Construction Offer letter",
+      "customBadge": null,
+      "description": "Construction Offer letter tailored specifically for 15. Construction operational model."
+    }
+  },
+  "departments": [
+    "Civil Construction & Structures",
+    "Highways & Heavy Earthmoving",
+    "Geotechnical Survey & Soil Testing",
+    "Plant, Machinery & Fleet (P&M)",
+    "Health, Safety & Environment (HSE)",
+    "Concreting Quality & QA Lab"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Project Director",
+    "managerLabel": "Resident Construction Manager",
+    "leadLabel": "Senior Structural Engineer",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Site Supervisor / Surveyor",
+    "traineeLabel": "Civil Graduate Trainee (GET)"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Project Director",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Resident Construction Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Senior Structural Engineer",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Site Supervisor / Surveyor",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Civil Graduate Trainee (GET)",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Civil Engineers, Surveyors & Crew",
+    "unitTitle": "Civil Worksites & Project Packages",
+    "taskTitle": "Pour Cards & Structural Milestones",
+    "assetTitle": "Batching Plants & Tower Cranes",
+    "clientTitle": "Infrastructure Clients & Civic Agencies"
+  },
+  "kpis": [
+    {
+      "label": "Milestone Schedule Index (SPI)",
+      "unit": "Index",
+      "target": "1.02"
+    },
+    {
+      "label": "Lost Time Injury Rate (LTIR)",
+      "unit": "Rate",
+      "target": "0.00"
+    },
+    {
+      "label": "Heavy Equipment Availability",
+      "unit": "%",
+      "target": "94.5%"
+    }
+  ]
+}

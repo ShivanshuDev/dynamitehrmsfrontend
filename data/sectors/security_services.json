@@ -1,0 +1,430 @@
+{
+  "sectorId": "security_services",
+  "sectorName": "27. Security Services",
+  "icon": "ShieldCheck",
+  "badgeColor": "zinc",
+  "categories": [
+    {
+      "id": "security_agencies",
+      "name": "Security Agencies",
+      "description": "Specialized Security Agencies operations and workflows within 27. Security Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Physical Security & Static Guarding",
+        "CCTV Surveillance & Control Room",
+        "Cash-in-Transit & Armed Escort",
+        "Executive Protection & Bodyguards"
+      ],
+      "specializedDesignations": [
+        "Security Agencies Lead",
+        "Security Agencies Specialist",
+        "Security Agencies Coordinator",
+        "Security Agencies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cctv_installation",
+      "name": "CCTV Installation",
+      "description": "Specialized CCTV Installation operations and workflows within 27. Security Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Physical Security & Static Guarding",
+        "CCTV Surveillance & Control Room",
+        "Cash-in-Transit & Armed Escort",
+        "Executive Protection & Bodyguards"
+      ],
+      "specializedDesignations": [
+        "CCTV Installation Lead",
+        "CCTV Installation Specialist",
+        "CCTV Installation Coordinator",
+        "CCTV Installation Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cyber_security",
+      "name": "Cyber Security",
+      "description": "Specialized Cyber Security operations and workflows within 27. Security Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Physical Security & Static Guarding",
+        "CCTV Surveillance & Control Room",
+        "Cash-in-Transit & Armed Escort",
+        "Executive Protection & Bodyguards"
+      ],
+      "specializedDesignations": [
+        "Cyber Security Lead",
+        "Cyber Security Specialist",
+        "Cyber Security Coordinator",
+        "Cyber Security Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fire_safety",
+      "name": "Fire Safety",
+      "description": "Specialized Fire Safety operations and workflows within 27. Security Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Physical Security & Static Guarding",
+        "CCTV Surveillance & Control Room",
+        "Cash-in-Transit & Armed Escort",
+        "Executive Protection & Bodyguards"
+      ],
+      "specializedDesignations": [
+        "Fire Safety Lead",
+        "Fire Safety Specialist",
+        "Fire Safety Coordinator",
+        "Fire Safety Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "access_control",
+      "name": "Access Control",
+      "description": "Specialized Access Control operations and workflows within 27. Security Services.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Physical Security & Static Guarding",
+        "CCTV Surveillance & Control Room",
+        "Cash-in-Transit & Armed Escort",
+        "Executive Protection & Bodyguards"
+      ],
+      "specializedDesignations": [
+        "Access Control Lead",
+        "Access Control Specialist",
+        "Access Control Coordinator",
+        "Access Control Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Security Services Dashboard",
+      "customBadge": null,
+      "description": "Security Services Dashboard tailored specifically for 27. Security Services operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Security Services Employee",
+      "customBadge": null,
+      "description": "Security Services Employee tailored specifically for 27. Security Services operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Security Services Department",
+      "customBadge": null,
+      "description": "Security Services Department tailored specifically for 27. Security Services operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Security Services Id card",
+      "customBadge": null,
+      "description": "Security Services Id card tailored specifically for 27. Security Services operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Security Services Assets",
+      "customBadge": null,
+      "description": "Security Services Assets tailored specifically for 27. Security Services operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Security Services Tasks",
+      "customBadge": null,
+      "description": "Security Services Tasks tailored specifically for 27. Security Services operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Security Services Attendance",
+      "customBadge": null,
+      "description": "Security Services Attendance tailored specifically for 27. Security Services operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Security Services Leave",
+      "customBadge": null,
+      "description": "Security Services Leave tailored specifically for 27. Security Services operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Security Services Payroll",
+      "customBadge": null,
+      "description": "Security Services Payroll tailored specifically for 27. Security Services operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Security Services Expenses",
+      "customBadge": null,
+      "description": "Security Services Expenses tailored specifically for 27. Security Services operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Security Services Recruitment",
+      "customBadge": null,
+      "description": "Security Services Recruitment tailored specifically for 27. Security Services operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Security Services Performance",
+      "customBadge": null,
+      "description": "Security Services Performance tailored specifically for 27. Security Services operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Security Services Offboarding",
+      "customBadge": null,
+      "description": "Security Services Offboarding tailored specifically for 27. Security Services operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Security Services Helpdesk",
+      "customBadge": null,
+      "description": "Security Services Helpdesk tailored specifically for 27. Security Services operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Security Services Chat",
+      "customBadge": null,
+      "description": "Security Services Chat tailored specifically for 27. Security Services operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Security Services Broadcast",
+      "customBadge": null,
+      "description": "Security Services Broadcast tailored specifically for 27. Security Services operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Security Services Reports",
+      "customBadge": null,
+      "description": "Security Services Reports tailored specifically for 27. Security Services operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Security Services Settings",
+      "customBadge": null,
+      "description": "Security Services Settings tailored specifically for 27. Security Services operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Security Services Offer letter",
+      "customBadge": null,
+      "description": "Security Services Offer letter tailored specifically for 27. Security Services operational model."
+    }
+  },
+  "departments": [
+    "Physical Security & Static Guarding",
+    "CCTV Surveillance & Control Room",
+    "Cash-in-Transit & Armed Escort",
+    "Executive Protection & Bodyguards",
+    "Fire Safety & Disaster Response",
+    "Access Control & Electronic Security"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Security Officer (CSO)",
+    "managerLabel": "Regional Security Operations Head",
+    "leadLabel": "Field Security Supervisor",
+    "specialistLabel": "CCTV Controller / Alarm Specialist",
+    "associateLabel": "Senior Security Marshall",
+    "traineeLabel": "Security Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Security Officer (CSO)",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Regional Security Operations Head",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Field Security Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "CCTV Controller / Alarm Specialist",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Senior Security Marshall",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Security Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Security Marshalls & Commandos",
+    "unitTitle": "Security Posts & Central Control Rooms",
+    "taskTitle": "Perimeter Patrols & Incident Responses",
+    "assetTitle": "CCTV Consoles, Metal Detectors & Patrol Vans",
+    "clientTitle": "Facility Managers & Commercial Clients"
+  },
+  "kpis": [
+    {
+      "label": "Perimeter Breach Incident Count",
+      "unit": "Count",
+      "target": "Zero"
+    },
+    {
+      "label": "Patrol Checkpoint Scan Coverage",
+      "unit": "%",
+      "target": "100%"
+    },
+    {
+      "label": "Emergency Alarm Response Time",
+      "unit": "Secs",
+      "target": "< 45s"
+    }
+  ]
+}

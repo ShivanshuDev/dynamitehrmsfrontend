@@ -1,0 +1,472 @@
+{
+  "sectorId": "textile_apparel",
+  "sectorName": "25. Textile & Apparel",
+  "icon": "Scissors",
+  "badgeColor": "fuchsia",
+  "categories": [
+    {
+      "id": "garment_manufacturers",
+      "name": "Garment Manufacturers",
+      "description": "Specialized Garment Manufacturers operations and workflows within 25. Textile & Apparel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Fabric Sourcing & Textile Testing",
+        "Garment Pattern Making & Sampling",
+        "Cutting, Sewing & Assembly Lines",
+        "Dyeing, Printing & Finishing"
+      ],
+      "specializedDesignations": [
+        "Garment Manufacturers Lead",
+        "Garment Manufacturers Specialist",
+        "Garment Manufacturers Coordinator",
+        "Garment Manufacturers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fashion_brands",
+      "name": "Fashion Brands",
+      "description": "Specialized Fashion Brands operations and workflows within 25. Textile & Apparel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Fabric Sourcing & Textile Testing",
+        "Garment Pattern Making & Sampling",
+        "Cutting, Sewing & Assembly Lines",
+        "Dyeing, Printing & Finishing"
+      ],
+      "specializedDesignations": [
+        "Fashion Brands Lead",
+        "Fashion Brands Specialist",
+        "Fashion Brands Coordinator",
+        "Fashion Brands Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "textile_mills",
+      "name": "Textile Mills",
+      "description": "Specialized Textile Mills operations and workflows within 25. Textile & Apparel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Fabric Sourcing & Textile Testing",
+        "Garment Pattern Making & Sampling",
+        "Cutting, Sewing & Assembly Lines",
+        "Dyeing, Printing & Finishing"
+      ],
+      "specializedDesignations": [
+        "Textile Mills Lead",
+        "Textile Mills Specialist",
+        "Textile Mills Coordinator",
+        "Textile Mills Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "handloom",
+      "name": "Handloom",
+      "description": "Specialized Handloom operations and workflows within 25. Textile & Apparel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Fabric Sourcing & Textile Testing",
+        "Garment Pattern Making & Sampling",
+        "Cutting, Sewing & Assembly Lines",
+        "Dyeing, Printing & Finishing"
+      ],
+      "specializedDesignations": [
+        "Handloom Lead",
+        "Handloom Specialist",
+        "Handloom Coordinator",
+        "Handloom Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "footwear",
+      "name": "Footwear",
+      "description": "Specialized Footwear operations and workflows within 25. Textile & Apparel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Fabric Sourcing & Textile Testing",
+        "Garment Pattern Making & Sampling",
+        "Cutting, Sewing & Assembly Lines",
+        "Dyeing, Printing & Finishing"
+      ],
+      "specializedDesignations": [
+        "Footwear Lead",
+        "Footwear Specialist",
+        "Footwear Coordinator",
+        "Footwear Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "leather_goods",
+      "name": "Leather Goods",
+      "description": "Specialized Leather Goods operations and workflows within 25. Textile & Apparel.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Fabric Sourcing & Textile Testing",
+        "Garment Pattern Making & Sampling",
+        "Cutting, Sewing & Assembly Lines",
+        "Dyeing, Printing & Finishing"
+      ],
+      "specializedDesignations": [
+        "Leather Goods Lead",
+        "Leather Goods Specialist",
+        "Leather Goods Coordinator",
+        "Leather Goods Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Dashboard",
+      "customBadge": null,
+      "description": "Textile & Apparel Dashboard tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Employee",
+      "customBadge": null,
+      "description": "Textile & Apparel Employee tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Department",
+      "customBadge": null,
+      "description": "Textile & Apparel Department tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Id card",
+      "customBadge": null,
+      "description": "Textile & Apparel Id card tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Assets",
+      "customBadge": null,
+      "description": "Textile & Apparel Assets tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Tasks",
+      "customBadge": null,
+      "description": "Textile & Apparel Tasks tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Attendance",
+      "customBadge": null,
+      "description": "Textile & Apparel Attendance tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Leave",
+      "customBadge": null,
+      "description": "Textile & Apparel Leave tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Payroll",
+      "customBadge": null,
+      "description": "Textile & Apparel Payroll tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Expenses",
+      "customBadge": null,
+      "description": "Textile & Apparel Expenses tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Recruitment",
+      "customBadge": null,
+      "description": "Textile & Apparel Recruitment tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Performance",
+      "customBadge": null,
+      "description": "Textile & Apparel Performance tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Offboarding",
+      "customBadge": null,
+      "description": "Textile & Apparel Offboarding tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Helpdesk",
+      "customBadge": null,
+      "description": "Textile & Apparel Helpdesk tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Chat",
+      "customBadge": null,
+      "description": "Textile & Apparel Chat tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Broadcast",
+      "customBadge": null,
+      "description": "Textile & Apparel Broadcast tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Reports",
+      "customBadge": null,
+      "description": "Textile & Apparel Reports tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Settings",
+      "customBadge": null,
+      "description": "Textile & Apparel Settings tailored specifically for 25. Textile & Apparel operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Textile & Apparel Offer letter",
+      "customBadge": null,
+      "description": "Textile & Apparel Offer letter tailored specifically for 25. Textile & Apparel operational model."
+    }
+  },
+  "departments": [
+    "Fabric Sourcing & Textile Testing",
+    "Garment Pattern Making & Sampling",
+    "Cutting, Sewing & Assembly Lines",
+    "Dyeing, Printing & Finishing",
+    "Garment Quality Inspection (AQL)",
+    "Apparel Export Packaging & Dispatch"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "VP Garment Manufacturing",
+    "managerLabel": "Garment Factory General Manager",
+    "leadLabel": "Sewing Line Floor In-Charge",
+    "specialistLabel": "Master Pattern Maker",
+    "associateLabel": "Industrial Sewing Machine Operator",
+    "traineeLabel": "Textile Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "VP Garment Manufacturing",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Garment Factory General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Sewing Line Floor In-Charge",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Master Pattern Maker",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Industrial Sewing Machine Operator",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Textile Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Fashion Designers, Pattern Makers & Tailors",
+    "unitTitle": "Garment Units, Cutting & Dyeing Bays",
+    "taskTitle": "Production Runs & Fabric Quality Checks",
+    "assetTitle": "Sewing Machines, Looms & Laser Cutters",
+    "clientTitle": "Apparel Brands, Retailers & Exporters"
+  },
+  "kpis": [
+    {
+      "label": "Garment Quality AQL Standard",
+      "unit": "AQL",
+      "target": "1.5 AQL"
+    },
+    {
+      "label": "Line Production Efficiency",
+      "unit": "%",
+      "target": "86.5%"
+    },
+    {
+      "label": "Fabric Wastage Percentage",
+      "unit": "%",
+      "target": "< 2.8%"
+    }
+  ]
+}

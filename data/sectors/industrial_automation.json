@@ -1,0 +1,425 @@
+{
+  "sectorId": "industrial_automation",
+  "sectorName": "47. Industrial Automation",
+  "icon": "Car",
+  "badgeColor": "blue",
+  "categories": [
+    {
+      "id": "robotics",
+      "name": "Robotics",
+      "description": "Specialized Robotics operations and workflows within 47. Industrial Automation.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "Robotics Lead",
+        "Robotics Specialist",
+        "Robotics Coordinator",
+        "Robotics Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "plc_systems",
+      "name": "PLC Systems",
+      "description": "Specialized PLC Systems operations and workflows within 47. Industrial Automation.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "PLC Systems Lead",
+        "PLC Systems Specialist",
+        "PLC Systems Coordinator",
+        "PLC Systems Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "factory_automation",
+      "name": "Factory Automation",
+      "description": "Specialized Factory Automation operations and workflows within 47. Industrial Automation.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "Factory Automation Lead",
+        "Factory Automation Specialist",
+        "Factory Automation Coordinator",
+        "Factory Automation Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "iot_solutions",
+      "name": "IoT Solutions",
+      "description": "Specialized IoT Solutions operations and workflows within 47. Industrial Automation.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "IoT Solutions Lead",
+        "IoT Solutions Specialist",
+        "IoT Solutions Coordinator",
+        "IoT Solutions Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "scada",
+      "name": "SCADA",
+      "description": "Specialized SCADA operations and workflows within 47. Industrial Automation.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "New Vehicle Sales & Finance",
+        "Workshop Service & Mechanical Repair",
+        "EV Powertrain & Battery Center",
+        "Spare Parts & Inventory Hub"
+      ],
+      "specializedDesignations": [
+        "SCADA Lead",
+        "SCADA Specialist",
+        "SCADA Coordinator",
+        "SCADA Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Dashboard",
+      "customBadge": null,
+      "description": "Industrial Automation Dashboard tailored specifically for 47. Industrial Automation operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Employee",
+      "customBadge": null,
+      "description": "Industrial Automation Employee tailored specifically for 47. Industrial Automation operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Department",
+      "customBadge": null,
+      "description": "Industrial Automation Department tailored specifically for 47. Industrial Automation operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Id card",
+      "customBadge": null,
+      "description": "Industrial Automation Id card tailored specifically for 47. Industrial Automation operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Assets",
+      "customBadge": null,
+      "description": "Industrial Automation Assets tailored specifically for 47. Industrial Automation operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Tasks",
+      "customBadge": null,
+      "description": "Industrial Automation Tasks tailored specifically for 47. Industrial Automation operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Attendance",
+      "customBadge": null,
+      "description": "Industrial Automation Attendance tailored specifically for 47. Industrial Automation operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Leave",
+      "customBadge": null,
+      "description": "Industrial Automation Leave tailored specifically for 47. Industrial Automation operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Payroll",
+      "customBadge": null,
+      "description": "Industrial Automation Payroll tailored specifically for 47. Industrial Automation operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Expenses",
+      "customBadge": null,
+      "description": "Industrial Automation Expenses tailored specifically for 47. Industrial Automation operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Recruitment",
+      "customBadge": null,
+      "description": "Industrial Automation Recruitment tailored specifically for 47. Industrial Automation operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Industrial Automation Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 47. Industrial Automation operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Offboarding",
+      "customBadge": null,
+      "description": "Industrial Automation Offboarding tailored specifically for 47. Industrial Automation operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Helpdesk",
+      "customBadge": null,
+      "description": "Industrial Automation Helpdesk tailored specifically for 47. Industrial Automation operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Chat",
+      "customBadge": null,
+      "description": "Industrial Automation Chat tailored specifically for 47. Industrial Automation operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Broadcast",
+      "customBadge": null,
+      "description": "Industrial Automation Broadcast tailored specifically for 47. Industrial Automation operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Reports",
+      "customBadge": null,
+      "description": "Industrial Automation Reports tailored specifically for 47. Industrial Automation operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Settings",
+      "customBadge": null,
+      "description": "Industrial Automation Settings tailored specifically for 47. Industrial Automation operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Industrial Automation Offer letter",
+      "customBadge": null,
+      "description": "Industrial Automation Offer letter tailored specifically for 47. Industrial Automation operational model."
+    }
+  },
+  "departments": [
+    "New Vehicle Sales & Finance",
+    "Workshop Service & Mechanical Repair",
+    "EV Powertrain & Battery Center",
+    "Spare Parts & Inventory Hub",
+    "Bodyshop, Paint & Collision",
+    "Warranty & Insurance Desk"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Dealership Principal / VP Auto",
+    "managerLabel": "Service General Manager",
+    "leadLabel": "Workshop Floor Supervisor",
+    "specialistLabel": "Master Diagnostic Tech",
+    "associateLabel": "Service Advisor / Electrician",
+    "traineeLabel": "Motor Mechanic Apprentice"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Dealership Principal / VP Auto",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Service General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Workshop Floor Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Master Diagnostic Tech",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Service Advisor / Electrician",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Motor Mechanic Apprentice",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Auto Engineers & Service Technicians",
+    "unitTitle": "Workshops & Showrooms",
+    "taskTitle": "Service Job Cards & PDI Inspections",
+    "assetTitle": "Hydraulic Lifts & Diagnostic Scanners",
+    "clientTitle": "Car Owners & Buyers"
+  },
+  "kpis": [
+    {
+      "label": "Customer Service Index (CSI)",
+      "unit": "/ 1000",
+      "target": "945 / 1000"
+    },
+    {
+      "label": "First Time Right Fix Rate",
+      "unit": "%",
+      "target": "96.2%"
+    },
+    {
+      "label": "Bay Utilization Rate",
+      "unit": "%",
+      "target": "91.8%"
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "sectorId": "banking_finance",
+  "sectorName": "6. Banking & Finance",
+  "icon": "Landmark",
+  "badgeColor": "emerald",
+  "categories": [
+    {
+      "id": "banks",
+      "name": "Banks",
+      "description": "Specialized Banks operations and workflows within 6. Banking & Finance.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Branch Banking & Retail Operations",
+        "Credit Appraisal & Underwriting",
+        "Wealth & Portfolio Management",
+        "Risk Management, Audit & Anti-Fraud"
+      ],
+      "specializedDesignations": [
+        "Banks Lead",
+        "Banks Specialist",
+        "Banks Coordinator",
+        "Banks Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "nbfcs",
+      "name": "NBFCs",
+      "description": "Specialized NBFCs operations and workflows within 6. Banking & Finance.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Branch Banking & Retail Operations",
+        "Credit Appraisal & Underwriting",
+        "Wealth & Portfolio Management",
+        "Risk Management, Audit & Anti-Fraud"
+      ],
+      "specializedDesignations": [
+        "NBFCs Lead",
+        "NBFCs Specialist",
+        "NBFCs Coordinator",
+        "NBFCs Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "insurance_companies",
+      "name": "Insurance Companies",
+      "description": "Specialized Insurance Companies operations and workflows within 6. Banking & Finance.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Branch Banking & Retail Operations",
+        "Credit Appraisal & Underwriting",
+        "Wealth & Portfolio Management",
+        "Risk Management, Audit & Anti-Fraud"
+      ],
+      "specializedDesignations": [
+        "Insurance Companies Lead",
+        "Insurance Companies Specialist",
+        "Insurance Companies Coordinator",
+        "Insurance Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "mutual_funds",
+      "name": "Mutual Funds",
+      "description": "Specialized Mutual Funds operations and workflows within 6. Banking & Finance.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Branch Banking & Retail Operations",
+        "Credit Appraisal & Underwriting",
+        "Wealth & Portfolio Management",
+        "Risk Management, Audit & Anti-Fraud"
+      ],
+      "specializedDesignations": [
+        "Mutual Funds Lead",
+        "Mutual Funds Specialist",
+        "Mutual Funds Coordinator",
+        "Mutual Funds Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "stock_brokers",
+      "name": "Stock Brokers",
+      "description": "Specialized Stock Brokers operations and workflows within 6. Banking & Finance.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Branch Banking & Retail Operations",
+        "Credit Appraisal & Underwriting",
+        "Wealth & Portfolio Management",
+        "Risk Management, Audit & Anti-Fraud"
+      ],
+      "specializedDesignations": [
+        "Stock Brokers Lead",
+        "Stock Brokers Specialist",
+        "Stock Brokers Coordinator",
+        "Stock Brokers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "financial_advisors",
+      "name": "Financial Advisors",
+      "description": "Specialized Financial Advisors operations and workflows within 6. Banking & Finance.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Branch Banking & Retail Operations",
+        "Credit Appraisal & Underwriting",
+        "Wealth & Portfolio Management",
+        "Risk Management, Audit & Anti-Fraud"
+      ],
+      "specializedDesignations": [
+        "Financial Advisors Lead",
+        "Financial Advisors Specialist",
+        "Financial Advisors Coordinator",
+        "Financial Advisors Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "investment_firms",
+      "name": "Investment Firms",
+      "description": "Specialized Investment Firms operations and workflows within 6. Banking & Finance.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Branch Banking & Retail Operations",
+        "Credit Appraisal & Underwriting",
+        "Wealth & Portfolio Management",
+        "Risk Management, Audit & Anti-Fraud"
+      ],
+      "specializedDesignations": [
+        "Investment Firms Lead",
+        "Investment Firms Specialist",
+        "Investment Firms Coordinator",
+        "Investment Firms Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fintech",
+      "name": "FinTech",
+      "description": "Specialized FinTech operations and workflows within 6. Banking & Finance.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Branch Banking & Retail Operations",
+        "Credit Appraisal & Underwriting",
+        "Wealth & Portfolio Management",
+        "Risk Management, Audit & Anti-Fraud"
+      ],
+      "specializedDesignations": [
+        "FinTech Lead",
+        "FinTech Specialist",
+        "FinTech Coordinator",
+        "FinTech Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "payment_gateways",
+      "name": "Payment Gateways",
+      "description": "Specialized Payment Gateways operations and workflows within 6. Banking & Finance.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Branch Banking & Retail Operations",
+        "Credit Appraisal & Underwriting",
+        "Wealth & Portfolio Management",
+        "Risk Management, Audit & Anti-Fraud"
+      ],
+      "specializedDesignations": [
+        "Payment Gateways Lead",
+        "Payment Gateways Specialist",
+        "Payment Gateways Coordinator",
+        "Payment Gateways Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "loan_providers",
+      "name": "Loan Providers",
+      "description": "Specialized Loan Providers operations and workflows within 6. Banking & Finance.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Branch Banking & Retail Operations",
+        "Credit Appraisal & Underwriting",
+        "Wealth & Portfolio Management",
+        "Risk Management, Audit & Anti-Fraud"
+      ],
+      "specializedDesignations": [
+        "Loan Providers Lead",
+        "Loan Providers Specialist",
+        "Loan Providers Coordinator",
+        "Loan Providers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "credit_card_companies",
+      "name": "Credit Card Companies",
+      "description": "Specialized Credit Card Companies operations and workflows within 6. Banking & Finance.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Branch Banking & Retail Operations",
+        "Credit Appraisal & Underwriting",
+        "Wealth & Portfolio Management",
+        "Risk Management, Audit & Anti-Fraud"
+      ],
+      "specializedDesignations": [
+        "Credit Card Companies Lead",
+        "Credit Card Companies Specialist",
+        "Credit Card Companies Coordinator",
+        "Credit Card Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Financial Operations & Treasury Hub",
+      "customBadge": null,
+      "description": "Financial Operations & Treasury Hub tailored specifically for 6. Banking & Finance operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Bank Officers & Operations Registry",
+      "customBadge": null,
+      "description": "Bank Officers & Operations Registry tailored specifically for 6. Banking & Finance operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Branches & Financial Desks",
+      "customBadge": null,
+      "description": "Branches & Financial Desks tailored specifically for 6. Banking & Finance operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Secure Banking RFID & Vault Badges",
+      "customBadge": null,
+      "description": "Secure Banking RFID & Vault Badges tailored specifically for 6. Banking & Finance operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Cash Terminals & IT Rigs",
+      "customBadge": null,
+      "description": "Cash Terminals & IT Rigs tailored specifically for 6. Banking & Finance operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Credit Appraisals & Statutory Audits",
+      "customBadge": null,
+      "description": "Credit Appraisals & Statutory Audits tailored specifically for 6. Banking & Finance operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Branch Biometrics & Time Records",
+      "customBadge": null,
+      "description": "Branch Biometrics & Time Records tailored specifically for 6. Banking & Finance operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Mandatory Block Leaves & Privilege Offs",
+      "customBadge": null,
+      "description": "Mandatory Block Leaves & Privilege Offs tailored specifically for 6. Banking & Finance operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Executive Compensation & Banking Payroll",
+      "customBadge": null,
+      "description": "Executive Compensation & Banking Payroll tailored specifically for 6. Banking & Finance operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Corporate T&E & Client Entertainment Claims",
+      "customBadge": null,
+      "description": "Corporate T&E & Client Entertainment Claims tailored specifically for 6. Banking & Finance operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Banking Specialists & Analyst ATS",
+      "customBadge": null,
+      "description": "Banking Specialists & Analyst ATS tailored specifically for 6. Banking & Finance operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "AUM Growth & Credit Portfolio KPIs",
+      "customBadge": null,
+      "description": "AUM Growth & Credit Portfolio KPIs tailored specifically for 6. Banking & Finance operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Vault Access Handover & Clean Settlement",
+      "customBadge": null,
+      "description": "Vault Access Handover & Clean Settlement tailored specifically for 6. Banking & Finance operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Core Banking IT & Security Desk",
+      "customBadge": null,
+      "description": "Core Banking IT & Security Desk tailored specifically for 6. Banking & Finance operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Desk-to-Desk & Branch Encrypted Chat",
+      "customBadge": null,
+      "description": "Desk-to-Desk & Branch Encrypted Chat tailored specifically for 6. Banking & Finance operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Central Bank Guidelines & Circulars",
+      "customBadge": null,
+      "description": "Central Bank Guidelines & Circulars tailored specifically for 6. Banking & Finance operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Statutory Capital & Risk Exposure Audits",
+      "customBadge": null,
+      "description": "Statutory Capital & Risk Exposure Audits tailored specifically for 6. Banking & Finance operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Banking & Finance Settings",
+      "customBadge": null,
+      "description": "Banking & Finance Settings tailored specifically for 6. Banking & Finance operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Banking & Finance Offer letter",
+      "customBadge": null,
+      "description": "Banking & Finance Offer letter tailored specifically for 6. Banking & Finance operational model."
+    }
+  },
+  "departments": [
+    "Branch Banking & Retail Operations",
+    "Credit Appraisal & Underwriting",
+    "Wealth & Portfolio Management",
+    "Risk Management, Audit & Anti-Fraud",
+    "Loan Sanctions & Disbursals",
+    "Treasury, Forex & Capital Markets",
+    "FinTech, Digital Payments & Neo-Banking",
+    "Statutory & Central Bank Compliance"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Managing Director / Chief Financial Officer (CFO)",
+    "managerLabel": "Branch Manager / VP Credit Risk",
+    "leadLabel": "Senior Portfolio Lead / Underwriter",
+    "specialistLabel": "Credit Analyst / Investment Specialist",
+    "associateLabel": "Branch Officer / Cashier / Teller",
+    "traineeLabel": "Probationary Officer (PO) / Finance Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Directorate",
+      "posts": [
+        "Managing Director & CEO",
+        "Chief Financial Officer (CFO)",
+        "Chief Risk Officer (CRO)",
+        "Head of Retail Banking"
+      ]
+    },
+    {
+      "groupName": "Branch & Operations Heads",
+      "posts": [
+        "Senior Branch Manager",
+        "Head of Credit Appraisal",
+        "Audit & Inspection Head",
+        "Treasury Operations Lead"
+      ]
+    },
+    {
+      "groupName": "Senior Underwriters & Leads",
+      "posts": [
+        "Senior Credit Underwriter",
+        "Lead Forex Trader",
+        "Senior Relationship Manager",
+        "Fraud Risk Specialist"
+      ]
+    },
+    {
+      "groupName": "Analysts & Officers",
+      "posts": [
+        "Credit Assessment Officer",
+        "Financial Risk Analyst",
+        "Loan Processing Specialist",
+        "Compliance Officer"
+      ]
+    },
+    {
+      "groupName": "Branch Associates & Tellers",
+      "posts": [
+        "Head Teller / Cashier",
+        "Customer Service Officer",
+        "KYC & Onboarding Associate",
+        "Clearing Officer"
+      ]
+    },
+    {
+      "groupName": "Probationary Officers & Interns",
+      "posts": [
+        "Probationary Officer (PO)",
+        "Management Trainee - Finance",
+        "Credit Intern",
+        "Operations Apprentice"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Bankers & Financial Specialists",
+    "unitTitle": "Branches & Financial Desks",
+    "taskTitle": "Underwriting & Compliance Audits",
+    "assetTitle": "Vaults, Cash Terminals & IT Rigs",
+    "clientTitle": "Account Holders & Investors"
+  },
+  "kpis": [
+    {
+      "label": "Capital Adequacy Ratio (CAR)",
+      "unit": "%",
+      "target": "16.5%"
+    },
+    {
+      "label": "Net NPA Ratio",
+      "unit": "%",
+      "target": "< 0.85%"
+    },
+    {
+      "label": "Loan Turnaround Time (TAT)",
+      "unit": "Hours",
+      "target": "24h"
+    },
+    {
+      "label": "Compliance Audit Score",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

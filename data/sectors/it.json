@@ -1,0 +1,731 @@
+{
+  "sectorId": "it",
+  "sectorName": "5. Information Technology (IT)",
+  "icon": "Code2",
+  "badgeColor": "indigo",
+  "categories": [
+    {
+      "id": "software_development",
+      "name": "Software Development",
+      "description": "Specialized Software Development operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "Software Development Lead",
+        "Software Development Specialist",
+        "Software Development Coordinator",
+        "Software Development Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "saas_companies",
+      "name": "SaaS Companies",
+      "description": "Specialized SaaS Companies operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "SaaS Companies Lead",
+        "SaaS Companies Specialist",
+        "SaaS Companies Coordinator",
+        "SaaS Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "ai_machine_learning",
+      "name": "AI & Machine Learning",
+      "description": "Specialized AI & Machine Learning operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "AI & Machine Learning Lead",
+        "AI & Machine Learning Specialist",
+        "AI & Machine Learning Coordinator",
+        "AI & Machine Learning Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "mobile_app_development",
+      "name": "Mobile App Development",
+      "description": "Specialized Mobile App Development operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "Mobile App Development Lead",
+        "Mobile App Development Specialist",
+        "Mobile App Development Coordinator",
+        "Mobile App Development Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cloud_computing",
+      "name": "Cloud Computing",
+      "description": "Specialized Cloud Computing operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "Cloud Computing Lead",
+        "Cloud Computing Specialist",
+        "Cloud Computing Coordinator",
+        "Cloud Computing Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "devops",
+      "name": "DevOps",
+      "description": "Specialized DevOps operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "DevOps Lead",
+        "DevOps Specialist",
+        "DevOps Coordinator",
+        "DevOps Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity",
+      "description": "Specialized Cybersecurity operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "Cybersecurity Lead",
+        "Cybersecurity Specialist",
+        "Cybersecurity Coordinator",
+        "Cybersecurity Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "data_analytics",
+      "name": "Data Analytics",
+      "description": "Specialized Data Analytics operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "Data Analytics Lead",
+        "Data Analytics Specialist",
+        "Data Analytics Coordinator",
+        "Data Analytics Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "blockchain",
+      "name": "Blockchain",
+      "description": "Specialized Blockchain operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "Blockchain Lead",
+        "Blockchain Specialist",
+        "Blockchain Coordinator",
+        "Blockchain Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "web_development",
+      "name": "Web Development",
+      "description": "Specialized Web Development operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "Web Development Lead",
+        "Web Development Specialist",
+        "Web Development Coordinator",
+        "Web Development Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "erp_solutions",
+      "name": "ERP Solutions",
+      "description": "Specialized ERP Solutions operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "ERP Solutions Lead",
+        "ERP Solutions Specialist",
+        "ERP Solutions Coordinator",
+        "ERP Solutions Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "crm_solutions",
+      "name": "CRM Solutions",
+      "description": "Specialized CRM Solutions operations and workflows within 5. Information Technology (IT).",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Platform Engineering & Cloud Infrastructure",
+        "Core Product Engineering & Microservices",
+        "Frontend, Mobile & UI/UX Systems",
+        "QA Engineering & SDET Automation"
+      ],
+      "specializedDesignations": [
+        "CRM Solutions Lead",
+        "CRM Solutions Specialist",
+        "CRM Solutions Coordinator",
+        "CRM Solutions Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Engineering Operations & Tech Hub",
+      "customBadge": null,
+      "description": "Engineering Operations & Tech Hub tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Developers & Technologists Directory",
+      "customBadge": null,
+      "description": "Developers & Technologists Directory tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Engineering Squads & Architecture Wings",
+      "customBadge": null,
+      "description": "Engineering Squads & Architecture Wings tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Digital NFC & SSO Developer Passes",
+      "customBadge": null,
+      "description": "Digital NFC & SSO Developer Passes tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Developer MacBooks & Cloud Hardware",
+      "customBadge": null,
+      "description": "Developer MacBooks & Cloud Hardware tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Agile Sprints & Work Orchestration",
+      "customBadge": null,
+      "description": "Agile Sprints & Work Orchestration tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Flexible Core Hours & Remote Check-in",
+      "customBadge": null,
+      "description": "Flexible Core Hours & Remote Check-in tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Privilege Leaves & Comp-Off Vault",
+      "customBadge": null,
+      "description": "Privilege Leaves & Comp-Off Vault tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Tech Payroll & Statutory Disbursals",
+      "customBadge": null,
+      "description": "Tech Payroll & Statutory Disbursals tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "SaaS Tooling & Cloud Travel Claims",
+      "customBadge": null,
+      "description": "SaaS Tooling & Cloud Travel Claims tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Full-Stack & DevOps ATS Pipeline",
+      "customBadge": null,
+      "description": "Full-Stack & DevOps ATS Pipeline tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Engineering OKRs & Peer Reviews",
+      "customBadge": null,
+      "description": "Engineering OKRs & Peer Reviews tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Digital Asset Deprovisioning & Exit",
+      "customBadge": null,
+      "description": "Digital Asset Deprovisioning & Exit tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Internal IT Helpdesk & Jira Bridge",
+      "customBadge": null,
+      "description": "Internal IT Helpdesk & Jira Bridge tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Squad Channels & Incident War Rooms",
+      "customBadge": null,
+      "description": "Squad Channels & Incident War Rooms tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Release Notes & Engineering Broadcasts",
+      "customBadge": null,
+      "description": "Release Notes & Engineering Broadcasts tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Sprint Velocity & Cloud Cost Analytics",
+      "customBadge": null,
+      "description": "Sprint Velocity & Cloud Cost Analytics tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Information Technology (IT) Settings",
+      "customBadge": null,
+      "description": "Information Technology (IT) Settings tailored specifically for 5. Information Technology (IT) operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Information Technology (IT) Offer letter",
+      "customBadge": null,
+      "description": "Information Technology (IT) Offer letter tailored specifically for 5. Information Technology (IT) operational model."
+    }
+  },
+  "departments": [
+    "Platform Engineering & Cloud Infrastructure",
+    "Core Product Engineering & Microservices",
+    "Frontend, Mobile & UI/UX Systems",
+    "QA Engineering & SDET Automation",
+    "AI, Machine Learning & Data Intelligence",
+    "Cybersecurity, DevSecOps & Governance",
+    "Site Reliability Engineering (SRE)",
+    "People Operations & Tech Talent Acquisition"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Technology Officer (CTO) / VP Eng",
+    "managerLabel": "Engineering Manager / Director of Product",
+    "leadLabel": "Tech Lead / Principal Architect",
+    "specialistLabel": "Senior Software Engineer (SDE 3/2)",
+    "associateLabel": "Software Engineer (SDE 1) / Developer",
+    "traineeLabel": "Software Engineering Intern"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Tech Leadership",
+      "posts": [
+        "Chief Executive Officer (CEO)",
+        "Chief Technology Officer (CTO)",
+        "VP of Engineering",
+        "Chief Product Officer (CPO)"
+      ]
+    },
+    {
+      "groupName": "Engineering & Product Directors",
+      "posts": [
+        "Director of Engineering",
+        "Engineering Manager",
+        "Head of Product",
+        "DevOps & Cloud Director"
+      ]
+    },
+    {
+      "groupName": "Tech Leads & Solutions Architects",
+      "posts": [
+        "Principal Solutions Architect",
+        "Staff Software Engineer",
+        "Tech Lead - Platform",
+        "Lead Security Engineer"
+      ]
+    },
+    {
+      "groupName": "Senior Developers (SDE 2/3)",
+      "posts": [
+        "Senior Full Stack Developer",
+        "Cloud Infrastructure Specialist",
+        "Senior Backend Engineer",
+        "Senior SDET"
+      ]
+    },
+    {
+      "groupName": "Software Developers (SDE 1)",
+      "posts": [
+        "Software Engineer (SDE 1)",
+        "UI/Frontend Developer",
+        "Backend API Developer",
+        "QA Automation Engineer"
+      ]
+    },
+    {
+      "groupName": "Engineering Interns & Trainees",
+      "posts": [
+        "Software Engineering Intern",
+        "Cloud Ops Apprentice",
+        "Frontend Intern",
+        "QA Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Software Engineers & Technologists",
+    "unitTitle": "Engineering Squads & Pods",
+    "taskTitle": "Agile Sprints & Backlog Items",
+    "assetTitle": "MacBooks, Workstations & Cloud Rigs",
+    "clientTitle": "Enterprise Accounts & SaaS Tenants"
+  },
+  "kpis": [
+    {
+      "label": "Sprint Velocity & Delivery Rate",
+      "unit": "Pts",
+      "target": "92 Pts"
+    },
+    {
+      "label": "System Uptime / SLA",
+      "unit": "%",
+      "target": "99.99%"
+    },
+    {
+      "label": "Deployment Frequency",
+      "unit": "/ day",
+      "target": "12 Deployments"
+    },
+    {
+      "label": "Mean Time to Recovery (MTTR)",
+      "unit": "mins",
+      "target": "< 15m"
+    }
+  ]
+}

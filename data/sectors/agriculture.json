@@ -1,0 +1,589 @@
+{
+  "sectorId": "agriculture",
+  "sectorName": "13. Agriculture",
+  "icon": "Wheat",
+  "badgeColor": "lime",
+  "categories": [
+    {
+      "id": "farming",
+      "name": "Farming",
+      "description": "Specialized Farming operations and workflows within 13. Agriculture.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Crop Production & Cultivation",
+        "Soil Science & Fertilization",
+        "Greenhouse & Drip Irrigation",
+        "Farm Machinery & Fleet Ops"
+      ],
+      "specializedDesignations": [
+        "Farming Lead",
+        "Farming Specialist",
+        "Farming Coordinator",
+        "Farming Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "organic_farming",
+      "name": "Organic Farming",
+      "description": "Specialized Organic Farming operations and workflows within 13. Agriculture.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Crop Production & Cultivation",
+        "Soil Science & Fertilization",
+        "Greenhouse & Drip Irrigation",
+        "Farm Machinery & Fleet Ops"
+      ],
+      "specializedDesignations": [
+        "Organic Farming Lead",
+        "Organic Farming Specialist",
+        "Organic Farming Coordinator",
+        "Organic Farming Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "dairy_farming",
+      "name": "Dairy Farming",
+      "description": "Specialized Dairy Farming operations and workflows within 13. Agriculture.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Crop Production & Cultivation",
+        "Soil Science & Fertilization",
+        "Greenhouse & Drip Irrigation",
+        "Farm Machinery & Fleet Ops"
+      ],
+      "specializedDesignations": [
+        "Dairy Farming Lead",
+        "Dairy Farming Specialist",
+        "Dairy Farming Coordinator",
+        "Dairy Farming Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "poultry",
+      "name": "Poultry",
+      "description": "Specialized Poultry operations and workflows within 13. Agriculture.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Crop Production & Cultivation",
+        "Soil Science & Fertilization",
+        "Greenhouse & Drip Irrigation",
+        "Farm Machinery & Fleet Ops"
+      ],
+      "specializedDesignations": [
+        "Poultry Lead",
+        "Poultry Specialist",
+        "Poultry Coordinator",
+        "Poultry Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fisheries",
+      "name": "Fisheries",
+      "description": "Specialized Fisheries operations and workflows within 13. Agriculture.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Crop Production & Cultivation",
+        "Soil Science & Fertilization",
+        "Greenhouse & Drip Irrigation",
+        "Farm Machinery & Fleet Ops"
+      ],
+      "specializedDesignations": [
+        "Fisheries Lead",
+        "Fisheries Specialist",
+        "Fisheries Coordinator",
+        "Fisheries Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "seed_companies",
+      "name": "Seed Companies",
+      "description": "Specialized Seed Companies operations and workflows within 13. Agriculture.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Crop Production & Cultivation",
+        "Soil Science & Fertilization",
+        "Greenhouse & Drip Irrigation",
+        "Farm Machinery & Fleet Ops"
+      ],
+      "specializedDesignations": [
+        "Seed Companies Lead",
+        "Seed Companies Specialist",
+        "Seed Companies Coordinator",
+        "Seed Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fertilizer_companies",
+      "name": "Fertilizer Companies",
+      "description": "Specialized Fertilizer Companies operations and workflows within 13. Agriculture.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Crop Production & Cultivation",
+        "Soil Science & Fertilization",
+        "Greenhouse & Drip Irrigation",
+        "Farm Machinery & Fleet Ops"
+      ],
+      "specializedDesignations": [
+        "Fertilizer Companies Lead",
+        "Fertilizer Companies Specialist",
+        "Fertilizer Companies Coordinator",
+        "Fertilizer Companies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "irrigation",
+      "name": "Irrigation",
+      "description": "Specialized Irrigation operations and workflows within 13. Agriculture.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Crop Production & Cultivation",
+        "Soil Science & Fertilization",
+        "Greenhouse & Drip Irrigation",
+        "Farm Machinery & Fleet Ops"
+      ],
+      "specializedDesignations": [
+        "Irrigation Lead",
+        "Irrigation Specialist",
+        "Irrigation Coordinator",
+        "Irrigation Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "agritech",
+      "name": "AgriTech",
+      "description": "Specialized AgriTech operations and workflows within 13. Agriculture.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Crop Production & Cultivation",
+        "Soil Science & Fertilization",
+        "Greenhouse & Drip Irrigation",
+        "Farm Machinery & Fleet Ops"
+      ],
+      "specializedDesignations": [
+        "AgriTech Lead",
+        "AgriTech Specialist",
+        "AgriTech Coordinator",
+        "AgriTech Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Agriculture Dashboard",
+      "customBadge": null,
+      "description": "Agriculture Dashboard tailored specifically for 13. Agriculture operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Agriculture Employee",
+      "customBadge": null,
+      "description": "Agriculture Employee tailored specifically for 13. Agriculture operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Agriculture Department",
+      "customBadge": null,
+      "description": "Agriculture Department tailored specifically for 13. Agriculture operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Agriculture Id card",
+      "customBadge": null,
+      "description": "Agriculture Id card tailored specifically for 13. Agriculture operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Agriculture Assets",
+      "customBadge": null,
+      "description": "Agriculture Assets tailored specifically for 13. Agriculture operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Agriculture Tasks",
+      "customBadge": null,
+      "description": "Agriculture Tasks tailored specifically for 13. Agriculture operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Agriculture Attendance",
+      "customBadge": null,
+      "description": "Agriculture Attendance tailored specifically for 13. Agriculture operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Agriculture Leave",
+      "customBadge": null,
+      "description": "Agriculture Leave tailored specifically for 13. Agriculture operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Agriculture Payroll",
+      "customBadge": null,
+      "description": "Agriculture Payroll tailored specifically for 13. Agriculture operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Agriculture Expenses",
+      "customBadge": null,
+      "description": "Agriculture Expenses tailored specifically for 13. Agriculture operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Agriculture Recruitment",
+      "customBadge": null,
+      "description": "Agriculture Recruitment tailored specifically for 13. Agriculture operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Agriculture Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 13. Agriculture operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Agriculture Offboarding",
+      "customBadge": null,
+      "description": "Agriculture Offboarding tailored specifically for 13. Agriculture operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Agriculture Helpdesk",
+      "customBadge": null,
+      "description": "Agriculture Helpdesk tailored specifically for 13. Agriculture operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Agriculture Chat",
+      "customBadge": null,
+      "description": "Agriculture Chat tailored specifically for 13. Agriculture operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Agriculture Broadcast",
+      "customBadge": null,
+      "description": "Agriculture Broadcast tailored specifically for 13. Agriculture operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Agriculture Reports",
+      "customBadge": null,
+      "description": "Agriculture Reports tailored specifically for 13. Agriculture operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Agriculture Settings",
+      "customBadge": null,
+      "description": "Agriculture Settings tailored specifically for 13. Agriculture operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Agriculture Offer letter",
+      "customBadge": null,
+      "description": "Agriculture Offer letter tailored specifically for 13. Agriculture operational model."
+    }
+  },
+  "departments": [
+    "Crop Production & Cultivation",
+    "Soil Science & Fertilization",
+    "Greenhouse & Drip Irrigation",
+    "Farm Machinery & Fleet Ops",
+    "Post-Harvest Sorting & Cold Storage",
+    "Agri-Commodity Trading"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Director of Agriculture",
+    "managerLabel": "Estate Farm Manager",
+    "leadLabel": "Senior Agronomist",
+    "specialistLabel": "Soil Scientist",
+    "associateLabel": "Field Farm Supervisor",
+    "traineeLabel": "Agricultural Intern"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Director of Agriculture",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Estate Farm Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Senior Agronomist",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Soil Scientist",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Field Farm Supervisor",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Agricultural Intern",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Agronomists, Farm Leads & Crew",
+    "unitTitle": "Farms, Greenhouses & Estates",
+    "taskTitle": "Harvest Schedules & Soil Testing",
+    "assetTitle": "Tractors, Harvesters & Drip Rigs",
+    "clientTitle": "Agri-Traders & Commodity Buyers"
+  },
+  "kpis": [
+    {
+      "label": "Crop Yield Per Acre",
+      "unit": "Quintals",
+      "target": "38 Qtl"
+    },
+    {
+      "label": "Irrigation Water Efficiency",
+      "unit": "%",
+      "target": "94%"
+    },
+    {
+      "label": "Post-Harvest Loss Rate",
+      "unit": "%",
+      "target": "< 2.5%"
+    }
+  ]
+}

@@ -1,0 +1,598 @@
+{
+  "sectorId": "energy_utilities",
+  "sectorName": "17. Energy & Utilities",
+  "icon": "Zap",
+  "badgeColor": "emerald",
+  "categories": [
+    {
+      "id": "solar",
+      "name": "Solar",
+      "description": "Specialized Solar operations and workflows within 17. Energy & Utilities.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "Solar Lead",
+        "Solar Specialist",
+        "Solar Coordinator",
+        "Solar Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "wind",
+      "name": "Wind",
+      "description": "Specialized Wind operations and workflows within 17. Energy & Utilities.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "Wind Lead",
+        "Wind Specialist",
+        "Wind Coordinator",
+        "Wind Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "hydropower",
+      "name": "Hydropower",
+      "description": "Specialized Hydropower operations and workflows within 17. Energy & Utilities.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "Hydropower Lead",
+        "Hydropower Specialist",
+        "Hydropower Coordinator",
+        "Hydropower Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "thermal_power",
+      "name": "Thermal Power",
+      "description": "Specialized Thermal Power operations and workflows within 17. Energy & Utilities.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "Thermal Power Lead",
+        "Thermal Power Specialist",
+        "Thermal Power Coordinator",
+        "Thermal Power Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "nuclear",
+      "name": "Nuclear",
+      "description": "Specialized Nuclear operations and workflows within 17. Energy & Utilities.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "Nuclear Lead",
+        "Nuclear Specialist",
+        "Nuclear Coordinator",
+        "Nuclear Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "electricity_distribution",
+      "name": "Electricity Distribution",
+      "description": "Specialized Electricity Distribution operations and workflows within 17. Energy & Utilities.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "Electricity Distribution Lead",
+        "Electricity Distribution Specialist",
+        "Electricity Distribution Coordinator",
+        "Electricity Distribution Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "oil_gas",
+      "name": "Oil & Gas",
+      "description": "Specialized Oil & Gas operations and workflows within 17. Energy & Utilities.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "Oil & Gas Lead",
+        "Oil & Gas Specialist",
+        "Oil & Gas Coordinator",
+        "Oil & Gas Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "lpg",
+      "name": "LPG",
+      "description": "Specialized LPG operations and workflows within 17. Energy & Utilities.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "LPG Lead",
+        "LPG Specialist",
+        "LPG Coordinator",
+        "LPG Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "png",
+      "name": "PNG",
+      "description": "Specialized PNG operations and workflows within 17. Energy & Utilities.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Solar / Wind Farm Operations",
+        "Grid Substation & High Voltage",
+        "Inverter & Battery Energy Storage (BESS)",
+        "SCADA & Central Monitoring"
+      ],
+      "specializedDesignations": [
+        "PNG Lead",
+        "PNG Specialist",
+        "PNG Coordinator",
+        "PNG Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Dashboard",
+      "customBadge": null,
+      "description": "Energy & Utilities Dashboard tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Employee",
+      "customBadge": null,
+      "description": "Energy & Utilities Employee tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Department",
+      "customBadge": null,
+      "description": "Energy & Utilities Department tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Id card",
+      "customBadge": null,
+      "description": "Energy & Utilities Id card tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Assets",
+      "customBadge": null,
+      "description": "Energy & Utilities Assets tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Tasks",
+      "customBadge": null,
+      "description": "Energy & Utilities Tasks tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Attendance",
+      "customBadge": null,
+      "description": "Energy & Utilities Attendance tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Leave",
+      "customBadge": null,
+      "description": "Energy & Utilities Leave tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Payroll",
+      "customBadge": null,
+      "description": "Energy & Utilities Payroll tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Expenses",
+      "customBadge": null,
+      "description": "Energy & Utilities Expenses tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Recruitment",
+      "customBadge": null,
+      "description": "Energy & Utilities Recruitment tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Performance",
+      "customBadge": null,
+      "description": "Energy & Utilities Performance tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Offboarding",
+      "customBadge": null,
+      "description": "Energy & Utilities Offboarding tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Helpdesk",
+      "customBadge": null,
+      "description": "Energy & Utilities Helpdesk tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Chat",
+      "customBadge": null,
+      "description": "Energy & Utilities Chat tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Broadcast",
+      "customBadge": null,
+      "description": "Energy & Utilities Broadcast tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Reports",
+      "customBadge": null,
+      "description": "Energy & Utilities Reports tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Settings",
+      "customBadge": null,
+      "description": "Energy & Utilities Settings tailored specifically for 17. Energy & Utilities operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Energy & Utilities Offer letter",
+      "customBadge": null,
+      "description": "Energy & Utilities Offer letter tailored specifically for 17. Energy & Utilities operational model."
+    }
+  },
+  "departments": [
+    "Solar / Wind Farm Operations",
+    "Grid Substation & High Voltage",
+    "Inverter & Battery Energy Storage (BESS)",
+    "SCADA & Central Monitoring",
+    "Electrical Safety & Grid Compliance",
+    "Power Purchase Agreement (PPA) Billing"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Operating Officer - Clean Energy",
+    "managerLabel": "Solar Plant General Manager",
+    "leadLabel": "Grid Substation Controller",
+    "specialistLabel": "High Voltage Electrical Engineer",
+    "associateLabel": "Solar Array Technician",
+    "traineeLabel": "Renewable Energy Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Operating Officer - Clean Energy",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Solar Plant General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Grid Substation Controller",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "High Voltage Electrical Engineer",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Solar Array Technician",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Renewable Energy Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Power Engineers & Solar Technicians",
+    "unitTitle": "Power Substations & Solar Arrays",
+    "taskTitle": "Grid Synchronization & Inverter Audits",
+    "assetTitle": "Solar Panels, Inverters & Transformers",
+    "clientTitle": "Grid Utilities & Industrial Off-Takers"
+  },
+  "kpis": [
+    {
+      "label": "Plant Performance Ratio (PR)",
+      "unit": "%",
+      "target": "82.5%"
+    },
+    {
+      "label": "Grid Availability Index",
+      "unit": "%",
+      "target": "99.95%"
+    },
+    {
+      "label": "Clean Energy Generated",
+      "unit": "GWh",
+      "target": "120 GWh"
+    }
+  ]
+}

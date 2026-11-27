@@ -1,0 +1,828 @@
+{
+  "sectorId": "healthcare",
+  "sectorName": "1. Healthcare",
+  "icon": "HeartPulse",
+  "badgeColor": "rose",
+  "categories": [
+    {
+      "id": "hospitals",
+      "name": "Hospitals",
+      "description": "Specialized Hospitals operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Hospitals Lead",
+        "Hospitals Specialist",
+        "Hospitals Coordinator",
+        "Hospitals Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "multi_specialty_hospitals",
+      "name": "Multi-specialty Hospitals",
+      "description": "Specialized Multi-specialty Hospitals operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Multi-specialty Hospitals Lead",
+        "Multi-specialty Hospitals Specialist",
+        "Multi-specialty Hospitals Coordinator",
+        "Multi-specialty Hospitals Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "clinics",
+      "name": "Clinics",
+      "description": "Specialized Clinics operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Clinics Lead",
+        "Clinics Specialist",
+        "Clinics Coordinator",
+        "Clinics Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "diagnostic_centers",
+      "name": "Diagnostic Centers",
+      "description": "Specialized Diagnostic Centers operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Diagnostic Centers Lead",
+        "Diagnostic Centers Specialist",
+        "Diagnostic Centers Coordinator",
+        "Diagnostic Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "pathology_labs",
+      "name": "Pathology Labs",
+      "description": "Specialized Pathology Labs operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Pathology Labs Lead",
+        "Pathology Labs Specialist",
+        "Pathology Labs Coordinator",
+        "Pathology Labs Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "dental_clinics",
+      "name": "Dental Clinics",
+      "description": "Specialized Dental Clinics operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Dental Clinics Lead",
+        "Dental Clinics Specialist",
+        "Dental Clinics Coordinator",
+        "Dental Clinics Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "eye_hospitals",
+      "name": "Eye Hospitals",
+      "description": "Specialized Eye Hospitals operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Eye Hospitals Lead",
+        "Eye Hospitals Specialist",
+        "Eye Hospitals Coordinator",
+        "Eye Hospitals Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "ivf_centers",
+      "name": "IVF Centers",
+      "description": "Specialized IVF Centers operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "IVF Centers Lead",
+        "IVF Centers Specialist",
+        "IVF Centers Coordinator",
+        "IVF Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "physiotherapy_centers",
+      "name": "Physiotherapy Centers",
+      "description": "Specialized Physiotherapy Centers operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Physiotherapy Centers Lead",
+        "Physiotherapy Centers Specialist",
+        "Physiotherapy Centers Coordinator",
+        "Physiotherapy Centers Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "medical_stores",
+      "name": "Medical Stores",
+      "description": "Specialized Medical Stores operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Medical Stores Lead",
+        "Medical Stores Specialist",
+        "Medical Stores Coordinator",
+        "Medical Stores Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "ambulance_services",
+      "name": "Ambulance Services",
+      "description": "Specialized Ambulance Services operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Ambulance Services Lead",
+        "Ambulance Services Specialist",
+        "Ambulance Services Coordinator",
+        "Ambulance Services Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "blood_banks",
+      "name": "Blood Banks",
+      "description": "Specialized Blood Banks operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Blood Banks Lead",
+        "Blood Banks Specialist",
+        "Blood Banks Coordinator",
+        "Blood Banks Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "nursing_homes",
+      "name": "Nursing Homes",
+      "description": "Specialized Nursing Homes operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Nursing Homes Lead",
+        "Nursing Homes Specialist",
+        "Nursing Homes Coordinator",
+        "Nursing Homes Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "telemedicine",
+      "name": "Telemedicine",
+      "description": "Specialized Telemedicine operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Telemedicine Lead",
+        "Telemedicine Specialist",
+        "Telemedicine Coordinator",
+        "Telemedicine Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "home_healthcare",
+      "name": "Home Healthcare",
+      "description": "Specialized Home Healthcare operations and workflows within 1. Healthcare.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Emergency & Trauma Care",
+        "Cardiology & Critical Care",
+        "Inpatient & Outpatient (OPD)",
+        "Surgical Suites & Anesthesia"
+      ],
+      "specializedDesignations": [
+        "Home Healthcare Lead",
+        "Home Healthcare Specialist",
+        "Home Healthcare Coordinator",
+        "Home Healthcare Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Clinical Operations & Emergency Hub",
+      "customBadge": null,
+      "description": "Clinical Operations & Emergency Hub tailored specifically for 1. Healthcare operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Healthcare Staff & Roster",
+      "customBadge": null,
+      "description": "Healthcare Staff & Roster tailored specifically for 1. Healthcare operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Wards & Specialized Clinics",
+      "customBadge": null,
+      "description": "Wards & Specialized Clinics tailored specifically for 1. Healthcare operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Hospital RFID & Duty Passes",
+      "customBadge": null,
+      "description": "Hospital RFID & Duty Passes tailored specifically for 1. Healthcare operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Biomedical & ICU Asset Center",
+      "customBadge": null,
+      "description": "Biomedical & ICU Asset Center tailored specifically for 1. Healthcare operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Clinical Protocols & NABH Audits",
+      "customBadge": null,
+      "description": "Clinical Protocols & NABH Audits tailored specifically for 1. Healthcare operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Shift Duty & Rotational Biometrics",
+      "customBadge": null,
+      "description": "Shift Duty & Rotational Biometrics tailored specifically for 1. Healthcare operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Duty Leaves & Statutory SL",
+      "customBadge": null,
+      "description": "Duty Leaves & Statutory SL tailored specifically for 1. Healthcare operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Clinical Disbursals & Honorarium",
+      "customBadge": null,
+      "description": "Clinical Disbursals & Honorarium tailored specifically for 1. Healthcare operational model."
+    },
+    "expenses": {
+      "enabled": false,
+      "customTitle": "Healthcare Expenses",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 1. Healthcare operational requirements."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Doctor & Nurse ATS Pipeline",
+      "customBadge": null,
+      "description": "Doctor & Nurse ATS Pipeline tailored specifically for 1. Healthcare operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Healthcare Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 1. Healthcare operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Medical Council Clearance & Exit",
+      "customBadge": null,
+      "description": "Medical Council Clearance & Exit tailored specifically for 1. Healthcare operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Biomedical & Incident Desk",
+      "customBadge": null,
+      "description": "Biomedical & Incident Desk tailored specifically for 1. Healthcare operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Inter-Ward & Trauma Squad Chat",
+      "customBadge": null,
+      "description": "Inter-Ward & Trauma Squad Chat tailored specifically for 1. Healthcare operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Code-Blue & Hospital Alerts",
+      "customBadge": null,
+      "description": "Code-Blue & Hospital Alerts tailored specifically for 1. Healthcare operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "NABH Compliance & Audit Reports",
+      "customBadge": null,
+      "description": "NABH Compliance & Audit Reports tailored specifically for 1. Healthcare operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Healthcare Settings",
+      "customBadge": null,
+      "description": "Healthcare Settings tailored specifically for 1. Healthcare operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Healthcare Offer letter",
+      "customBadge": null,
+      "description": "Healthcare Offer letter tailored specifically for 1. Healthcare operational model."
+    }
+  },
+  "departments": [
+    "Emergency & Trauma Care",
+    "Cardiology & Critical Care",
+    "Inpatient & Outpatient (OPD)",
+    "Surgical Suites & Anesthesia",
+    "Radiology & Imaging",
+    "Pathology & Biochemistry",
+    "Pharmacy & Medication Dispensing",
+    "Nursing & Inpatient Care",
+    "Medical Records & Billing"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Medical Officer (CMO)",
+    "managerLabel": "Medical Superintendent / HOD",
+    "leadLabel": "Senior Consultant / Surgeon",
+    "specialistLabel": "Consultant / Resident Doctor",
+    "associateLabel": "Staff Nurse / Clinical Tech",
+    "traineeLabel": "Medical Intern / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Medical Board",
+      "posts": [
+        "Chief Medical Officer (CMO)",
+        "Medical Director",
+        "Hospital Administrator",
+        "Chief of Surgery"
+      ]
+    },
+    {
+      "groupName": "Clinical Department Heads",
+      "posts": [
+        "Medical Superintendent",
+        "HOD Cardiology",
+        "Chief Nursing Officer",
+        "Chief Pharmacist"
+      ]
+    },
+    {
+      "groupName": "Consultants & Specialists",
+      "posts": [
+        "Senior Consultant Physician",
+        "Lead Neurosurgeon",
+        "Senior Radiologist",
+        "Head Pathologist"
+      ]
+    },
+    {
+      "groupName": "Resident Doctors",
+      "posts": [
+        "Resident Medical Officer (RMO)",
+        "Specialist Physician",
+        "Clinical Pharmacist",
+        "Physiotherapist"
+      ]
+    },
+    {
+      "groupName": "Nursing & Technical Staff",
+      "posts": [
+        "Head Nurse",
+        "Operation Theater (OT) Tech",
+        "Medical Lab Tech (MLT)",
+        "Emergency Medical Tech (EMT)"
+      ]
+    },
+    {
+      "groupName": "Trainees & Healthcare Assistants",
+      "posts": [
+        "Medical Intern (Junior Resident)",
+        "Nursing Intern",
+        "Paramedical Apprentice",
+        "Patient Care Attendant"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Healthcare Staff & Doctors",
+    "unitTitle": "Wards & Clinics",
+    "taskTitle": "Clinical Protocols & Audits",
+    "assetTitle": "Biomedical & ICU Assets",
+    "clientTitle": "Patients & Care Seekers"
+  },
+  "kpis": [
+    {
+      "label": "Bed Occupancy Rate",
+      "unit": "%",
+      "target": "88%"
+    },
+    {
+      "label": "Patient Satisfaction (PSAT)",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Emergency Response TAT",
+      "unit": "mins",
+      "target": "< 4.5m"
+    },
+    {
+      "label": "NABH Quality Compliance",
+      "unit": "%",
+      "target": "99.5%"
+    }
+  ]
+}

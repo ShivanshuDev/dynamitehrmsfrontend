@@ -1,0 +1,431 @@
+{
+  "sectorId": "sports",
+  "sectorName": "33. Sports",
+  "icon": "Building",
+  "badgeColor": "green",
+  "categories": [
+    {
+      "id": "sports_academies",
+      "name": "Sports Academies",
+      "description": "Specialized Sports Academies operations and workflows within 33. Sports.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Sports Executive Operations",
+        "Sports Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Sports Academies Lead",
+        "Sports Academies Specialist",
+        "Sports Academies Coordinator",
+        "Sports Academies Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "stadiums",
+      "name": "Stadiums",
+      "description": "Specialized Stadiums operations and workflows within 33. Sports.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Sports Executive Operations",
+        "Sports Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Stadiums Lead",
+        "Stadiums Specialist",
+        "Stadiums Coordinator",
+        "Stadiums Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "fitness_equipment",
+      "name": "Fitness Equipment",
+      "description": "Specialized Fitness Equipment operations and workflows within 33. Sports.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Sports Executive Operations",
+        "Sports Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Fitness Equipment Lead",
+        "Fitness Equipment Specialist",
+        "Fitness Equipment Coordinator",
+        "Fitness Equipment Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "sports_goods",
+      "name": "Sports Goods",
+      "description": "Specialized Sports Goods operations and workflows within 33. Sports.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Sports Executive Operations",
+        "Sports Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Sports Goods Lead",
+        "Sports Goods Specialist",
+        "Sports Goods Coordinator",
+        "Sports Goods Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "event_management",
+      "name": "Event Management",
+      "description": "Specialized Event Management operations and workflows within 33. Sports.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Sports Executive Operations",
+        "Sports Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Event Management Lead",
+        "Event Management Specialist",
+        "Event Management Coordinator",
+        "Event Management Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Sports Dashboard",
+      "customBadge": null,
+      "description": "Sports Dashboard tailored specifically for 33. Sports operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Sports Employee",
+      "customBadge": null,
+      "description": "Sports Employee tailored specifically for 33. Sports operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Sports Department",
+      "customBadge": null,
+      "description": "Sports Department tailored specifically for 33. Sports operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Sports Id card",
+      "customBadge": null,
+      "description": "Sports Id card tailored specifically for 33. Sports operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Sports Assets",
+      "customBadge": null,
+      "description": "Sports Assets tailored specifically for 33. Sports operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Sports Tasks",
+      "customBadge": null,
+      "description": "Sports Tasks tailored specifically for 33. Sports operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Sports Attendance",
+      "customBadge": null,
+      "description": "Sports Attendance tailored specifically for 33. Sports operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Sports Leave",
+      "customBadge": null,
+      "description": "Sports Leave tailored specifically for 33. Sports operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Sports Payroll",
+      "customBadge": null,
+      "description": "Sports Payroll tailored specifically for 33. Sports operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Sports Expenses",
+      "customBadge": null,
+      "description": "Sports Expenses tailored specifically for 33. Sports operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Sports Recruitment",
+      "customBadge": null,
+      "description": "Sports Recruitment tailored specifically for 33. Sports operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Sports Performance",
+      "customBadge": null,
+      "description": "Sports Performance tailored specifically for 33. Sports operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Sports Offboarding",
+      "customBadge": null,
+      "description": "Sports Offboarding tailored specifically for 33. Sports operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Sports Helpdesk",
+      "customBadge": null,
+      "description": "Sports Helpdesk tailored specifically for 33. Sports operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Sports Chat",
+      "customBadge": null,
+      "description": "Sports Chat tailored specifically for 33. Sports operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Sports Broadcast",
+      "customBadge": null,
+      "description": "Sports Broadcast tailored specifically for 33. Sports operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Sports Reports",
+      "customBadge": null,
+      "description": "Sports Reports tailored specifically for 33. Sports operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Sports Settings",
+      "customBadge": null,
+      "description": "Sports Settings tailored specifically for 33. Sports operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Sports Offer letter",
+      "customBadge": null,
+      "description": "Sports Offer letter tailored specifically for 33. Sports operational model."
+    }
+  },
+  "departments": [
+    "Sports Executive Operations",
+    "Sports Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - Sports",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - Sports",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Sports Personnel & Specialists",
+    "unitTitle": "Sports Units & Divisions",
+    "taskTitle": "Sports Work Orders & Tasks",
+    "assetTitle": "Sports Equipment & Assets",
+    "clientTitle": "Sports Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "Sports Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

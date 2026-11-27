@@ -1,0 +1,473 @@
+{
+  "sectorId": "religious_organizations",
+  "sectorName": "34. Religious Organizations",
+  "icon": "Building",
+  "badgeColor": "yellow",
+  "categories": [
+    {
+      "id": "temples",
+      "name": "Temples",
+      "description": "Specialized Temples operations and workflows within 34. Religious Organizations.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Religious Organizations Executive Operations",
+        "Religious Organizations Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Temples Lead",
+        "Temples Specialist",
+        "Temples Coordinator",
+        "Temples Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "churches",
+      "name": "Churches",
+      "description": "Specialized Churches operations and workflows within 34. Religious Organizations.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Religious Organizations Executive Operations",
+        "Religious Organizations Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Churches Lead",
+        "Churches Specialist",
+        "Churches Coordinator",
+        "Churches Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "mosques",
+      "name": "Mosques",
+      "description": "Specialized Mosques operations and workflows within 34. Religious Organizations.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Religious Organizations Executive Operations",
+        "Religious Organizations Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Mosques Lead",
+        "Mosques Specialist",
+        "Mosques Coordinator",
+        "Mosques Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "gurudwaras",
+      "name": "Gurudwaras",
+      "description": "Specialized Gurudwaras operations and workflows within 34. Religious Organizations.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Religious Organizations Executive Operations",
+        "Religious Organizations Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Gurudwaras Lead",
+        "Gurudwaras Specialist",
+        "Gurudwaras Coordinator",
+        "Gurudwaras Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "religious_trusts",
+      "name": "Religious Trusts",
+      "description": "Specialized Religious Trusts operations and workflows within 34. Religious Organizations.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Religious Organizations Executive Operations",
+        "Religious Organizations Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Religious Trusts Lead",
+        "Religious Trusts Specialist",
+        "Religious Trusts Coordinator",
+        "Religious Trusts Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "ashrams",
+      "name": "Ashrams",
+      "description": "Specialized Ashrams operations and workflows within 34. Religious Organizations.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Religious Organizations Executive Operations",
+        "Religious Organizations Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Ashrams Lead",
+        "Ashrams Specialist",
+        "Ashrams Coordinator",
+        "Ashrams Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Dashboard",
+      "customBadge": null,
+      "description": "Religious Organizations Dashboard tailored specifically for 34. Religious Organizations operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Employee",
+      "customBadge": null,
+      "description": "Religious Organizations Employee tailored specifically for 34. Religious Organizations operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Department",
+      "customBadge": null,
+      "description": "Religious Organizations Department tailored specifically for 34. Religious Organizations operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Id card",
+      "customBadge": null,
+      "description": "Religious Organizations Id card tailored specifically for 34. Religious Organizations operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Assets",
+      "customBadge": null,
+      "description": "Religious Organizations Assets tailored specifically for 34. Religious Organizations operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Tasks",
+      "customBadge": null,
+      "description": "Religious Organizations Tasks tailored specifically for 34. Religious Organizations operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Attendance",
+      "customBadge": null,
+      "description": "Religious Organizations Attendance tailored specifically for 34. Religious Organizations operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Leave",
+      "customBadge": null,
+      "description": "Religious Organizations Leave tailored specifically for 34. Religious Organizations operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Payroll",
+      "customBadge": null,
+      "description": "Religious Organizations Payroll tailored specifically for 34. Religious Organizations operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Expenses",
+      "customBadge": null,
+      "description": "Religious Organizations Expenses tailored specifically for 34. Religious Organizations operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Recruitment",
+      "customBadge": null,
+      "description": "Religious Organizations Recruitment tailored specifically for 34. Religious Organizations operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Performance",
+      "customBadge": null,
+      "description": "Religious Organizations Performance tailored specifically for 34. Religious Organizations operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Offboarding",
+      "customBadge": null,
+      "description": "Religious Organizations Offboarding tailored specifically for 34. Religious Organizations operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Helpdesk",
+      "customBadge": null,
+      "description": "Religious Organizations Helpdesk tailored specifically for 34. Religious Organizations operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Chat",
+      "customBadge": null,
+      "description": "Religious Organizations Chat tailored specifically for 34. Religious Organizations operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Broadcast",
+      "customBadge": null,
+      "description": "Religious Organizations Broadcast tailored specifically for 34. Religious Organizations operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Reports",
+      "customBadge": null,
+      "description": "Religious Organizations Reports tailored specifically for 34. Religious Organizations operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Settings",
+      "customBadge": null,
+      "description": "Religious Organizations Settings tailored specifically for 34. Religious Organizations operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Religious Organizations Offer letter",
+      "customBadge": null,
+      "description": "Religious Organizations Offer letter tailored specifically for 34. Religious Organizations operational model."
+    }
+  },
+  "departments": [
+    "Religious Organizations Executive Operations",
+    "Religious Organizations Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - Religious Organizations",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - Religious Organizations",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Religious Organizations Personnel & Specialists",
+    "unitTitle": "Religious Organizations Units & Divisions",
+    "taskTitle": "Religious Organizations Work Orders & Tasks",
+    "assetTitle": "Religious Organizations Equipment & Assets",
+    "clientTitle": "Religious Organizations Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "Religious Organizations Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

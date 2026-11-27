@@ -1,0 +1,636 @@
+{
+  "sectorId": "retail",
+  "sectorName": "7. Retail",
+  "icon": "ShoppingBag",
+  "badgeColor": "teal",
+  "categories": [
+    {
+      "id": "supermarkets",
+      "name": "Supermarkets",
+      "description": "Specialized Supermarkets operations and workflows within 7. Retail.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Store Operations & Floor Management",
+        "Merchandising & Visual Aesthetics",
+        "Inventory Control & Stockroom Audit",
+        "POS Cash Management & Daily Settlement"
+      ],
+      "specializedDesignations": [
+        "Supermarkets Lead",
+        "Supermarkets Specialist",
+        "Supermarkets Coordinator",
+        "Supermarkets Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "department_stores",
+      "name": "Department Stores",
+      "description": "Specialized Department Stores operations and workflows within 7. Retail.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Store Operations & Floor Management",
+        "Merchandising & Visual Aesthetics",
+        "Inventory Control & Stockroom Audit",
+        "POS Cash Management & Daily Settlement"
+      ],
+      "specializedDesignations": [
+        "Department Stores Lead",
+        "Department Stores Specialist",
+        "Department Stores Coordinator",
+        "Department Stores Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "grocery_stores",
+      "name": "Grocery Stores",
+      "description": "Specialized Grocery Stores operations and workflows within 7. Retail.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Store Operations & Floor Management",
+        "Merchandising & Visual Aesthetics",
+        "Inventory Control & Stockroom Audit",
+        "POS Cash Management & Daily Settlement"
+      ],
+      "specializedDesignations": [
+        "Grocery Stores Lead",
+        "Grocery Stores Specialist",
+        "Grocery Stores Coordinator",
+        "Grocery Stores Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "electronics_stores",
+      "name": "Electronics Stores",
+      "description": "Specialized Electronics Stores operations and workflows within 7. Retail.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Store Operations & Floor Management",
+        "Merchandising & Visual Aesthetics",
+        "Inventory Control & Stockroom Audit",
+        "POS Cash Management & Daily Settlement"
+      ],
+      "specializedDesignations": [
+        "Electronics Stores Lead",
+        "Electronics Stores Specialist",
+        "Electronics Stores Coordinator",
+        "Electronics Stores Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "furniture_stores",
+      "name": "Furniture Stores",
+      "description": "Specialized Furniture Stores operations and workflows within 7. Retail.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Store Operations & Floor Management",
+        "Merchandising & Visual Aesthetics",
+        "Inventory Control & Stockroom Audit",
+        "POS Cash Management & Daily Settlement"
+      ],
+      "specializedDesignations": [
+        "Furniture Stores Lead",
+        "Furniture Stores Specialist",
+        "Furniture Stores Coordinator",
+        "Furniture Stores Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "clothing_stores",
+      "name": "Clothing Stores",
+      "description": "Specialized Clothing Stores operations and workflows within 7. Retail.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Store Operations & Floor Management",
+        "Merchandising & Visual Aesthetics",
+        "Inventory Control & Stockroom Audit",
+        "POS Cash Management & Daily Settlement"
+      ],
+      "specializedDesignations": [
+        "Clothing Stores Lead",
+        "Clothing Stores Specialist",
+        "Clothing Stores Coordinator",
+        "Clothing Stores Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "jewelry_stores",
+      "name": "Jewelry Stores",
+      "description": "Specialized Jewelry Stores operations and workflows within 7. Retail.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Store Operations & Floor Management",
+        "Merchandising & Visual Aesthetics",
+        "Inventory Control & Stockroom Audit",
+        "POS Cash Management & Daily Settlement"
+      ],
+      "specializedDesignations": [
+        "Jewelry Stores Lead",
+        "Jewelry Stores Specialist",
+        "Jewelry Stores Coordinator",
+        "Jewelry Stores Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "book_stores",
+      "name": "Book Stores",
+      "description": "Specialized Book Stores operations and workflows within 7. Retail.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Store Operations & Floor Management",
+        "Merchandising & Visual Aesthetics",
+        "Inventory Control & Stockroom Audit",
+        "POS Cash Management & Daily Settlement"
+      ],
+      "specializedDesignations": [
+        "Book Stores Lead",
+        "Book Stores Specialist",
+        "Book Stores Coordinator",
+        "Book Stores Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "toy_stores",
+      "name": "Toy Stores",
+      "description": "Specialized Toy Stores operations and workflows within 7. Retail.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Store Operations & Floor Management",
+        "Merchandising & Visual Aesthetics",
+        "Inventory Control & Stockroom Audit",
+        "POS Cash Management & Daily Settlement"
+      ],
+      "specializedDesignations": [
+        "Toy Stores Lead",
+        "Toy Stores Specialist",
+        "Toy Stores Coordinator",
+        "Toy Stores Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "pharmacy_chains",
+      "name": "Pharmacy Chains",
+      "description": "Specialized Pharmacy Chains operations and workflows within 7. Retail.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Store Operations & Floor Management",
+        "Merchandising & Visual Aesthetics",
+        "Inventory Control & Stockroom Audit",
+        "POS Cash Management & Daily Settlement"
+      ],
+      "specializedDesignations": [
+        "Pharmacy Chains Lead",
+        "Pharmacy Chains Specialist",
+        "Pharmacy Chains Coordinator",
+        "Pharmacy Chains Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Retail Floor & Store Sales Hub",
+      "customBadge": null,
+      "description": "Retail Floor & Store Sales Hub tailored specifically for 7. Retail operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Store Associates & Floor Directory",
+      "customBadge": null,
+      "description": "Store Associates & Floor Directory tailored specifically for 7. Retail operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Store Outlets & Department Bays",
+      "customBadge": null,
+      "description": "Store Outlets & Department Bays tailored specifically for 7. Retail operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Store Staff RFID & Staff Badges",
+      "customBadge": null,
+      "description": "Store Staff RFID & Staff Badges tailored specifically for 7. Retail operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "POS Terminals, Scanners & Display Units",
+      "customBadge": null,
+      "description": "POS Terminals, Scanners & Display Units tailored specifically for 7. Retail operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Daily Planogram & Stocktake Audits",
+      "customBadge": null,
+      "description": "Daily Planogram & Stocktake Audits tailored specifically for 7. Retail operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Store Biometric Shifts & Timecards",
+      "customBadge": null,
+      "description": "Store Biometric Shifts & Timecards tailored specifically for 7. Retail operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Retail Roster & Festival Duty Leaves",
+      "customBadge": null,
+      "description": "Retail Roster & Festival Duty Leaves tailored specifically for 7. Retail operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Store Hourly Wages & Incentive Payroll",
+      "customBadge": null,
+      "description": "Store Hourly Wages & Incentive Payroll tailored specifically for 7. Retail operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Store Petty Cash & Display Claims",
+      "customBadge": null,
+      "description": "Store Petty Cash & Display Claims tailored specifically for 7. Retail operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Store Staff & Cashier Hiring",
+      "customBadge": null,
+      "description": "Store Staff & Cashier Hiring tailored specifically for 7. Retail operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Retail Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 7. Retail operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Store Uniform Clearance & Final Pay",
+      "customBadge": null,
+      "description": "Store Uniform Clearance & Final Pay tailored specifically for 7. Retail operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "POS Hardware & Facility Helpdesk",
+      "customBadge": null,
+      "description": "POS Hardware & Facility Helpdesk tailored specifically for 7. Retail operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Floor Team & Inter-Store Walkie Chat",
+      "customBadge": null,
+      "description": "Floor Team & Inter-Store Walkie Chat tailored specifically for 7. Retail operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Flash Sale Briefs & Store Announcements",
+      "customBadge": null,
+      "description": "Flash Sale Briefs & Store Announcements tailored specifically for 7. Retail operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Daily Sales & Stock Shrinkage Audits",
+      "customBadge": null,
+      "description": "Daily Sales & Stock Shrinkage Audits tailored specifically for 7. Retail operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Retail Settings",
+      "customBadge": null,
+      "description": "Retail Settings tailored specifically for 7. Retail operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Retail Offer letter",
+      "customBadge": null,
+      "description": "Retail Offer letter tailored specifically for 7. Retail operational model."
+    }
+  },
+  "departments": [
+    "Store Operations & Floor Management",
+    "Merchandising & Visual Aesthetics",
+    "Inventory Control & Stockroom Audit",
+    "POS Cash Management & Daily Settlement",
+    "Customer Loyalty & Omnichannel CRM",
+    "Retail Marketing & Seasonal Promotions",
+    "Store Loss Prevention & Security"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Retail Operations Director / VP Retail",
+    "managerLabel": "Store General Manager / Territory Head",
+    "leadLabel": "Floor Manager / Category Lead",
+    "specialistLabel": "Visual Merchandiser / Inventory Controller",
+    "associateLabel": "Sales Associate / POS Cashier",
+    "traineeLabel": "Retail Trainee / Customer Assistant"
+  },
+  "postGroups": [
+    {
+      "groupName": "Retail Executive Leadership",
+      "posts": [
+        "VP Retail Operations",
+        "Director of Merchandising",
+        "Regional Territory Head",
+        "Supply Chain Director"
+      ]
+    },
+    {
+      "groupName": "Store General Management",
+      "posts": [
+        "Store General Manager",
+        "Assistant Store Manager",
+        "Floor Operations Manager",
+        "Inventory Audit Head"
+      ]
+    },
+    {
+      "groupName": "Floor Leads & Merchandisers",
+      "posts": [
+        "Senior Floor Supervisor",
+        "Visual Merchandising Lead",
+        "Category Manager",
+        "Loss Prevention Lead"
+      ]
+    },
+    {
+      "groupName": "Specialists & POS Supervisors",
+      "posts": [
+        "POS Cash Desk Supervisor",
+        "Inventory Specialist",
+        "Customer Care Supervisor",
+        "Logistics Coordinator"
+      ]
+    },
+    {
+      "groupName": "Sales Associates & Cashiers",
+      "posts": [
+        "Store Sales Associate",
+        "POS Cashier",
+        "Stockroom Assistant",
+        "Security Officer"
+      ]
+    },
+    {
+      "groupName": "Retail Apprentices & Trainees",
+      "posts": [
+        "Retail Management Trainee",
+        "Customer Service Intern",
+        "Stock Associate Trainee",
+        "Cash Desk Apprentice"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Store Associates & Merchandisers",
+    "unitTitle": "Retail Outlets & Supermarkets",
+    "taskTitle": "Inventory Stocktakes & Visual Audits",
+    "assetTitle": "POS Terminals, Scanners & Displays",
+    "clientTitle": "Shoppers & Loyalty Members"
+  },
+  "kpis": [
+    {
+      "label": "Sales Per Square Foot",
+      "unit": "₹ / sq.ft",
+      "target": "₹ 2,450"
+    },
+    {
+      "label": "Inventory Shrinkage Rate",
+      "unit": "%",
+      "target": "< 0.45%"
+    },
+    {
+      "label": "POS Checkout Speed",
+      "unit": "sec/bill",
+      "target": "< 45s"
+    },
+    {
+      "label": "Customer NPS",
+      "unit": "Score",
+      "target": "+74"
+    }
+  ]
+}

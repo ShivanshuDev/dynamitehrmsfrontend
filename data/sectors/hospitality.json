@@ -1,0 +1,636 @@
+{
+  "sectorId": "hospitality",
+  "sectorName": "9. Hospitality",
+  "icon": "Utensils",
+  "badgeColor": "yellow",
+  "categories": [
+    {
+      "id": "hotels",
+      "name": "Hotels",
+      "description": "Specialized Hotels operations and workflows within 9. Hospitality.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Front Office, Concierge & Guest Relations",
+        "Food & Beverage (F&B) Service",
+        "Executive Culinary & Kitchen Operations",
+        "Housekeeping, Laundry & Linen Care"
+      ],
+      "specializedDesignations": [
+        "Hotels Lead",
+        "Hotels Specialist",
+        "Hotels Coordinator",
+        "Hotels Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "resorts",
+      "name": "Resorts",
+      "description": "Specialized Resorts operations and workflows within 9. Hospitality.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Front Office, Concierge & Guest Relations",
+        "Food & Beverage (F&B) Service",
+        "Executive Culinary & Kitchen Operations",
+        "Housekeeping, Laundry & Linen Care"
+      ],
+      "specializedDesignations": [
+        "Resorts Lead",
+        "Resorts Specialist",
+        "Resorts Coordinator",
+        "Resorts Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "restaurants",
+      "name": "Restaurants",
+      "description": "Specialized Restaurants operations and workflows within 9. Hospitality.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Front Office, Concierge & Guest Relations",
+        "Food & Beverage (F&B) Service",
+        "Executive Culinary & Kitchen Operations",
+        "Housekeeping, Laundry & Linen Care"
+      ],
+      "specializedDesignations": [
+        "Restaurants Lead",
+        "Restaurants Specialist",
+        "Restaurants Coordinator",
+        "Restaurants Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "cafes",
+      "name": "Cafes",
+      "description": "Specialized Cafes operations and workflows within 9. Hospitality.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Front Office, Concierge & Guest Relations",
+        "Food & Beverage (F&B) Service",
+        "Executive Culinary & Kitchen Operations",
+        "Housekeeping, Laundry & Linen Care"
+      ],
+      "specializedDesignations": [
+        "Cafes Lead",
+        "Cafes Specialist",
+        "Cafes Coordinator",
+        "Cafes Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "bars",
+      "name": "Bars",
+      "description": "Specialized Bars operations and workflows within 9. Hospitality.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Front Office, Concierge & Guest Relations",
+        "Food & Beverage (F&B) Service",
+        "Executive Culinary & Kitchen Operations",
+        "Housekeeping, Laundry & Linen Care"
+      ],
+      "specializedDesignations": [
+        "Bars Lead",
+        "Bars Specialist",
+        "Bars Coordinator",
+        "Bars Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "clubs",
+      "name": "Clubs",
+      "description": "Specialized Clubs operations and workflows within 9. Hospitality.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Front Office, Concierge & Guest Relations",
+        "Food & Beverage (F&B) Service",
+        "Executive Culinary & Kitchen Operations",
+        "Housekeeping, Laundry & Linen Care"
+      ],
+      "specializedDesignations": [
+        "Clubs Lead",
+        "Clubs Specialist",
+        "Clubs Coordinator",
+        "Clubs Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "banquet_halls",
+      "name": "Banquet Halls",
+      "description": "Specialized Banquet Halls operations and workflows within 9. Hospitality.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Front Office, Concierge & Guest Relations",
+        "Food & Beverage (F&B) Service",
+        "Executive Culinary & Kitchen Operations",
+        "Housekeeping, Laundry & Linen Care"
+      ],
+      "specializedDesignations": [
+        "Banquet Halls Lead",
+        "Banquet Halls Specialist",
+        "Banquet Halls Coordinator",
+        "Banquet Halls Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "catering_services",
+      "name": "Catering Services",
+      "description": "Specialized Catering Services operations and workflows within 9. Hospitality.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Front Office, Concierge & Guest Relations",
+        "Food & Beverage (F&B) Service",
+        "Executive Culinary & Kitchen Operations",
+        "Housekeeping, Laundry & Linen Care"
+      ],
+      "specializedDesignations": [
+        "Catering Services Lead",
+        "Catering Services Specialist",
+        "Catering Services Coordinator",
+        "Catering Services Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "homestays",
+      "name": "Homestays",
+      "description": "Specialized Homestays operations and workflows within 9. Hospitality.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Front Office, Concierge & Guest Relations",
+        "Food & Beverage (F&B) Service",
+        "Executive Culinary & Kitchen Operations",
+        "Housekeeping, Laundry & Linen Care"
+      ],
+      "specializedDesignations": [
+        "Homestays Lead",
+        "Homestays Specialist",
+        "Homestays Coordinator",
+        "Homestays Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "guest_houses",
+      "name": "Guest Houses",
+      "description": "Specialized Guest Houses operations and workflows within 9. Hospitality.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Front Office, Concierge & Guest Relations",
+        "Food & Beverage (F&B) Service",
+        "Executive Culinary & Kitchen Operations",
+        "Housekeeping, Laundry & Linen Care"
+      ],
+      "specializedDesignations": [
+        "Guest Houses Lead",
+        "Guest Houses Specialist",
+        "Guest Houses Coordinator",
+        "Guest Houses Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Guest Hospitality & Property Hub",
+      "customBadge": null,
+      "description": "Guest Hospitality & Property Hub tailored specifically for 9. Hospitality operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Hotel Staff & Culinary Crew Registry",
+      "customBadge": null,
+      "description": "Hotel Staff & Culinary Crew Registry tailored specifically for 9. Hospitality operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Front Office, Kitchen & Banquets",
+      "customBadge": null,
+      "description": "Front Office, Kitchen & Banquets tailored specifically for 9. Hospitality operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Hotel Keycards & Staff Access Badges",
+      "customBadge": null,
+      "description": "Hotel Keycards & Staff Access Badges tailored specifically for 9. Hospitality operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Commercial Kitchen Rigs & Linen Stocks",
+      "customBadge": null,
+      "description": "Commercial Kitchen Rigs & Linen Stocks tailored specifically for 9. Hospitality operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Room Readiness & Food Safety Checklists",
+      "customBadge": null,
+      "description": "Room Readiness & Food Safety Checklists tailored specifically for 9. Hospitality operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Rotational Hospitality Shifts & Clocking",
+      "customBadge": null,
+      "description": "Rotational Hospitality Shifts & Clocking tailored specifically for 9. Hospitality operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Off-Peak Compensatory Offs & Leaves",
+      "customBadge": null,
+      "description": "Off-Peak Compensatory Offs & Leaves tailored specifically for 9. Hospitality operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Staff Tips, Service Charge & Payroll",
+      "customBadge": null,
+      "description": "Staff Tips, Service Charge & Payroll tailored specifically for 9. Hospitality operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Culinary Supplies & Event Expenses",
+      "customBadge": null,
+      "description": "Culinary Supplies & Event Expenses tailored specifically for 9. Hospitality operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Chefs & Front Desk Talent ATS",
+      "customBadge": null,
+      "description": "Chefs & Front Desk Talent ATS tailored specifically for 9. Hospitality operational model."
+    },
+    "performance": {
+      "enabled": false,
+      "customTitle": "Hospitality Performance",
+      "customBadge": "Disabled",
+      "description": "Feature disabled for 9. Hospitality operational requirements."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Uniform Clearance & Final Separation",
+      "customBadge": null,
+      "description": "Uniform Clearance & Final Separation tailored specifically for 9. Hospitality operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Guest Incident & Property Maintenance Desk",
+      "customBadge": null,
+      "description": "Guest Incident & Property Maintenance Desk tailored specifically for 9. Hospitality operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Front Office & Kitchen Intercom Chat",
+      "customBadge": null,
+      "description": "Front Office & Kitchen Intercom Chat tailored specifically for 9. Hospitality operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "VIP Guest Arrivals & Property Notices",
+      "customBadge": null,
+      "description": "VIP Guest Arrivals & Property Notices tailored specifically for 9. Hospitality operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Occupancy, F&B & Night Audit Reports",
+      "customBadge": null,
+      "description": "Occupancy, F&B & Night Audit Reports tailored specifically for 9. Hospitality operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Hospitality Settings",
+      "customBadge": null,
+      "description": "Hospitality Settings tailored specifically for 9. Hospitality operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Hospitality Offer letter",
+      "customBadge": null,
+      "description": "Hospitality Offer letter tailored specifically for 9. Hospitality operational model."
+    }
+  },
+  "departments": [
+    "Front Office, Concierge & Guest Relations",
+    "Food & Beverage (F&B) Service",
+    "Executive Culinary & Kitchen Operations",
+    "Housekeeping, Laundry & Linen Care",
+    "Banqueting, Events & Wedding Sales",
+    "Hotel Maintenance & Engineering",
+    "Security, Safety & Lifeguards"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "General Manager / VP Hospitality",
+    "managerLabel": "Operations Manager / Executive Chef",
+    "leadLabel": "Front Office Manager / Banquet Lead",
+    "specialistLabel": "Sous Chef / Guest Relations Specialist",
+    "associateLabel": "Front Desk Associate / Steward",
+    "traineeLabel": "Hotel Management Trainee / Apprentice"
+  },
+  "postGroups": [
+    {
+      "groupName": "General Management & Directorate",
+      "posts": [
+        "Hotel General Manager (GM)",
+        "Resident Manager",
+        "Director of F&B",
+        "Executive Chef"
+      ]
+    },
+    {
+      "groupName": "Department & Service Heads",
+      "posts": [
+        "Front Office Manager",
+        "Executive Housekeeper",
+        "Banquet Sales Manager",
+        "Chief Engineer - Hotel"
+      ]
+    },
+    {
+      "groupName": "Sous Chefs & Supervisors",
+      "posts": [
+        "Sous Chef",
+        "Restaurant Manager",
+        "Floor Housekeeping Supervisor",
+        "Guest Relations Lead"
+      ]
+    },
+    {
+      "groupName": "Chefs de Partie & Front Desk",
+      "posts": [
+        "Chef de Partie",
+        "Front Desk Executive",
+        "F&B Captain",
+        "Concierge Specialist"
+      ]
+    },
+    {
+      "groupName": "Hospitality Crew & Stewards",
+      "posts": [
+        "Food & Beverage Steward",
+        "Room Attendant",
+        "Bellboy / Valet",
+        "Bartender"
+      ]
+    },
+    {
+      "groupName": "Hotel Interns & Apprentices",
+      "posts": [
+        "Hotel Management Trainee (MT)",
+        "Culinary Apprentice",
+        "Front Desk Intern",
+        "Housekeeping Trainee"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Hoteliers, Chefs & Guest Crew",
+    "unitTitle": "Hotels, Banquets & Kitchens",
+    "taskTitle": "Room Audits & Culinary Orders",
+    "assetTitle": "Kitchen Equipment & Hotel Assets",
+    "clientTitle": "Guests, Diners & Event Patrons"
+  },
+  "kpis": [
+    {
+      "label": "RevPAR",
+      "unit": "₹",
+      "target": "₹ 7,850"
+    },
+    {
+      "label": "Average Daily Rate (ADR)",
+      "unit": "₹",
+      "target": "₹ 9,500"
+    },
+    {
+      "label": "Guest Satisfaction Index",
+      "unit": "/ 10",
+      "target": "9.4 / 10"
+    },
+    {
+      "label": "Food Safety Audit",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}

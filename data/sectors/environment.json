@@ -1,0 +1,431 @@
+{
+  "sectorId": "environment",
+  "sectorName": "37. Environment",
+  "icon": "Building",
+  "badgeColor": "emerald",
+  "categories": [
+    {
+      "id": "waste_management",
+      "name": "Waste Management",
+      "description": "Specialized Waste Management operations and workflows within 37. Environment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Environment Executive Operations",
+        "Environment Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Waste Management Lead",
+        "Waste Management Specialist",
+        "Waste Management Coordinator",
+        "Waste Management Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "recycling",
+      "name": "Recycling",
+      "description": "Specialized Recycling operations and workflows within 37. Environment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Environment Executive Operations",
+        "Environment Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Recycling Lead",
+        "Recycling Specialist",
+        "Recycling Coordinator",
+        "Recycling Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "water_treatment",
+      "name": "Water Treatment",
+      "description": "Specialized Water Treatment operations and workflows within 37. Environment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Environment Executive Operations",
+        "Environment Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Water Treatment Lead",
+        "Water Treatment Specialist",
+        "Water Treatment Coordinator",
+        "Water Treatment Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "sewage_treatment",
+      "name": "Sewage Treatment",
+      "description": "Specialized Sewage Treatment operations and workflows within 37. Environment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Environment Executive Operations",
+        "Environment Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Sewage Treatment Lead",
+        "Sewage Treatment Specialist",
+        "Sewage Treatment Coordinator",
+        "Sewage Treatment Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    },
+    {
+      "id": "pollution_control",
+      "name": "Pollution Control",
+      "description": "Specialized Pollution Control operations and workflows within 37. Environment.",
+      "recommendedModules": [
+        "dashboard",
+        "employee",
+        "department",
+        "id_card",
+        "assets",
+        "tasks",
+        "attendance",
+        "leave",
+        "payroll",
+        "expenses",
+        "recruitment",
+        "performance",
+        "offboarding",
+        "helpdesk",
+        "chat",
+        "broadcast",
+        "reports",
+        "settings",
+        "offer_letter"
+      ],
+      "specializedDepartments": [
+        "Environment Executive Operations",
+        "Environment Technical Services",
+        "Quality Control & Standards",
+        "Client Engagement & Account Management"
+      ],
+      "specializedDesignations": [
+        "Pollution Control Lead",
+        "Pollution Control Specialist",
+        "Pollution Control Coordinator",
+        "Pollution Control Associate"
+      ],
+      "regulatoryCompliance": [
+        "National Industry Standards & ISO Quality Standards",
+        "Statutory Labor Laws & Safety Regulations"
+      ]
+    }
+  ],
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "customTitle": "Environment Dashboard",
+      "customBadge": null,
+      "description": "Environment Dashboard tailored specifically for 37. Environment operational model."
+    },
+    "employee": {
+      "enabled": true,
+      "customTitle": "Environment Employee",
+      "customBadge": null,
+      "description": "Environment Employee tailored specifically for 37. Environment operational model."
+    },
+    "department": {
+      "enabled": true,
+      "customTitle": "Environment Department",
+      "customBadge": null,
+      "description": "Environment Department tailored specifically for 37. Environment operational model."
+    },
+    "id_card": {
+      "enabled": true,
+      "customTitle": "Environment Id card",
+      "customBadge": null,
+      "description": "Environment Id card tailored specifically for 37. Environment operational model."
+    },
+    "assets": {
+      "enabled": true,
+      "customTitle": "Environment Assets",
+      "customBadge": null,
+      "description": "Environment Assets tailored specifically for 37. Environment operational model."
+    },
+    "tasks": {
+      "enabled": true,
+      "customTitle": "Environment Tasks",
+      "customBadge": null,
+      "description": "Environment Tasks tailored specifically for 37. Environment operational model."
+    },
+    "attendance": {
+      "enabled": true,
+      "customTitle": "Environment Attendance",
+      "customBadge": null,
+      "description": "Environment Attendance tailored specifically for 37. Environment operational model."
+    },
+    "leave": {
+      "enabled": true,
+      "customTitle": "Environment Leave",
+      "customBadge": null,
+      "description": "Environment Leave tailored specifically for 37. Environment operational model."
+    },
+    "payroll": {
+      "enabled": true,
+      "customTitle": "Environment Payroll",
+      "customBadge": null,
+      "description": "Environment Payroll tailored specifically for 37. Environment operational model."
+    },
+    "expenses": {
+      "enabled": true,
+      "customTitle": "Environment Expenses",
+      "customBadge": null,
+      "description": "Environment Expenses tailored specifically for 37. Environment operational model."
+    },
+    "recruitment": {
+      "enabled": true,
+      "customTitle": "Environment Recruitment",
+      "customBadge": null,
+      "description": "Environment Recruitment tailored specifically for 37. Environment operational model."
+    },
+    "performance": {
+      "enabled": true,
+      "customTitle": "Environment Performance",
+      "customBadge": null,
+      "description": "Environment Performance tailored specifically for 37. Environment operational model."
+    },
+    "offboarding": {
+      "enabled": true,
+      "customTitle": "Environment Offboarding",
+      "customBadge": null,
+      "description": "Environment Offboarding tailored specifically for 37. Environment operational model."
+    },
+    "helpdesk": {
+      "enabled": true,
+      "customTitle": "Environment Helpdesk",
+      "customBadge": null,
+      "description": "Environment Helpdesk tailored specifically for 37. Environment operational model."
+    },
+    "chat": {
+      "enabled": true,
+      "customTitle": "Environment Chat",
+      "customBadge": null,
+      "description": "Environment Chat tailored specifically for 37. Environment operational model."
+    },
+    "broadcast": {
+      "enabled": true,
+      "customTitle": "Environment Broadcast",
+      "customBadge": null,
+      "description": "Environment Broadcast tailored specifically for 37. Environment operational model."
+    },
+    "reports": {
+      "enabled": true,
+      "customTitle": "Environment Reports",
+      "customBadge": null,
+      "description": "Environment Reports tailored specifically for 37. Environment operational model."
+    },
+    "settings": {
+      "enabled": true,
+      "customTitle": "Environment Settings",
+      "customBadge": null,
+      "description": "Environment Settings tailored specifically for 37. Environment operational model."
+    },
+    "offer_letter": {
+      "enabled": true,
+      "customTitle": "Environment Offer letter",
+      "customBadge": null,
+      "description": "Environment Offer letter tailored specifically for 37. Environment operational model."
+    }
+  },
+  "departments": [
+    "Environment Executive Operations",
+    "Environment Technical Services",
+    "Quality Control & Standards",
+    "Client Engagement & Account Management",
+    "Procurement & Supply Logistics",
+    "Statutory Safety & Compliance",
+    "Workforce & Administration"
+  ],
+  "hierarchyBands": {
+    "executiveLabel": "Chief Executive / Director - Environment",
+    "managerLabel": "Operations / General Manager",
+    "leadLabel": "Team Lead / Supervisor",
+    "specialistLabel": "Senior Specialist / Analyst",
+    "associateLabel": "Operations Associate / Staff",
+    "traineeLabel": "Apprentice / Trainee"
+  },
+  "postGroups": [
+    {
+      "groupName": "Executive Leadership",
+      "posts": [
+        "Chief Executive / Director - Environment",
+        "Managing Director",
+        "Chief Operating Officer",
+        "General Counsel"
+      ]
+    },
+    {
+      "groupName": "Operational Management",
+      "posts": [
+        "Operations / General Manager",
+        "Operations Head",
+        "Quality Assurance Head",
+        "Branch Manager"
+      ]
+    },
+    {
+      "groupName": "Team Leads & Supervisors",
+      "posts": [
+        "Team Lead / Supervisor",
+        "Senior Unit Lead",
+        "Field Operations Supervisor",
+        "Lead Coordinator"
+      ]
+    },
+    {
+      "groupName": "Specialists & Senior Staff",
+      "posts": [
+        "Senior Specialist / Analyst",
+        "Senior Associate",
+        "Quality Inspector",
+        "Technical Analyst"
+      ]
+    },
+    {
+      "groupName": "Operational Staff & Crew",
+      "posts": [
+        "Operations Associate / Staff",
+        "Field Officer",
+        "Customer Assistant",
+        "Technician"
+      ]
+    },
+    {
+      "groupName": "Trainees & Apprentices",
+      "posts": [
+        "Apprentice / Trainee",
+        "Management Trainee",
+        "Apprentice",
+        "Operations Intern"
+      ]
+    }
+  ],
+  "terminology": {
+    "memberTitle": "Environment Personnel & Specialists",
+    "unitTitle": "Environment Units & Divisions",
+    "taskTitle": "Environment Work Orders & Tasks",
+    "assetTitle": "Environment Equipment & Assets",
+    "clientTitle": "Environment Clients & Partners"
+  },
+  "kpis": [
+    {
+      "label": "Environment Operational Output",
+      "unit": "%",
+      "target": "96.5%"
+    },
+    {
+      "label": "Service Quality Score",
+      "unit": "/ 5.0",
+      "target": "4.85"
+    },
+    {
+      "label": "Regulatory Adherence",
+      "unit": "%",
+      "target": "100%"
+    }
+  ]
+}
